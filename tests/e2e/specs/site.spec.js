@@ -112,6 +112,8 @@ test('guardar, marcar leída, ocultar, exportar e importar', async ({ page }, in
 
   await page.reload();
   await page.getByRole('link', { name: 'Guardadas', exact: true }).click();
+  await expect(page).toHaveTitle(/^Guardadas/);
+  await expect(page.locator('.item h3')).toHaveCount(1);
   await expect(page.locator('.item h3')).toHaveText(title);
   await expect(page.getByText('no se sincroniza entre la PC y el celular')).toBeVisible();
 
