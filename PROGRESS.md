@@ -29,7 +29,7 @@
 | `profile.json` cambia la selección | Cumple | Test `Changing_the_profile_changes_the_selection` |
 | Filtros, búsqueda, guardadas, exportación, temas, sin conexión | Cumple | 35 tests de Playwright |
 | Sin secretos ni datos personales en el repo | Cumple | Búsqueda en todo el historial (`git log -p --all`): sin claves ni mails; autor de commits "DevRadar" con mail noreply |
-| Tests y Lighthouse | Cumple | 103 tests .NET y 35 de Playwright. Lighthouse móvil sobre el sitio publicado: rendimiento 95, accesibilidad 96, buenas prácticas 100 (SEO 60 por el `noindex`, que es intencional) |
+| Tests y Lighthouse | Cumple | 103 tests .NET y 35 de Playwright. Lighthouse móvil sobre el sitio publicado: rendimiento 99, accesibilidad 100, buenas prácticas 100 (SEO 60 por el `noindex`, que es intencional) |
 | Sin servicios pagos ni tarjeta | Cumple | GitHub Actions y Pages gratis en repos públicos; clave de AI Studio en un proyecto sin facturación (creada por el usuario) |
 
 ## Próximo paso
