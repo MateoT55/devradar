@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 1,
+  "type": "weekly",
+  "week": "2026-W50",
+  "from": "2026-12-07",
+  "to": "2026-12-13",
+  "generatedAt": "2026-12-08T20:42:56.6135325+00:00",
+  "mode": "ai",
+  "model": "gemini-3.5-flash-lite",
+  "partial": true,
+  "notice": "Semana parcial: solo hubo 1 ediciones diarias.",
+  "editions": [
+    "2026-12-08"
+  ],
+  "words": 510,
+  "summary": [
+    {
+      "text": "HashiCorp frenó sus lanzamientos y revisa sistemas de integración continua tras detectar accesos no autorizados.",
+      "itemIds": [
+        "b52214ccbd59"
+      ]
+    },
+    {
+      "text": "Encontraron una vulnerabilidad en el kernel de Linux que permite secuestrar puertos TCP sin permisos especiales.",
+      "itemIds": [
+        "e679732f7c59"
+      ]
+    },
+    {
+      "text": "Los modelos de inteligencia artificial chicos y bien entrenados pueden superar a los gigantes gastando menos recursos.",
+      "itemIds": [
+        "41a6ca078a6c"
+      ]
+    },
+    {
+      "text": "Proponen usar capacidades basadas en objetos como intermediario para evitar que los agentes filtren credenciales.",
+      "itemIds": [
+        "9cf5785a746d"
+      ]
+    },
+    {
+      "text": "Publicaron una guía de cinco pasos para estructurar la búsqueda de clientes y armar una agencia de software.",
+      "itemIds": [
+        "83dca027750b"
+      ]
+    }
+  ],
+  "topTopics": [
+    {
+      "title": "Seguridad en la cadena de suministro de HashiCorp",
+      "text": "HashiCorp detectó accesos no autorizados en su infraestructura de integración continua y pausó los lanzamientos nuevos mientras revisa credenciales. Por ahora afirman que las versiones públicas no fueron modificadas, pero recomiendan fijar versiones si usás sus herramientas para evitar sorpresas en los despliegues.",
+      "itemIds": [
+        "b52214ccbd59"
+      ]
+    },
+    {
+      "title": "Falla crítica en puertos TCP del kernel de Linux",
+      "text": "Una optimización vieja en el kernel de Linux trajo una falla que permite a usuarios sin privilegios capturar tráfico de puertos TCP escuchando en 0.0.0.0. La corrección ya está lista en las versiones estables, algo clave a tener en cuenta si administrás servidores donde corren tus APIs o bases de datos.",
+      "itemIds": [
+        "e679732f7c59"
+      ]
+    },
+    {
+      "title": "IA compacta y segura para arquitecturas backend",
+      "text": "Un análisis demostró que los modelos de inteligencia artificial chicos con datos específicos rinden mejor que los gigantes. Además, para evitar que los agentes autónomos filtren secretos, sugieren usar un intermediario local mediante capacidades basadas en objetos que restrinjan el acceso directo a los tokens.",
+      "itemIds": [
+        "41a6ca078a6c",
+        "9cf5785a746d"
+      ]
+    }
+  ],
+  "trends": [],
+  "myArea": {
+    "key": "myArea",
+    "title": "Mi área",
+    "claims": [
+      {
+        "text": "Al diseñar sistemas backend con inteligencia artificial, no necesitás el modelo más pesado: uno chico entrenado con datos específicos rinde mejor y gasta menos.",
+        "itemIds": [
+          "41a6ca078a6c"
+        ]
+      },
+      {
+        "text": "Nunca le des credenciales de OAuth en texto plano al contexto de un agente; es como dejar las llaves de casa en la vereda.",
+        "itemIds": [
+          "9cf5785a746d"
+        ]
+      }
+    ]
+  },
+  "aiWorld": {
+    "key": "aiWorld",
+    "title": "La IA en el mundo",
+    "claims": [
+      {
+        "text": "Los modelos de inteligencia artificial compactos superan a los gigantes cuando usan datos específicos y de calidad en vez de conocimiento general.",
+        "itemIds": [
+          "41a6ca078a6c"
+        ]
+      },
+      {
+        "text": "Para evitar filtraciones en agentes autónomos, recomiendan usar un intermediario local que oculte los tokens directos y exponga llamadas controladas.",
+        "itemIds": [
+          "9cf5785a746d"
+        ]
+      }
+    ]
+  },
+  "jobMarket": null,
+  "others": [
+    {
+      "key": "freelance",
+      "title": "Freelance y agencias",
+      "claims": [
+        {
+          "text": "Publicaron una guía de cinco pasos para conseguir clientes pagos, enfocada en definir un nicho, armar un portfolio creíble y tener presencia activa en comunidades.",
+          "itemIds": [
+            "83dca027750b"
+          ]
+        }
+      ]
+    }
+  ],
+  "conclusion": {
+    "learn": [
+      {
+        "what": "Aislar las credenciales de los agentes de inteligencia artificial",
+        "why": "Evita que una inyección de instrucciones en el modelo termine exponiendo tokens y secretos de tus sistemas.",
+        "itemIds": [
+          "9cf5785a746d"
+        ]
+      },
+      {
+        "what": "Evaluar modelos de inteligencia artificial compactos",
+        "why": "Permiten resolver tareas específicas con menor costo de infraestructura que los modelos gigantes.",
+        "itemIds": [
+          "41a6ca078a6c"
+        ]
+      }
+    ],
+    "try": {
+      "what": "Fijar explícitamente las versiones de dependencias y herramientas externas en tus proyectos",
+      "why": "Te protege ante problemas imprevistos en la cadena de suministro de software de terceros.",
+      "itemIds": [
+        "b52214ccbd59"
+      ]
+    },
+    "ignore": [
+      {
+        "what": "Actualizaciones automáticas de herramientas de infraestructura sin verificar cambios",
+        "why": "Pone en riesgo tus despliegues ante posibles incidentes de seguridad en los servidores de distribución.",
+        "itemIds": [
+          "b52214ccbd59"
+        ]
+      }
+    ]
+  },
+  "jobMetrics": {
+    "analyzed": 26,
+    "dotNetPostings": 11,
+    "sources": [
+      "getonbrd-jobs",
+      "hn-whoishiring",
+      "remotive-jobs"
+    ],
+    "from": "2026-12-07",
+    "to": "2026-12-13",
+    "usesPercentages": true,
+    "topTechnologiesWithDotNet": [
+      {
+        "label": "TypeScript",
+        "count": 6,
+        "percent": null
+      },
+      {
+        "label": "Java",
+        "count": 4,
+        "percent": null
+      },
+      {
+        "label": "JavaScript",
+        "count": 4,
+        "percent": null
+      },
+      {
+        "label": "Angular",
+        "count": 3,
+        "percent": null
+      },
+      {
+        "label": "CI/CD",
+        "count": 3,
+        "percent": null
+      },
+      {
+        "label": "Git",
+        "count": 3,
+        "percent": null
+      },
+      {
+        "label": "Python",
+        "count": 3,
+        "percent": null
+      },
+      {
+        "label": "REST",
+        "count": 3,
+        "percent": null
+      },
+      {
+        "label": "SQL Server",
+        "count": 3,
+        "percent": null
+      },
+      {
+        "label": "Azure",
+        "count": 2,
+        "percent": null
+      }
+    ],
+    "junior": {
+      "label": "junior",
+      "count": 0,
+      "percent": 0
+    },
+    "modality": [
+      {
+        "label": "remote",
+        "count": 13,
+        "percent": 50
+      },
+      {
+        "label": "hybrid",
+        "count": 7,
+        "percent": 26.9
+      },
+      {
+        "label": "unknown",
+        "count": 5,
+        "percent": 19.2
+      },
+      {
+        "label": "onsite",
+        "count": 1,
+        "percent": 3.8
+      }
+    ],
+    "englishRequired": {
+      "label": "inglés requerido",
+      "count": 4,
+      "percent": 15.4
+    },
+    "salaries": [
+      {
+        "currency": "USD",
+        "period": "month",
+        "count": 11,
+        "min": 250,
+        "median": 2500,
+        "max": 5150
+      },
+      {
+        "currency": "USD",
+        "period": "year",
+        "count": 1,
+        "min": 130000,
+        "median": 130000,
+        "max": 130000
+      },
+      {
+        "currency": "USD",
+        "period": "hour",
+        "count": 1,
+        "min": 62.5,
+        "median": 62.5,
+        "max": 62.5
+      }
+    ],
+    "disclaimer": "Es una muestra de los avisos de estas fuentes, no todo el mercado."
+  },
+  "items": [
+    {
+      "id": "b52214ccbd59",
+      "date": "2026-12-08",
+      "title": "HashiCorp detecta actividad sospechosa en sus sistemas de CI",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "section": "general",
+      "level": "important",
+      "score": 73,
+      "sourceName": "Hacker News: lo más votado"
+    },
+    {
+      "id": "e679732f7c59",
+      "date": "2026-12-08",
+      "title": "Falla en el kernel de Linux permite secuestrar puertos TCP sin privilegios",
+      "url": "https://openwall.com/lists/oss-security/2026/12/07/3",
+      "section": "architecture",
+      "level": "important",
+      "score": 73,
+      "sourceName": "Hacker News: lo más votado"
+    },
+    {
+      "id": "41a6ca078a6c",
+      "date": "2026-12-08",
+      "title": "Por qué un modelo de IA chico puede superar a uno gigante",
+      "url": "https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger",
+      "section": "ai",
+      "level": "important",
+      "score": 70,
+      "sourceName": "ByteByteGo"
+    },
+    {
+      "id": "9cf5785a746d",
+      "date": "2026-12-08",
+      "title": "Cómo evitar que los agentes de IA filtren credenciales con OCAP",
+      "url": "https://infoq.com/podcasts/preventing-credential-leaks-agentic-runtimes",
+      "section": "architecture",
+      "level": "important",
+      "score": 70,
+      "sourceName": "InfoQ"
+    },
+    {
+      "id": "83dca027750b",
+      "date": "2026-12-08",
+      "title": "Cinco pasos para conseguir tus primeros clientes pagos como freelance o agencia",
+      "url": "https://dev.to/hadil/from-developer-to-business-owner-5-steps-to-landing-your-first-paying-clients-for-your-freelance-2g84",
+      "section": "freelance",
+      "level": "important",
+      "score": 69,
+      "sourceName": "DEV: freelance y negocios"
+    }
+  ]
+}
