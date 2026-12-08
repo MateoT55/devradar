@@ -77,3 +77,15 @@ Total: 45 fuentes habilitadas, al menos 3 por sección.
 ## Sitio
 
 - Sin framework ni build: HTML + CSS + JS con módulos ES y un router por hash (`#/hoy`, `#/explorar?...`), así funciona bajo la subruta de GitHub Pages sin configuración de servidor.
+
+## Primera prueba real con Gemini (2026-12-08)
+
+- Límites del nivel gratuito informados por el usuario en AI Studio: `gemini-3.8-flash` 5 RPM, 250K TPM, 20 RPD; `gemini-3.5-flash-lite` 15 RPM, 250K TPM, 500 RPD.
+- Topes: 13 s entre llamadas (5 RPM), Flash con tope propio de 18 por día de cuota (margen de 2) y Lite con 400. Tope por ejecución diaria 20, semanal 6, total por día de cuota 60.
+- La clasificación (muchas llamadas cortas) usa primero Lite (`ai.classifyModels`); los resúmenes, la conclusión y el semanal usan primero Flash. Lotes de clasificación de 30.
+- Gemini rechazó el esquema de clasificación por "too many states": los esquemas ya no llevan `maxItems` ni rangos numéricos; `AiOutputValidator` aplica todos los límites.
+- Un 5xx o un corte de red se reintenta una vez en el mismo modelo tras 30 s. Una pregunta fallida no apaga la IA; dos seguidas sí. Si falla un lote, se conservan las clasificaciones y resúmenes ya validados.
+- El detector de enlaces daba falsos positivos con "ASP.NET": los dominios sin esquema solo cuentan con el TLD en minúscula.
+- Con Gemini saturado, Flash tardó hasta 2 minutos por lote: el workflow diario tiene 45 minutos de límite.
+- Revisión de la primera edición real (5 noticias): resúmenes fieles a los títulos y extractos, números verificados contra la fuente, tono rioplatense correcto, sin relleno ni exageraciones. Ninguna salió como imprescindible, lo que es coherente con un día sin noticias críticas de .NET. Quedaron pocas noticias por los rechazos del detector de enlaces, ya corregido.
+- El feed de DeepMind llega comprimido con gzip: los clientes HTTP de fuentes descomprimen automáticamente.

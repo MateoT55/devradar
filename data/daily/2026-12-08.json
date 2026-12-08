@@ -2,349 +2,260 @@
   "schemaVersion": 1,
   "type": "daily",
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T18:04:18.6724818+00:00",
-  "mode": "fallback",
-  "model": null,
-  "notice": "La IA no estuvo disponible, así que ves los títulos originales ordenados por reglas. La próxima ejecución de hoy intenta completarla.",
+  "generatedAt": "2026-12-08T20:35:28.1206104+00:00",
+  "mode": "ai",
+  "model": "gemini-3.8-flash",
+  "notice": null,
   "stats": {
     "sourcesOk": 45,
     "sourcesFailed": 0,
-    "collected": 224,
+    "collected": 204,
     "candidates": 120,
-    "published": 10,
-    "aiCalls": 0,
-    "words": 118
+    "published": 5,
+    "aiCalls": 17,
+    "words": 878
   },
   "brief": {
-    "headline": null,
-    "conclusion": null,
-    "itemIds": []
+    "headline": "Cuidá la seguridad de tus servidores y aprendé a sumar inteligencia artificial a tu backend sin regalar credenciales.",
+    "conclusion": "Primero revisá tus servidores Linux y fijá las versiones de Terraform: hay alertas serias de seguridad que tocan tu infraestructura de despliegue y tus puertos TCP. En el terreno de la inteligencia artificial, recordá que más grande no siempre es mejor: un modelo chico bien enfocado te ahorra costos y rinde genial en tareas puntuales. Además, si integrás agentes autónomos en tu arquitectura, nunca les pases tokens directos; usá intermediarios como propone OCAP para cuidar tus accesos.",
+    "itemIds": [
+      "e679732f7c59",
+      "b52214ccbd59",
+      "41a6ca078a6c",
+      "9cf5785a746d",
+      "83dca027750b"
+    ]
   },
   "items": [
     {
-      "id": "df4b80a6e932",
-      "section": "ai",
-      "contentType": "news",
-      "level": "must",
-      "score": 81,
-      "ratings": null,
-      "title": "Foundry hosted agents: run coding harnesses like OpenCode and Pi",
-      "originalTitle": "Foundry hosted agents: run coding harnesses like OpenCode and Pi",
-      "whatHappened": null,
+      "id": "b52214ccbd59",
+      "section": "general",
+      "contentType": "security",
+      "level": "important",
+      "score": 73,
+      "ratings": {
+        "relevance": 3,
+        "impact": 4,
+        "actionability": 4
+      },
+      "title": "HashiCorp detecta actividad sospechosa en sus sistemas de CI",
+      "originalTitle": "Security Update Regarding HashiCorp CI Systems",
+      "whatHappened": "El 5 de diciembre de 2026, HashiCorp descubrió accesos no autorizados en su infraestructura de integración continua. Están revisando si se filtraron credenciales usadas para compilar, firmar y distribuir software. Por ahora afirman que no encontraron evidencia de que las versiones públicas hayan sido modificadas, pero pausaron los lanzamientos nuevos mientras investigan y rotan credenciales.",
       "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
+      "glossary": [
+        {
+          "term": "CI (Integración Continua)",
+          "meaning": "Sistema automatizado que compila, prueba y empaqueta el código cada vez que se suben cambios."
+        },
+        {
+          "term": "Indicador de compromiso",
+          "meaning": "Rastro técnico (como una IP o dominio sospechoso) que señala que un sistema pudo haber sido vulnerado."
+        }
+      ],
+      "whyItMatters": "Si usás Terraform o herramientas de HashiCorp en despliegues, tenés que fijar versiones y evitar actualizaciones automáticas hasta que aclaren el impacto.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Fijá las dependencias en tus proyectos de Terraform usando el archivo de lock y evitá actualizar binarios por ahora."
+      },
       "tags": [
-        "microsoft-foundry",
-        "agent-identity",
-        "coding-agents",
-        "foundry-agent-service",
-        "hosted-agents"
+        "security",
+        "hashicorp"
       ],
       "source": {
-        "id": "ms-foundry",
-        "name": "Microsoft Foundry Blog"
+        "id": "hn-front",
+        "name": "Hacker News: lo más votado"
       },
-      "author": "Muzz Imam",
-      "url": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents",
+      "author": "Arqu",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
       "related": [],
-      "publishedAt": "2026-12-08T14:34:28+00:00",
+      "publishedAt": "2026-12-08T12:57:15+00:00",
+      "readingMinutes": 1,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "e679732f7c59",
+      "section": "architecture",
+      "contentType": "security",
+      "level": "important",
+      "score": 73,
+      "ratings": {
+        "relevance": 3,
+        "impact": 4,
+        "actionability": 4
+      },
+      "title": "Falla en el kernel de Linux permite secuestrar puertos TCP sin privilegios",
+      "originalTitle": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "whatHappened": "Juan Agustin Niccolini descubrió la vulnerabilidad CVE-2026-143532 en la implementación TCP del kernel de Linux, originada en una optimización introducida en 2017 en la versión 4.11. El fallo permite que cualquier usuario o proceso sin permisos especiales capture el tráfico de un puerto TCP que escuche en 0.0.0.0. La corrección ya se publicó en las versiones estables de soporte.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "0.0.0.0",
+          "meaning": "Dirección IP especial que indica que un servicio escucha conexiones entrantes en todas las interfaces de red del equipo."
+        },
+        {
+          "term": "SO_REUSEPORT",
+          "meaning": "Opción de sockets en Linux que permite que varios procesos se aten al mismo puerto para repartir conexiones."
+        }
+      ],
+      "whyItMatters": "Si administrás servidores Linux donde corrés tus APIs o bases de datos escuchando en 0.0.0.0, un proceso local sin permisos podría interceptar el tráfico.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Actualizá el kernel de tus servidores Linux a las versiones estables que traen el parche (6.1.194, 6.6.164, 6.12.121, 6.18.67 o 7.3.8)."
+      },
+      "tags": [
+        "security",
+        "linux",
+        "networking"
+      ],
+      "source": {
+        "id": "hn-front",
+        "name": "Hacker News: lo más votado"
+      },
+      "author": "acossta",
+      "url": "https://openwall.com/lists/oss-security/2026/12/07/3",
+      "related": [],
+      "publishedAt": "2026-12-07T21:06:26+00:00",
       "readingMinutes": 4,
       "basis": "full",
       "isUpdate": false
     },
     {
-      "id": "6a8fb3d375a1",
+      "id": "41a6ca078a6c",
       "section": "ai",
-      "contentType": "news",
-      "level": "must",
-      "score": 81,
-      "ratings": null,
-      "title": "A web app for running live transcription through Cohere Transcribe 2",
-      "originalTitle": "A web app for running live transcription through Cohere Transcribe 2",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "projects",
-        "youtube",
-        "ai",
-        "generative-ai",
-        "llms"
-      ],
-      "source": {
-        "id": "simon-willison",
-        "name": "Simon Willison"
-      },
-      "author": null,
-      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
-      "related": [],
-      "publishedAt": "2026-12-07T21:46:56+00:00",
-      "readingMinutes": 1,
-      "basis": "full",
-      "isUpdate": false
-    },
-    {
-      "id": "ef9424ed817a",
-      "section": "ai",
-      "contentType": "news",
-      "level": "must",
-      "score": 81,
-      "ratings": null,
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "originalTitle": "Quoting Joint statement from OpenAI and Anthropic",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "anthropic",
-        "ai-security-research",
-        "openai",
-        "cryptography",
-        "ai"
-      ],
-      "source": {
-        "id": "simon-willison",
-        "name": "Simon Willison"
-      },
-      "author": null,
-      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
-      "related": [],
-      "publishedAt": "2026-12-05T18:13:53+00:00",
-      "readingMinutes": 1,
-      "basis": "full",
-      "isUpdate": false
-    },
-    {
-      "id": "2aa3b1ef6051",
-      "section": "dotnet",
-      "contentType": "news",
+      "contentType": "analysis",
       "level": "important",
-      "score": 77,
-      "ratings": null,
-      "title": "Cache hits and misses on every request in an ASP.NET Core debug dashboard",
-      "originalTitle": "Cache hits and misses on every request in an ASP.NET Core debug dashboard",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "dotnet",
-        "aspnetcore",
-        "csharp",
-        "performance"
-      ],
-      "source": {
-        "id": "devto-dotnet",
-        "name": "DEV: csharp y dotnet"
+      "score": 70,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 3
       },
-      "author": "EladSer",
-      "url": "https://dev.to/eladser/cache-hits-and-misses-on-every-request-in-an-aspnet-core-debug-dashboard-4o06",
-      "related": [],
-      "publishedAt": "2026-12-08T06:28:30+00:00",
-      "readingMinutes": 3,
-      "basis": "excerpt",
-      "isUpdate": false
-    },
-    {
-      "id": "2d7f236ebf68",
-      "section": "dotnet",
-      "contentType": "news",
-      "level": "important",
-      "score": 77,
-      "ratings": null,
-      "title": "From a Terminal Disk Script to a 20-Module Windows Desktop Utility (ASP.NET Core \u002B Flutter)",
-      "originalTitle": "From a Terminal Disk Script to a 20-Module Windows Desktop Utility (ASP.NET Core \u002B Flutter)",
-      "whatHappened": null,
+      "title": "Por qué un modelo de IA chico puede superar a uno gigante",
+      "originalTitle": "How Can a Small LLM Outsmart a Bigger Model",
+      "whatHappened": "Tener miles de millones de parámetros no garantiza que un modelo resuelva bien tu problema puntual. Un análisis explica que los modelos compactos rinden mejor cuando se entrenan con datos específicos y de calidad en lugar de conocimientos generales. Técnicas como la destilación y el ajuste fino permiten adaptar un modelo pequeño a reglas de negocio concretas gastando muchos menos recursos.",
       "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "dotnet",
-        "flutter",
-        "windows",
-        "buildinpublic"
-      ],
-      "source": {
-        "id": "devto-dotnet",
-        "name": "DEV: csharp y dotnet"
-      },
-      "author": "Iseoluwa Olowogoke",
-      "url": "https://dev.to/g00ds0ul/from-a-terminal-disk-script-to-a-20-module-windows-desktop-utility-aspnet-core-flutter-1127",
-      "related": [],
-      "publishedAt": "2026-12-08T01:38:49+00:00",
-      "readingMinutes": 3,
-      "basis": "excerpt",
-      "isUpdate": false
-    },
-    {
-      "id": "28c43d2154a2",
-      "section": "ai",
-      "contentType": "news",
-      "level": "important",
-      "score": 72,
-      "ratings": null,
-      "title": "LLM UI Smells \u0026 How to Avoid Them",
-      "originalTitle": "LLM UI Smells \u0026 How to Avoid Them",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "ai",
-        "generative-ai",
-        "llms",
-        "claude"
-      ],
-      "source": {
-        "id": "simon-willison",
-        "name": "Simon Willison"
-      },
-      "author": null,
-      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
-      "related": [
+      "glossary": [
         {
-          "sourceId": "hn-front",
-          "sourceName": "Hacker News: lo más votado",
-          "url": "https://news.ycombinator.com/item?id=50783703"
+          "term": "Parámetro",
+          "meaning": "Valor numérico interno que el modelo ajusta durante su entrenamiento para aprender patrones."
+        },
+        {
+          "term": "Ajuste fino (Fine-tuning)",
+          "meaning": "Entrenar un modelo ya existente con ejemplos propios para especializarlo en una tarea determinada."
         }
       ],
-      "publishedAt": "2026-12-07T05:33:18+00:00",
-      "readingMinutes": 1,
-      "basis": "full",
-      "isUpdate": false
-    },
-    {
-      "id": "4de426749676",
-      "section": "dotnet",
-      "contentType": "news",
-      "level": "important",
-      "score": 68,
-      "ratings": null,
-      "title": "Add semantic search to Jellyfin with the .NET AI stack",
-      "originalTitle": "Add semantic search to Jellyfin with the .NET AI stack",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
+      "whyItMatters": "Al diseñar sistemas backend con IA, no siempre necesitás pagar el modelo más caro y pesado; uno chico bien entrenado suele ser más rápido y suficiente.",
+      "action": {
+        "type": "learn",
+        "text": "Evaluá modelos livianos y especializados antes de integrar APIs gigantes para tareas puntuales en tus proyectos."
+      },
       "tags": [
-        ".net",
         "ai",
-        ".net-community-toolkit",
-        "aspire",
-        "jellyfin"
+        "llm",
+        "agents"
       ],
       "source": {
-        "id": "dotnet-blog",
-        "name": ".NET Blog"
+        "id": "bytebytego",
+        "name": "ByteByteGo"
       },
-      "author": "Luis Quintanilla",
-      "url": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack",
+      "author": "ByteByteGo",
+      "url": "https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger",
       "related": [],
-      "publishedAt": "2026-12-07T18:05:00+00:00",
+      "publishedAt": "2026-12-08T16:30:50+00:00",
       "readingMinutes": 6,
       "basis": "full",
       "isUpdate": false
     },
     {
-      "id": "64b1ecaa964e",
-      "section": "dotnet",
-      "contentType": "news",
+      "id": "9cf5785a746d",
+      "section": "architecture",
+      "contentType": "discussion",
       "level": "important",
-      "score": 64,
-      "ratings": null,
-      "title": "Rider 2026.3.1 Is Here: Unity for AI Agents, Chrome DevTools for Agents, and Support for Unit Tests in Native Mode for WSL",
-      "originalTitle": "Rider 2026.3.1 Is Here: Unity for AI Agents, Chrome DevTools for Agents, and Support for Unit Tests in Native Mode for WSL",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
+      "score": 70,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 3
+      },
+      "title": "Cómo evitar que los agentes de IA filtren credenciales con OCAP",
+      "originalTitle": "Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes",
+      "whatHappened": "Darle tokens OAuth completos a un agente de IA suele terminar en desastre si sufre una inyección de instrucciones. En una charla de InfoQ explicaron el uso de capacidades basadas en objetos (OCAP). En lugar de entregar la clave directa, un intermediario local guarda el token y solo expone al agente llamadas a endpoints autorizados, evitando que el modelo extraiga el secreto.",
+      "plainAnalogy": "Es como darle la llave de un auto a alguien: puede encenderlo y manejarlo, pero no puede clonarla ni saber cómo está hecha por dentro.",
+      "glossary": [
+        {
+          "term": "Inyección de instrucciones",
+          "meaning": "Ataque donde texto malicioso confunde a un modelo para que ignore sus reglas y filtre datos privados."
+        },
+        {
+          "term": "Token OAuth",
+          "meaning": "Credencial digital que autoriza a una aplicación a interactuar con un servicio en nombre de un usuario."
+        }
+      ],
+      "whyItMatters": "A la hora de diseñar arquitecturas para agentes autónomos en backend, nunca debés darle credenciales en texto plano al contexto del modelo.",
+      "action": {
+        "type": "learn",
+        "text": "Investigá el concepto de intermediación de credenciales para proteger las APIs que consumen tus agentes de IA."
+      },
       "tags": [
-        "release",
-        "releases",
-        "rider",
-        "ai",
-        "ai-agents"
+        "security",
+        "ai-agents",
+        "oauth",
+        "prompt-injection"
       ],
       "source": {
-        "id": "jetbrains-dotnet",
-        "name": "JetBrains .NET Blog"
+        "id": "infoq",
+        "name": "InfoQ"
       },
-      "author": "Alexander Kurakin",
-      "url": "https://blog.jetbrains.com/dotnet/2026/12/07/rider-263-1",
+      "author": "Ariadne Conill, Kavitha Daula",
+      "url": "https://infoq.com/podcasts/preventing-credential-leaks-agentic-runtimes",
       "related": [],
-      "publishedAt": "2026-12-07T11:21:19+00:00",
+      "publishedAt": "2026-12-07T11:00:00+00:00",
       "readingMinutes": 5,
       "basis": "full",
       "isUpdate": false
     },
     {
-      "id": "edf2024aceea",
+      "id": "83dca027750b",
       "section": "freelance",
-      "contentType": "news",
+      "contentType": "tutorial",
       "level": "important",
-      "score": 63,
-      "ratings": null,
-      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-      "originalTitle": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [],
-      "source": {
-        "id": "hn-freelance",
-        "name": "Hacker News: freelance y agencias"
+      "score": 69,
+      "ratings": {
+        "relevance": 4,
+        "impact": 2,
+        "actionability": 4
       },
-      "author": "Skyfall106",
-      "url": "https://getfrostbyte.dev/",
-      "related": [],
-      "publishedAt": "2026-12-07T23:38:36+00:00",
-      "readingMinutes": 2,
-      "basis": "full",
-      "isUpdate": false
-    },
-    {
-      "id": "3000301a9b6d",
-      "section": "architecture",
-      "contentType": "news",
-      "level": "important",
-      "score": 62,
-      "ratings": null,
-      "title": "Testing bug reports that never touched a SQLite database",
-      "originalTitle": "Testing bug reports that never touched a SQLite database",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
+      "title": "Cinco pasos para conseguir tus primeros clientes pagos como freelance o agencia",
+      "originalTitle": "From Developer to Business Owner: 5 Steps to Landing Your First Paying Clients for Your Freelance or Software Agency",
+      "whatHappened": "Saber programar no alcanza para vender software. El autor propone una guía de cinco pasos para arrancar: definir un nicho concreto con una propuesta clara, armar una web profesional con portfolio creíble, tener presencia activa en LinkedIn y comunidades, buscar clientes potenciales calificados y convertir esas charlas en proyectos pagos.",
+      "plainAnalogy": "Decir que hacés cualquier tipo de software es como poner un restaurante que vende sushi, milanesas y tacos: nadie sabe en qué te destacás y desconfían de todo.",
+      "glossary": [
+        {
+          "term": "Lead calificado",
+          "meaning": "Un contacto o empresa que tiene una necesidad real y visible de tu servicio y además cuenta con una vía para contactarlo."
+        }
+      ],
+      "whyItMatters": "Si querés conseguir laburos freelance o armar tu propia agencia, enfocarte en un problema específico te permite vender mejor tus servicios de backend sin competir por precio contra todo el mundo.",
+      "action": {
+        "type": "read",
+        "text": "Leé el artículo para estructurar tu propuesta comercial y definir a qué nicho apuntar tus servicios de desarrollo."
+      },
       "tags": [
-        "sqlite",
-        "ai",
-        "testing",
-        "programming"
+        "freelance",
+        "career",
+        "agency"
       ],
       "source": {
-        "id": "devto-architecture",
-        "name": "DEV: arquitectura y testing"
+        "id": "devto-freelance",
+        "name": "DEV: freelance y negocios"
       },
-      "author": "Alex Georgiev",
-      "url": "https://dev.to/alexgeorgiev17/testing-bug-reports-that-never-touched-a-sqlite-database-1gak",
+      "author": "Hadil Ben Abdallah",
+      "url": "https://dev.to/hadil/from-developer-to-business-owner-5-steps-to-landing-your-first-paying-clients-for-your-freelance-2g84",
       "related": [],
-      "publishedAt": "2026-12-07T11:00:00+00:00",
-      "readingMinutes": 8,
-      "basis": "excerpt",
+      "publishedAt": "2026-12-07T09:21:38+00:00",
+      "readingMinutes": 15,
+      "basis": "full",
       "isUpdate": false
     }
   ]

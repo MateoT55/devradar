@@ -47,7 +47,7 @@ public sealed partial class GeminiClient(IHttpClientFactory factory, AiSettings 
         try { response = await factory.CreateClient(HttpNames.Gemini).SendAsync(message, ct); }
         catch (Exception ex) when (ex is HttpRequestException or TaskCanceledException && !ct.IsCancellationRequested)
         {
-            throw new AiUnavailableException($"Error de red con Gemini ({ex.GetType().Name}).");
+            throw new AiUnavailableException($"Error de red con Gemini ({ex.GetType().Name}).", transient: true);
         }
         using (response)
         {
@@ -55,7 +55,8 @@ public sealed partial class GeminiClient(IHttpClientFactory factory, AiSettings 
             if (response.StatusCode == HttpStatusCode.TooManyRequests)
                 throw new AiRateLimitedException($"Gemini respondió 429 para {model.Id}.", RetryDelay(response, text));
             if (!response.IsSuccessStatusCode)
-                throw new AiUnavailableException($"Gemini respondió HTTP {(int)response.StatusCode} para {model.Id}: {ErrorMessage(text)}");
+                throw new AiUnavailableException($"Gemini respondió HTTP {(int)response.StatusCode} para {model.Id}: {ErrorMessage(text)}",
+                    transient: (int)response.StatusCode >= 500);
             return new AiResponse(ExtractText(text), model.Id);
         }
     }

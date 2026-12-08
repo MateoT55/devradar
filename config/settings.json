@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "repositoryUrl": "https://github.com/devradar/devradar",
+  "repositoryUrl": "https://github.com/MateoT55/devradar",
   "timeZone": "America/Argentina/Buenos_Aires",
   "collection": {
     "maxParallelSources": 5,
@@ -40,15 +40,19 @@
   },
   "ai": {
     "models": [
-      { "id": "gemini-3.8-flash", "thinkingLevel": "low" },
-      { "id": "gemini-3.5-flash-lite", "thinkingLevel": "minimal" }
+      { "id": "gemini-3.8-flash", "thinkingLevel": "low", "maxCallsPerQuotaDay": 18 },
+      { "id": "gemini-3.5-flash-lite", "thinkingLevel": "minimal", "maxCallsPerQuotaDay": 400 }
+    ],
+    "classifyModels": [
+      { "id": "gemini-3.5-flash-lite", "thinkingLevel": "minimal", "maxCallsPerQuotaDay": 400 },
+      { "id": "gemini-3.8-flash", "thinkingLevel": "low", "maxCallsPerQuotaDay": 18 }
     ],
     "temperature": 0.2,
-    "maxCallsDaily": 15,
-    "maxCallsWeekly": 5,
-    "maxCallsPerQuotaDay": 20,
-    "minSecondsBetweenCalls": 10,
-    "classifyBatchSize": 20,
+    "maxCallsDaily": 20,
+    "maxCallsWeekly": 6,
+    "maxCallsPerQuotaDay": 60,
+    "minSecondsBetweenCalls": 13,
+    "classifyBatchSize": 30,
     "summarizeBatchSize": 5,
     "maxRetryWaitSeconds": 60,
     "requestTimeoutSeconds": 120,

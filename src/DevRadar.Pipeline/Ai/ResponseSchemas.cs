@@ -2,7 +2,10 @@ using DevRadar.Core;
 
 namespace DevRadar.Pipeline.Ai;
 
-/// <summary>JSON schemas sent as responseJsonSchema. Lengths are enforced again in code, since the API may ignore them.</summary>
+/// <summary>
+/// JSON schemas sent as responseJsonSchema. They stay minimal (no maxItems, no numeric ranges): Gemini rejects schemas
+/// whose constraints produce "too many states". AiOutputValidator enforces every limit in code.
+/// </summary>
 public static class ResponseSchemas
 {
     private static string Enum(IEnumerable<string> values) => "[" + string.Join(",", values.Select(v => $"\"{v}\"")) + "]";
@@ -12,19 +15,19 @@ public static class ResponseSchemas
       "type": "object",
       "properties": {
         "items": {
-          "type": "array", "maxItems": {{maxItems}},
+          "type": "array",
           "items": {
             "type": "object",
             "properties": {
               "id": { "type": "string" },
               "section": { "type": "string", "enum": {{Enum(Sections.All)}} },
-              "tags": { "type": "array", "maxItems": 5, "items": { "type": "string" } },
+              "tags": { "type": "array", "items": { "type": "string" } },
               "contentType": { "type": "string", "enum": {{Enum(ContentTypes.All)}} },
-              "relevance": { "type": "integer", "minimum": 0, "maximum": 5 },
+              "relevance": { "type": "integer" },
               "relevanceWhy": { "type": "string" },
-              "impact": { "type": "integer", "minimum": 0, "maximum": 5 },
+              "impact": { "type": "integer" },
               "impactWhy": { "type": "string" },
-              "actionability": { "type": "integer", "minimum": 0, "maximum": 5 },
+              "actionability": { "type": "integer" },
               "actionabilityWhy": { "type": "string" }
             },
             "required": ["id","section","tags","contentType","relevance","relevanceWhy","impact","impactWhy","actionability","actionabilityWhy"]
@@ -40,7 +43,7 @@ public static class ResponseSchemas
       "type": "object",
       "properties": {
         "items": {
-          "type": "array", "maxItems": {{maxItems}},
+          "type": "array",
           "items": {
             "type": "object",
             "properties": {
@@ -49,7 +52,7 @@ public static class ResponseSchemas
               "whatHappened": { "type": "string" },
               "plainAnalogy": { "type": ["string", "null"] },
               "glossary": {
-                "type": "array", "maxItems": 2,
+                "type": "array",
                 "items": { "type": "object", "properties": { "term": { "type": "string" }, "meaning": { "type": "string" } }, "required": ["term","meaning"] }
               },
               "whyItMatters": { "type": "string" },
@@ -86,19 +89,19 @@ public static class ResponseSchemas
     {
       "type": "object",
       "properties": {
-        "summary": { "type": "array", "maxItems": 5, "items": {{Claim}} },
-        "topTopics": { "type": "array", "maxItems": 5, "items": { "type": "object", "properties": { "title": { "type": "string" }, "text": { "type": "string" }, "itemIds": { "type": "array", "items": { "type": "string" } } }, "required": ["title","text","itemIds"] } },
-        "trends": { "type": "array", "maxItems": 5, "items": { "type": "object", "properties": { "topic": { "type": "string" }, "text": { "type": "string" }, "tags": { "type": "array", "items": { "type": "string" } }, "itemIds": { "type": "array", "items": { "type": "string" } } }, "required": ["topic","text","tags","itemIds"] } },
-        "myArea": { "type": "array", "maxItems": 4, "items": {{Claim}} },
-        "aiWorld": { "type": "array", "maxItems": 4, "items": {{Claim}} },
-        "jobMarket": { "type": "array", "maxItems": 3, "items": {{Claim}} },
-        "others": { "type": "array", "maxItems": 6, "items": { "type": "object", "properties": { "section": { "type": "string", "enum": ["architecture","freelance","experiences"] }, "text": { "type": "string" }, "itemIds": { "type": "array", "items": { "type": "string" } } }, "required": ["section","text","itemIds"] } },
+        "summary": { "type": "array", "items": {{Claim}} },
+        "topTopics": { "type": "array", "items": { "type": "object", "properties": { "title": { "type": "string" }, "text": { "type": "string" }, "itemIds": { "type": "array", "items": { "type": "string" } } }, "required": ["title","text","itemIds"] } },
+        "trends": { "type": "array", "items": { "type": "object", "properties": { "topic": { "type": "string" }, "text": { "type": "string" }, "tags": { "type": "array", "items": { "type": "string" } }, "itemIds": { "type": "array", "items": { "type": "string" } } }, "required": ["topic","text","tags","itemIds"] } },
+        "myArea": { "type": "array", "items": {{Claim}} },
+        "aiWorld": { "type": "array", "items": {{Claim}} },
+        "jobMarket": { "type": "array", "items": {{Claim}} },
+        "others": { "type": "array", "items": { "type": "object", "properties": { "section": { "type": "string", "enum": ["architecture","freelance","experiences"] }, "text": { "type": "string" }, "itemIds": { "type": "array", "items": { "type": "string" } } }, "required": ["section","text","itemIds"] } },
         "conclusion": {
           "type": "object",
           "properties": {
-            "learn": { "type": "array", "maxItems": 2, "items": {{Advice}} },
+            "learn": { "type": "array", "items": {{Advice}} },
             "try": {{Advice}},
-            "ignore": { "type": "array", "maxItems": 3, "items": {{Advice}} }
+            "ignore": { "type": "array", "items": {{Advice}} }
           },
           "required": ["learn","try","ignore"]
         }

@@ -63,6 +63,12 @@ public class TextToolsTests
     [InlineData("Entrá a www.evil.com")]
     [InlineData("Más info en evil.com/promo")]
     public void ContainsUrl_detects_links(string text) => Assert.True(TextTools.ContainsUrl(text));
+
+    [Theory]
+    [InlineData("Migrá tu API de ASP.NET a la versión 10")]
+    [InlineData("Usá ADO.NET o EF Core y escuchá en 0.0.0.0")]
+    [InlineData("Probá Node.js y Next.js")]
+    public void ContainsUrl_ignores_product_names(string text) => Assert.False(TextTools.ContainsUrl(text));
 }
 
 public class NumberCheckerTests

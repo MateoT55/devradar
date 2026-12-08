@@ -78,7 +78,10 @@ public sealed class LevelThresholds
 
 public sealed class AiSettings
 {
+    /// <summary>Models in order of preference for summaries, the daily conclusion and the weekly report.</summary>
     public IReadOnlyList<AiModel> Models { get; init; } = [];
+    /// <summary>Models for classification (many short calls). Empty means the same list as <see cref="Models"/>.</summary>
+    public IReadOnlyList<AiModel> ClassifyModels { get; init; } = [];
     public double Temperature { get; init; } = 0.2;
     public int MaxCallsDaily { get; init; } = 15;
     public int MaxCallsWeekly { get; init; } = 5;
@@ -106,4 +109,6 @@ public sealed class AiModel
     public string Id { get; init; } = "";
     /// <summary>Optional thinkingConfig.thinkingLevel; each model accepts different minimums.</summary>
     public string? ThinkingLevel { get; init; }
+    /// <summary>Optional per-model cap for the provider's quota day (free tier limits differ by model).</summary>
+    public int? MaxCallsPerQuotaDay { get; init; }
 }

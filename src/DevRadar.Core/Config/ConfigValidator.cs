@@ -31,6 +31,10 @@ public static class ConfigValidator
         }
         if (settings.Ai.Models.Count == 0 || settings.Ai.Models.Any(m => string.IsNullOrWhiteSpace(m.Id)))
             errors.Add("settings.json: \"ai.models\" necesita al menos un modelo, cada uno con \"id\".");
+        if (settings.Ai.ClassifyModels.Any(m => string.IsNullOrWhiteSpace(m.Id)))
+            errors.Add("settings.json: cada modelo de \"ai.classifyModels\" necesita \"id\".");
+        if (settings.Ai.Models.Concat(settings.Ai.ClassifyModels).Any(m => m.MaxCallsPerQuotaDay is <= 0))
+            errors.Add("settings.json: \"maxCallsPerQuotaDay\" de un modelo tiene que ser mayor que cero.");
         var w = settings.Scoring.Weights;
         if (new[] { w.Relevance, w.Impact, w.Actionability, w.Reliability, w.Community }.Any(x => x < 0))
             errors.Add("settings.json: los pesos de \"scoring.weights\" no pueden ser negativos.");

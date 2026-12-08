@@ -25,7 +25,15 @@ public sealed class AiEditor(AiGateway gateway, PromptLibrary prompts, AiSetting
 
         foreach (var batch in pending.Chunk(size))
         {
-            var outcome = await ClassifyBatchAsync(batch, ct);
+            ValidationOutcome<Classification> outcome;
+            try { outcome = await ClassifyBatchAsync(batch, ct); }
+            catch (AiUnavailableException ex) when (result.Count > 0 || ex.Transient)
+            {
+                // Keep what was already classified; a later batch may still work after a passing overload.
+                Problems.Add("clasificación: " + ex.Message);
+                if (gateway.Unavailable) break;
+                continue;
+            }
             foreach (var c in outcome.Valid) result[c.Id] = c;
             if (outcome.FailedIds.Count > 0 && gateway.Budget.Remaining > reservedCalls + RemainingBatches(pending, batch, size))
             {
@@ -57,7 +65,7 @@ public sealed class AiEditor(AiGateway gateway, PromptLibrary prompts, AiSetting
             sb.AppendLine();
         }
         var request = new AiRequest("clasificar", prompts.System, prompts.Task("classify") + "\n\n" + sb, ResponseSchemas.Classification(batch.Length), settings.Temperature);
-        var dto = await gateway.AskAsync<ClassificationBatchDto>(request, ct);
+        var dto = await gateway.AskAsync<ClassificationBatchDto>(request, ct, settings.ClassifyModels);
         return AiOutputValidator.ValidateClassifications(dto, batch.Select(c => c.Id).ToList());
     }
 
@@ -67,7 +75,14 @@ public sealed class AiEditor(AiGateway gateway, PromptLibrary prompts, AiSetting
         var result = new Dictionary<string, ItemSummary>(StringComparer.Ordinal);
         foreach (var batch in items.Chunk(settings.SummarizeBatchSize))
         {
-            var outcome = await SummarizeBatchAsync(batch, ct);
+            ValidationOutcome<ItemSummary> outcome;
+            try { outcome = await SummarizeBatchAsync(batch, ct); }
+            catch (AiUnavailableException ex) when (result.Count > 0 || ex.Transient)
+            {
+                Problems.Add("resumen: " + ex.Message);
+                if (gateway.Unavailable) break;
+                continue;
+            }
             foreach (var s in outcome.Valid) result[s.Id] = s;
             if (outcome.FailedIds.Count > 0 && gateway.Budget.Remaining > reservedCalls)
             {

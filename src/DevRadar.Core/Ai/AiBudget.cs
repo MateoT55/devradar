@@ -11,6 +11,8 @@ public sealed class AiBudget(int maxCallsThisRun, int maxCallsPerQuotaDay, strin
 
     public int CallsToday => _days.TryGetValue(quotaDay, out var d) ? d.Calls : 0;
 
+    public int CallsTodayFor(string model) => _days.TryGetValue(quotaDay, out var d) ? d.ByModel.GetValueOrDefault(model) : 0;
+
     public int Remaining => Math.Max(0, Math.Min(maxCallsThisRun - CallsThisRun, maxCallsPerQuotaDay - CallsToday));
 
     public bool CanCall => Remaining > 0;

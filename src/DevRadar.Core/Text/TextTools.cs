@@ -112,6 +112,7 @@ public static partial class TextTools
     [GeneratedRegex(@"\S+")]
     private static partial Regex WordRegex();
 
-    [GeneratedRegex(@"(https?://|www\.|\b[a-z0-9-]+\.(com|net|org|io|dev|ai|app|co|tech|ar)(/|\b))", RegexOptions.IgnoreCase)]
+    // Scheme and www. in any case; bare domains only with a lowercase TLD, so names like "ASP.NET" are not links.
+    [GeneratedRegex(@"((?i:https?://|www\.)|\b[A-Za-z0-9-]+\.(com|net|org|io|dev|ai|app|co|tech|ar)(/|\b))")]
     private static partial Regex UrlLikeRegex();
 }

@@ -147,6 +147,7 @@ public static class Program
         services.AddSingleton(TimeProvider.System);
 
         void Resilient(IHttpClientBuilder builder) => builder
+            .ConfigurePrimaryHttpMessageHandler(() => new SocketsHttpHandler { AutomaticDecompression = System.Net.DecompressionMethods.All })
             .AddHttpMessageHandler(() => new HostLimiterHandler(settings.Collection.MaxConcurrentPerHost))
             .AddResilienceHandler("sources", pipeline =>
             {

@@ -30,7 +30,11 @@ public sealed class AiRateLimitedException(string message, TimeSpan? retryAfter)
     public TimeSpan? RetryAfter { get; } = retryAfter;
 }
 
-public sealed class AiUnavailableException(string message, Exception? inner = null) : Exception(message, inner);
+public sealed class AiUnavailableException(string message, Exception? inner = null, bool transient = false) : Exception(message, inner)
+{
+    /// <summary>True for overload or network errors that usually go away within seconds (HTTP 5xx).</summary>
+    public bool Transient { get; } = transient;
+}
 
 public interface IEditionStore
 {
