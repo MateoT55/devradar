@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://devradar.local/schemas/weekly.schema.json",
+  "title": "Informe semanal de DevRadar",
+  "type": "object",
+  "required": ["schemaVersion", "type", "week", "from", "to", "generatedAt", "mode", "partial", "editions", "words", "summary", "topTopics", "trends", "others", "items"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "type": { "const": "weekly" },
+    "week": { "type": "string", "pattern": "^\\d{4}-W\\d{2}$" },
+    "from": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "to": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "mode": { "enum": ["ai", "fallback"] },
+    "model": { "type": ["string", "null"] },
+    "partial": { "type": "boolean" },
+    "notice": { "type": ["string", "null"] },
+    "editions": { "type": "array", "items": { "type": "string" } },
+    "words": { "type": "integer", "minimum": 0, "maximum": 2500 },
+    "summary": { "type": "array", "maxItems": 5, "items": { "$ref": "#/$defs/claim" } },
+    "topTopics": { "type": "array", "maxItems": 5, "items": { "type": "object", "required": ["title", "text", "itemIds"], "properties": { "title": { "type": "string" }, "text": { "type": "string" }, "itemIds": { "$ref": "#/$defs/ids" } } } },
+    "trends": { "type": "array", "items": { "type": "object", "required": ["topic", "text", "tags", "direction", "itemIds"], "properties": { "topic": { "type": "string" }, "text": { "type": "string" }, "tags": { "type": "array", "items": { "type": "string" } }, "direction": { "enum": ["up", "same", "down", "unknown"] }, "itemIds": { "type": "array", "minItems": 2, "items": { "type": "string" } } } } },
+    "myArea": { "$ref": "#/$defs/sectionOrNull" },
+    "aiWorld": { "$ref": "#/$defs/sectionOrNull" },
+    "jobMarket": { "$ref": "#/$defs/sectionOrNull" },
+    "others": { "type": "array", "items": { "$ref": "#/$defs/section" } },
+    "conclusion": {
+      "type": ["object", "null"],
+      "properties": {
+        "learn": { "type": "array", "maxItems": 2, "items": { "$ref": "#/$defs/advice" } },
+        "try": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/advice" }] },
+        "ignore": { "type": "array", "items": { "$ref": "#/$defs/advice" } }
+      }
+    },
+    "jobMetrics": { "type": ["object", "null"] },
+    "items": {
+      "type": "array",
+      "items": { "type": "object", "required": ["id", "date", "title", "url", "section", "level", "score", "sourceName"], "properties": { "url": { "type": "string", "pattern": "^https?://" } } }
+    }
+  },
+  "$defs": {
+    "ids": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "claim": { "type": "object", "required": ["text", "itemIds"], "properties": { "text": { "type": "string" }, "itemIds": { "$ref": "#/$defs/ids" } } },
+    "advice": { "type": "object", "required": ["what", "why", "itemIds"], "properties": { "what": { "type": "string" }, "why": { "type": "string" }, "itemIds": { "$ref": "#/$defs/ids" } } },
+    "section": { "type": "object", "required": ["key", "title", "claims"], "properties": { "key": { "type": "string" }, "title": { "type": "string" }, "claims": { "type": "array", "items": { "$ref": "#/$defs/claim" } } } },
+    "sectionOrNull": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/section" }] }
+  }
+}

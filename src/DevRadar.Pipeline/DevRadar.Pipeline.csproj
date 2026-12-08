@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>DevRadar.Pipeline</RootNamespace>
+    <UserSecretsId>devradar-pipeline-local</UserSecretsId>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DevRadar.Core\DevRadar.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="AngleSharp" Version="1.11.1" />
+    <PackageReference Include="JsonSchema.Net" Version="9.7.1" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Http.Resilience" Version="11.0.1" />
+    <PackageReference Include="System.ServiceModel.Syndication" Version="11.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="DevRadar.Tests" />
+  </ItemGroup>
+</Project>

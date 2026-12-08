@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Odd</title><link>https://odd.example.com</link><description>d</description>
+<item><title>A post with a named time zone</title><link>https://odd.example.com/a</link><pubDate>Mon, 07 Dec 2026 10:00:00 EST</pubDate><description>Body text here</description></item>
+<item><title>A post with a broken date</title><link>https://odd.example.com/b</link><pubDate>someday soon</pubDate><description>Body</description></item>
+</channel></rss>

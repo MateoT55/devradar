@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DevRadar.Core/DevRadar.Core.csproj" />
+    <Project Path="src/DevRadar.Pipeline/DevRadar.Pipeline.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DevRadar.Tests/DevRadar.Tests.csproj" />
+  </Folder>
+</Solution>

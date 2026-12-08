@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Atom Test</title><id>urn:test</id><updated>2026-12-07T10:00:00Z</updated>
+  <entry>
+    <title>Designing resilient systems</title>
+    <link rel="alternate" href="https://atom.example.com/resilient"/>
+    <id>https://atom.example.com/resilient</id>
+    <published>2026-12-07T10:00:00Z</published>
+    <updated>2026-12-07T10:00:00Z</updated>
+    <author><name>Martin</name></author>
+    <summary type="html">&lt;p&gt;Timeouts, retries and circuit breakers.&lt;/p&gt;</summary>
+  </entry>
+</feed>

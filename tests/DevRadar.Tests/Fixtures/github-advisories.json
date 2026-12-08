@@ -1,0 +1,2 @@
+[{"ghsa_id":"GHSA-1","summary":"RCE in Example.Package","html_url":"https://github.com/advisories/GHSA-1","published_at":"2026-12-07T10:00:00Z","severity":"critical","cve_id":"CVE-2026-1","description":"Remote code execution","vulnerabilities":[{"package":{"name":"Example.Package"}}]},
+ {"ghsa_id":"GHSA-2","summary":"Low issue","html_url":"https://github.com/advisories/GHSA-2","published_at":"2026-12-07T10:00:00Z","severity":"low","description":"x","vulnerabilities":[]}]

@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://devradar.local/schemas/daily.schema.json",
+  "title": "Edición diaria de DevRadar",
+  "type": "object",
+  "required": ["schemaVersion", "type", "date", "generatedAt", "mode", "model", "stats", "brief", "items"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "type": { "const": "daily" },
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "mode": { "enum": ["ai", "fallback"] },
+    "model": { "type": ["string", "null"] },
+    "notice": { "type": ["string", "null"] },
+    "stats": {
+      "type": "object",
+      "required": ["sourcesOk", "sourcesFailed", "collected", "candidates", "published"],
+      "properties": {
+        "sourcesOk": { "type": "integer", "minimum": 0 },
+        "sourcesFailed": { "type": "integer", "minimum": 0 },
+        "collected": { "type": "integer", "minimum": 0 },
+        "candidates": { "type": "integer", "minimum": 0, "maximum": 120 },
+        "published": { "type": "integer", "minimum": 0, "maximum": 10 },
+        "aiCalls": { "type": "integer", "minimum": 0 },
+        "words": { "type": "integer", "minimum": 0, "maximum": 1000 }
+      }
+    },
+    "brief": {
+      "type": "object",
+      "required": ["headline", "conclusion", "itemIds"],
+      "properties": {
+        "headline": { "type": ["string", "null"], "maxLength": 200 },
+        "conclusion": { "type": ["string", "null"], "maxLength": 800 },
+        "itemIds": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "items": { "type": "array", "maxItems": 10, "items": { "$ref": "#/$defs/item" } }
+  },
+  "$defs": {
+    "httpUrl": { "type": "string", "pattern": "^https?://" },
+    "item": {
+      "type": "object",
+      "required": ["id", "section", "contentType", "level", "score", "ratings", "title", "originalTitle", "whatHappened", "plainAnalogy", "glossary", "whyItMatters", "action", "tags", "source", "url", "related", "publishedAt", "readingMinutes", "basis", "isUpdate"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[0-9a-f]{12}$" },
+        "section": { "enum": ["dotnet", "ai", "ai-world", "general", "jobs", "architecture", "freelance", "experiences"] },
+        "contentType": { "enum": ["release", "model-launch", "agent-launch", "security", "tutorial", "analysis", "opinion", "news", "research", "experience", "job-market", "case-study", "tool", "regulation", "discussion"] },
+        "level": { "enum": ["must", "important", "optional"] },
+        "score": { "type": "integer", "minimum": 40, "maximum": 100 },
+        "ratings": {
+          "type": ["object", "null"],
+          "required": ["relevance", "impact", "actionability"],
+          "properties": {
+            "relevance": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "impact": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "actionability": { "type": "integer", "minimum": 0, "maximum": 5 }
+          }
+        },
+        "title": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "originalTitle": { "type": "string", "minLength": 1 },
+        "whatHappened": { "type": ["string", "null"], "maxLength": 620 },
+        "plainAnalogy": { "type": ["string", "null"], "maxLength": 240 },
+        "glossary": {
+          "type": "array", "maxItems": 2,
+          "items": { "type": "object", "required": ["term", "meaning"], "properties": { "term": { "type": "string" }, "meaning": { "type": "string" } } }
+        },
+        "whyItMatters": { "type": ["string", "null"], "maxLength": 360 },
+        "action": {
+          "type": ["object", "null"],
+          "required": ["type", "text"],
+          "properties": { "type": { "enum": ["learn", "try", "read", "keep-in-mind", "nothing"] }, "text": { "type": "string" } }
+        },
+        "tags": { "type": "array", "maxItems": 5, "items": { "type": "string" } },
+        "source": { "type": "object", "required": ["id", "name"], "properties": { "id": { "type": "string" }, "name": { "type": "string" } } },
+        "author": { "type": ["string", "null"] },
+        "url": { "$ref": "#/$defs/httpUrl" },
+        "related": {
+          "type": "array",
+          "items": { "type": "object", "required": ["sourceId", "sourceName", "url"], "properties": { "sourceId": { "type": "string" }, "sourceName": { "type": "string" }, "url": { "$ref": "#/$defs/httpUrl" } } }
+        },
+        "publishedAt": { "type": "string", "format": "date-time" },
+        "readingMinutes": { "type": ["integer", "null"], "minimum": 0 },
+        "basis": { "enum": ["full", "excerpt"] },
+        "isUpdate": { "type": "boolean" }
+      }
+    }
+  }
+}

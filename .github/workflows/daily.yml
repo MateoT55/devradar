@@ -1,0 +1,101 @@
+name: Edición diaria
+
+on:
+  schedule:
+    - cron: '17 9 * * *'   # 06:17 en Argentina
+    - cron: '47 10 * * *'  # 07:47, segundo intento: no hace nada si la edición ya está completa
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Regenerar aunque ya exista
+        type: boolean
+        default: false
+
+permissions: {}
+
+# Daily and weekly share the group so they never write data/ at the same time.
+concurrency:
+  group: devradar-data
+  cancel-in-progress: false
+
+env:
+  DOTNET_NOLOGO: true
+  DOTNET_CLI_TELEMETRY_OPTOUT: true
+
+jobs:
+  generate:
+    name: Generar y guardar
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          global-json-file: global.json
+      - name: Compilar
+        run: dotnet build src/DevRadar.Pipeline --configuration Release
+      - name: Ejecutar el pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FORCE: ${{ inputs.force && '--force' || '' }}
+        run: dotnet run --project src/DevRadar.Pipeline --configuration Release --no-build -- daily $FORCE
+      - name: Validar
+        run: dotnet run --project src/DevRadar.Pipeline --configuration Release --no-build -- validate
+      - name: Guardar los datos en el repositorio
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "Sin cambios en data/."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "data: edición diaria $(TZ=America/Argentina/Buenos_Aires date +%F)"
+          for attempt in 1 2 3 4 5; do
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              echo "changed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "Push rechazado (intento $attempt). Reintento."
+            sleep $((attempt * 5))
+          done
+          exit 1
+
+  deploy:
+    name: Publicar el sitio
+    needs: generate
+    if: needs.generate.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: devradar-pages
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - run: node tools/build-site.mjs _site
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "type": "daily",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T18:04:18.6724818+00:00",
+  "mode": "fallback",
+  "model": null,
+  "notice": "Edición básica: la IA no estuvo disponible, así que ves los títulos originales ordenados por reglas. La próxima ejecución de hoy intenta completarla.",
+  "stats": {
+    "sourcesOk": 45,
+    "sourcesFailed": 0,
+    "collected": 224,
+    "candidates": 120,
+    "published": 10,
+    "aiCalls": 0,
+    "words": 118
+  },
+  "brief": {
+    "headline": null,
+    "conclusion": null,
+    "itemIds": []
+  },
+  "items": [
+    {
+      "id": "df4b80a6e932",
+      "section": "ai",
+      "contentType": "news",
+      "level": "must",
+      "score": 81,
+      "ratings": null,
+      "title": "Foundry hosted agents: run coding harnesses like OpenCode and Pi",
+      "originalTitle": "Foundry hosted agents: run coding harnesses like OpenCode and Pi",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "microsoft-foundry",
+        "agent-identity",
+        "coding-agents",
+        "foundry-agent-service",
+        "hosted-agents"
+      ],
+      "source": {
+        "id": "ms-foundry",
+        "name": "Microsoft Foundry Blog"
+      },
+      "author": "Muzz Imam",
+      "url": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents",
+      "related": [],
+      "publishedAt": "2026-12-08T14:34:28+00:00",
+      "readingMinutes": 4,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "6a8fb3d375a1",
+      "section": "ai",
+      "contentType": "news",
+      "level": "must",
+      "score": 81,
+      "ratings": null,
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "originalTitle": "A web app for running live transcription through Cohere Transcribe 2",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "projects",
+        "youtube",
+        "ai",
+        "generative-ai",
+        "llms"
+      ],
+      "source": {
+        "id": "simon-willison",
+        "name": "Simon Willison"
+      },
+      "author": null,
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+      "related": [],
+      "publishedAt": "2026-12-07T21:46:56+00:00",
+      "readingMinutes": 1,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "ef9424ed817a",
+      "section": "ai",
+      "contentType": "news",
+      "level": "must",
+      "score": 81,
+      "ratings": null,
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "originalTitle": "Quoting Joint statement from OpenAI and Anthropic",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "anthropic",
+        "ai-security-research",
+        "openai",
+        "cryptography",
+        "ai"
+      ],
+      "source": {
+        "id": "simon-willison",
+        "name": "Simon Willison"
+      },
+      "author": null,
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+      "related": [],
+      "publishedAt": "2026-12-05T18:13:53+00:00",
+      "readingMinutes": 1,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "2aa3b1ef6051",
+      "section": "dotnet",
+      "contentType": "news",
+      "level": "important",
+      "score": 77,
+      "ratings": null,
+      "title": "Cache hits and misses on every request in an ASP.NET Core debug dashboard",
+      "originalTitle": "Cache hits and misses on every request in an ASP.NET Core debug dashboard",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "dotnet",
+        "aspnetcore",
+        "csharp",
+        "performance"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "EladSer",
+      "url": "https://dev.to/eladser/cache-hits-and-misses-on-every-request-in-an-aspnet-core-debug-dashboard-4o06",
+      "related": [],
+      "publishedAt": "2026-12-08T06:28:30+00:00",
+      "readingMinutes": 3,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "2d7f236ebf68",
+      "section": "dotnet",
+      "contentType": "news",
+      "level": "important",
+      "score": 77,
+      "ratings": null,
+      "title": "From a Terminal Disk Script to a 20-Module Windows Desktop Utility (ASP.NET Core \u002B Flutter)",
+      "originalTitle": "From a Terminal Disk Script to a 20-Module Windows Desktop Utility (ASP.NET Core \u002B Flutter)",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "dotnet",
+        "flutter",
+        "windows",
+        "buildinpublic"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Iseoluwa Olowogoke",
+      "url": "https://dev.to/g00ds0ul/from-a-terminal-disk-script-to-a-20-module-windows-desktop-utility-aspnet-core-flutter-1127",
+      "related": [],
+      "publishedAt": "2026-12-08T01:38:49+00:00",
+      "readingMinutes": 3,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "28c43d2154a2",
+      "section": "ai",
+      "contentType": "news",
+      "level": "important",
+      "score": 72,
+      "ratings": null,
+      "title": "LLM UI Smells \u0026 How to Avoid Them",
+      "originalTitle": "LLM UI Smells \u0026 How to Avoid Them",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "ai",
+        "generative-ai",
+        "llms",
+        "claude"
+      ],
+      "source": {
+        "id": "simon-willison",
+        "name": "Simon Willison"
+      },
+      "author": null,
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+      "related": [
+        {
+          "sourceId": "hn-front",
+          "sourceName": "Hacker News: lo más votado",
+          "url": "https://news.ycombinator.com/item?id=50783703"
+        }
+      ],
+      "publishedAt": "2026-12-07T05:33:18+00:00",
+      "readingMinutes": 1,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "4de426749676",
+      "section": "dotnet",
+      "contentType": "news",
+      "level": "important",
+      "score": 68,
+      "ratings": null,
+      "title": "Add semantic search to Jellyfin with the .NET AI stack",
+      "originalTitle": "Add semantic search to Jellyfin with the .NET AI stack",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        ".net",
+        "ai",
+        ".net-community-toolkit",
+        "aspire",
+        "jellyfin"
+      ],
+      "source": {
+        "id": "dotnet-blog",
+        "name": ".NET Blog"
+      },
+      "author": "Luis Quintanilla",
+      "url": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack",
+      "related": [],
+      "publishedAt": "2026-12-07T18:05:00+00:00",
+      "readingMinutes": 6,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "64b1ecaa964e",
+      "section": "dotnet",
+      "contentType": "news",
+      "level": "important",
+      "score": 64,
+      "ratings": null,
+      "title": "Rider 2026.3.1 Is Here: Unity for AI Agents, Chrome DevTools for Agents, and Support for Unit Tests in Native Mode for WSL",
+      "originalTitle": "Rider 2026.3.1 Is Here: Unity for AI Agents, Chrome DevTools for Agents, and Support for Unit Tests in Native Mode for WSL",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "release",
+        "releases",
+        "rider",
+        "ai",
+        "ai-agents"
+      ],
+      "source": {
+        "id": "jetbrains-dotnet",
+        "name": "JetBrains .NET Blog"
+      },
+      "author": "Alexander Kurakin",
+      "url": "https://blog.jetbrains.com/dotnet/2026/12/07/rider-263-1",
+      "related": [],
+      "publishedAt": "2026-12-07T11:21:19+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "edf2024aceea",
+      "section": "freelance",
+      "contentType": "news",
+      "level": "important",
+      "score": 63,
+      "ratings": null,
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "originalTitle": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [],
+      "source": {
+        "id": "hn-freelance",
+        "name": "Hacker News: freelance y agencias"
+      },
+      "author": "Skyfall106",
+      "url": "https://getfrostbyte.dev/",
+      "related": [],
+      "publishedAt": "2026-12-07T23:38:36+00:00",
+      "readingMinutes": 2,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "3000301a9b6d",
+      "section": "architecture",
+      "contentType": "news",
+      "level": "important",
+      "score": 62,
+      "ratings": null,
+      "title": "Testing bug reports that never touched a SQLite database",
+      "originalTitle": "Testing bug reports that never touched a SQLite database",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "sqlite",
+        "ai",
+        "testing",
+        "programming"
+      ],
+      "source": {
+        "id": "devto-architecture",
+        "name": "DEV: arquitectura y testing"
+      },
+      "author": "Alex Georgiev",
+      "url": "https://dev.to/alexgeorgiev17/testing-bug-reports-that-never-touched-a-sqlite-database-1gak",
+      "related": [],
+      "publishedAt": "2026-12-07T11:00:00+00:00",
+      "readingMinutes": 8,
+      "basis": "excerpt",
+      "isUpdate": false
+    }
+  ]
+}

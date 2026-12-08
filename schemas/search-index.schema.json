@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Índice liviano de búsqueda",
+  "type": "object",
+  "required": ["schemaVersion", "updatedAt", "items"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "updatedAt": { "type": "string" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "date", "section", "level", "score", "title", "tags", "sourceId", "sourceName", "url", "contentType"],
+        "properties": { "url": { "type": "string", "pattern": "^https?://" } }
+      }
+    }
+  }
+}

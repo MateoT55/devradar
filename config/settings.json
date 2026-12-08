@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "repositoryUrl": "https://github.com/devradar/devradar",
+  "timeZone": "America/Argentina/Buenos_Aires",
+  "collection": {
+    "maxParallelSources": 5,
+    "maxConcurrentPerHost": 1,
+    "timeoutSeconds": 20,
+    "retries": 2,
+    "windowHours": 36,
+    "firstRunWindowHours": 72,
+    "failuresBeforeProblem": 5,
+    "hnTopComments": 10,
+    "minContentChars": 500,
+    "maxArticleChars": 8000,
+    "maxStoredExcerptChars": 1500
+  },
+  "dedup": {
+    "historyDays": 45,
+    "titleSimilarity": 0.6,
+    "updateMinHours": 24
+  },
+  "prefilter": {
+    "maxCandidates": 120,
+    "minTitleLength": 12,
+    "minTextLength": 40,
+    "languages": ["es", "en"],
+    "ignoreKeywords": ["bitcoin price", "crypto price", "memecoin", "iphone rumor", "leaked renders", "precio del bitcoin", "rumor iphone", "game review", "patch notes", "esports"]
+  },
+  "selection": {
+    "maxItems": 10,
+    "maxPerSource": 3,
+    "maxPerSection": 4,
+    "maxMust": 3,
+    "maxWords": 1000
+  },
+  "scoring": {
+    "weights": { "relevance": 35, "impact": 25, "actionability": 20, "reliability": 10, "community": 10 },
+    "levels": { "must": 80, "important": 60, "optional": 40 }
+  },
+  "ai": {
+    "models": [
+      { "id": "gemini-3.8-flash", "thinkingLevel": "low" },
+      { "id": "gemini-3.5-flash-lite", "thinkingLevel": "minimal" }
+    ],
+    "temperature": 0.2,
+    "maxCallsDaily": 15,
+    "maxCallsWeekly": 5,
+    "maxCallsPerQuotaDay": 20,
+    "minSecondsBetweenCalls": 10,
+    "classifyBatchSize": 20,
+    "summarizeBatchSize": 5,
+    "maxRetryWaitSeconds": 60,
+    "requestTimeoutSeconds": 120,
+    "quotaTimeZone": "America/Los_Angeles",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/"
+  },
+  "weekly": {
+    "maxWords": 2500,
+    "minEditionsForFull": 3,
+    "fallbackTopItems": 10,
+    "jobsMinForPercent": 20,
+    "trendHistoryWeeks": 3
+  }
+}

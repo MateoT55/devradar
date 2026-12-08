@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-08T18:04:18.8667867+00:00",
+  "daily": [
+    {
+      "date": "2026-12-08",
+      "mode": "fallback",
+      "published": 10,
+      "headline": null,
+      "generatedAt": "2026-12-08T18:04:18.6724818+00:00"
+    }
+  ],
+  "weekly": []
+}

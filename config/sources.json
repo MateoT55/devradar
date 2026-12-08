@@ -1,0 +1,756 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "dotnet-blog",
+      "name": ".NET Blog",
+      "type": "rss",
+      "url": "https://devblogs.microsoft.com/dotnet/feed/",
+      "defaultSection": "dotnet",
+      "reliability": 0.95,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "andrew-lock",
+      "name": "Andrew Lock",
+      "type": "rss",
+      "url": "https://andrewlock.net/rss.xml",
+      "defaultSection": "dotnet",
+      "reliability": 0.85,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "jetbrains-dotnet",
+      "name": "JetBrains .NET Blog",
+      "type": "rss",
+      "url": "https://blog.jetbrains.com/dotnet/feed/",
+      "defaultSection": "dotnet",
+      "reliability": 0.8,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "milan-jovanovic",
+      "name": "Milan Jovanović",
+      "type": "rss",
+      "url": "https://www.milanjovanovic.tech/rss.xml",
+      "defaultSection": "dotnet",
+      "reliability": 0.75,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "dotnet-releases",
+      "name": "Releases de .NET (GitHub)",
+      "type": "github-releases",
+      "url": "https://api.github.com/",
+      "defaultSection": "dotnet",
+      "reliability": 0.95,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {
+        "repos": [
+          "dotnet/runtime",
+          "dotnet/aspnetcore",
+          "dotnet/efcore"
+        ],
+        "includePrereleases": true
+      }
+    },
+    {
+      "id": "nuget-advisories",
+      "name": "Alertas de seguridad NuGet (GitHub)",
+      "type": "github-advisories",
+      "url": "https://api.github.com/",
+      "defaultSection": "dotnet",
+      "reliability": 0.95,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {
+        "ecosystem": "nuget",
+        "severities": [
+          "high",
+          "critical"
+        ]
+      }
+    },
+    {
+      "id": "devto-dotnet",
+      "name": "DEV: csharp y dotnet",
+      "type": "devto",
+      "url": "https://dev.to/api/articles",
+      "defaultSection": "dotnet",
+      "reliability": 0.55,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {
+        "tags": [
+          "csharp",
+          "dotnet",
+          "aspnetcore"
+        ],
+        "top": 7,
+        "minPoints": 0,
+        "communityReference": 60
+      }
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "type": "rss",
+      "url": "https://simonwillison.net/atom/everything/",
+      "defaultSection": "ai",
+      "reliability": 0.85,
+      "language": "en",
+      "maxItems": 20,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "huggingface-blog",
+      "name": "Hugging Face Blog",
+      "type": "rss",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "defaultSection": "ai",
+      "reliability": 0.8,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "github-blog-ai",
+      "name": "GitHub Blog: IA y ML",
+      "type": "rss",
+      "url": "https://github.blog/ai-and-ml/feed/",
+      "defaultSection": "ai",
+      "reliability": 0.85,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "google-developers",
+      "name": "Google Developers Blog",
+      "type": "rss",
+      "url": "https://developers.googleblog.com/feeds/posts/default",
+      "defaultSection": "ai",
+      "reliability": 0.85,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": false,
+      "params": {},
+      "notes": "Deshabilitada 2026-12-08: el feed no publica fechas, no se puede verificar si es reciente."
+    },
+    {
+      "id": "ms-foundry",
+      "name": "Microsoft Foundry Blog",
+      "type": "rss",
+      "url": "https://devblogs.microsoft.com/foundry/feed/",
+      "defaultSection": "ai",
+      "reliability": 0.85,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "hn-ai-dev",
+      "name": "Hacker News: IA para programar",
+      "type": "hackernews",
+      "url": "https://hn.algolia.com/api/v1/",
+      "defaultSection": "ai",
+      "reliability": 0.6,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {
+        "queries": [
+          "coding agent",
+          "Claude Code",
+          "Copilot",
+          "Cursor",
+          "LLM API"
+        ],
+        "minPoints": 60,
+        "communityReference": 400
+      }
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "type": "rss",
+      "url": "https://openai.com/news/rss.xml",
+      "defaultSection": "ai-world",
+      "reliability": 0.85,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "deepmind-blog",
+      "name": "Google DeepMind Blog",
+      "type": "rss",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "defaultSection": "ai-world",
+      "reliability": 0.85,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "google-ai-blog",
+      "name": "Google: IA",
+      "type": "rss",
+      "url": "https://blog.google/technology/ai/rss/",
+      "defaultSection": "ai-world",
+      "reliability": 0.8,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "mit-tr-ai",
+      "name": "MIT Technology Review: IA",
+      "type": "rss",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "defaultSection": "ai-world",
+      "reliability": 0.85,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "ars-ai",
+      "name": "Ars Technica: IA",
+      "type": "rss",
+      "url": "https://arstechnica.com/ai/feed/",
+      "defaultSection": "ai-world",
+      "reliability": 0.8,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "verge-ai",
+      "name": "The Verge: IA",
+      "type": "rss",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "defaultSection": "ai-world",
+      "reliability": 0.7,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch: IA",
+      "type": "rss",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "defaultSection": "ai-world",
+      "reliability": 0.7,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "hn-ai-world",
+      "name": "Hacker News: modelos y agentes",
+      "type": "hackernews",
+      "url": "https://hn.algolia.com/api/v1/",
+      "defaultSection": "ai-world",
+      "reliability": 0.6,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {
+        "queries": [
+          "model release",
+          "new model",
+          "AI agent",
+          "open weights",
+          "AI regulation"
+        ],
+        "minPoints": 100,
+        "communityReference": 500
+      }
+    },
+    {
+      "id": "xataka-ia",
+      "name": "Xataka: inteligencia artificial",
+      "type": "rss",
+      "url": "https://www.xataka.com/tag/inteligencia-artificial/rss2.xml",
+      "defaultSection": "ai-world",
+      "reliability": 0.65,
+      "language": "es",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "hipertextual",
+      "name": "Hipertextual",
+      "type": "rss",
+      "url": "https://hipertextual.com/feed",
+      "defaultSection": "ai-world",
+      "reliability": 0.6,
+      "language": "es",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {
+        "includeKeywords": [
+          "inteligencia artificial",
+          "IA",
+          "OpenAI",
+          "Gemini",
+          "Claude",
+          "modelo",
+          "agente",
+          "ChatGPT",
+          "LLM"
+        ]
+      }
+    },
+    {
+      "id": "hn-front",
+      "name": "Hacker News: lo más votado",
+      "type": "hackernews",
+      "url": "https://hn.algolia.com/api/v1/",
+      "defaultSection": "general",
+      "reliability": 0.6,
+      "language": "en",
+      "maxItems": 25,
+      "enabled": true,
+      "params": {
+        "minPoints": 200,
+        "communityReference": 800
+      }
+    },
+    {
+      "id": "lobsters",
+      "name": "Lobsters",
+      "type": "rss",
+      "url": "https://lobste.rs/rss",
+      "defaultSection": "general",
+      "reliability": 0.65,
+      "language": "en",
+      "maxItems": 20,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "github-blog",
+      "name": "GitHub Blog",
+      "type": "rss",
+      "url": "https://github.blog/feed/",
+      "defaultSection": "general",
+      "reliability": 0.85,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "stackoverflow-blog",
+      "name": "Stack Overflow Blog",
+      "type": "rss",
+      "url": "https://stackoverflow.blog/feed/",
+      "defaultSection": "general",
+      "reliability": 0.75,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "infoq",
+      "name": "InfoQ",
+      "type": "rss",
+      "url": "https://feed.infoq.com/",
+      "defaultSection": "general",
+      "reliability": 0.8,
+      "language": "en",
+      "maxItems": 20,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "genbeta",
+      "name": "Genbeta",
+      "type": "rss",
+      "url": "https://www.genbeta.com/feedburner.xml",
+      "defaultSection": "general",
+      "reliability": 0.6,
+      "language": "es",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {
+        "includeKeywords": [
+          "programación",
+          "programador",
+          "desarrollador",
+          "código",
+          "software",
+          "GitHub",
+          "Microsoft",
+          "Linux",
+          "IA",
+          "open source",
+          "Python",
+          "JavaScript"
+        ]
+      }
+    },
+    {
+      "id": "martin-fowler",
+      "name": "Martin Fowler",
+      "type": "rss",
+      "url": "https://martinfowler.com/feed.atom",
+      "defaultSection": "architecture",
+      "reliability": 0.9,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "bytebytego",
+      "name": "ByteByteGo",
+      "type": "rss",
+      "url": "https://blog.bytebytego.com/feed",
+      "defaultSection": "architecture",
+      "reliability": 0.8,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "pragmatic-engineer",
+      "name": "The Pragmatic Engineer",
+      "type": "rss",
+      "url": "https://newsletter.pragmaticengineer.com/feed",
+      "defaultSection": "architecture",
+      "reliability": 0.85,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "netflix-tech",
+      "name": "Netflix TechBlog",
+      "type": "rss",
+      "url": "https://netflixtechblog.com/feed",
+      "defaultSection": "architecture",
+      "reliability": 0.85,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "cloudflare-blog",
+      "name": "Cloudflare Blog",
+      "type": "rss",
+      "url": "https://blog.cloudflare.com/rss/",
+      "defaultSection": "architecture",
+      "reliability": 0.85,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "devto-architecture",
+      "name": "DEV: arquitectura y testing",
+      "type": "devto",
+      "url": "https://dev.to/api/articles",
+      "defaultSection": "architecture",
+      "reliability": 0.55,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {
+        "tags": [
+          "architecture",
+          "systemdesign",
+          "testing",
+          "security"
+        ],
+        "top": 2,
+        "minPoints": 15,
+        "communityReference": 80
+      }
+    },
+    {
+      "id": "getonbrd-jobs",
+      "name": "Get on Board (avisos)",
+      "type": "jobs",
+      "url": "https://www.getonbrd.com/api/v0/",
+      "defaultSection": "jobs",
+      "reliability": 0.8,
+      "language": "en",
+      "maxItems": 50,
+      "enabled": true,
+      "params": {
+        "provider": "getonbrd",
+        "queries": [
+          ".net",
+          "c#",
+          "backend"
+        ]
+      }
+    },
+    {
+      "id": "remotive-jobs",
+      "name": "Remotive (avisos)",
+      "type": "jobs",
+      "url": "https://remotive.com/api/remote-jobs",
+      "defaultSection": "jobs",
+      "reliability": 0.7,
+      "language": "en",
+      "maxItems": 50,
+      "enabled": true,
+      "params": {
+        "provider": "remotive",
+        "queries": [
+          ".net",
+          "c#",
+          "backend"
+        ]
+      }
+    },
+    {
+      "id": "hn-whoishiring",
+      "name": "HN Who is hiring? (avisos)",
+      "type": "jobs",
+      "url": "https://hn.algolia.com/api/v1/",
+      "defaultSection": "jobs",
+      "reliability": 0.7,
+      "language": "en",
+      "maxItems": 100,
+      "enabled": true,
+      "params": {
+        "provider": "hn-whoishiring",
+        "queries": [
+          ".NET",
+          "C#"
+        ]
+      }
+    },
+    {
+      "id": "hn-jobs-news",
+      "name": "Hacker News: mercado laboral",
+      "type": "hackernews",
+      "url": "https://hn.algolia.com/api/v1/",
+      "defaultSection": "jobs",
+      "reliability": 0.6,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {
+        "queries": [
+          "junior developer",
+          "hiring",
+          "layoffs",
+          "tech jobs",
+          "entry level"
+        ],
+        "minPoints": 40,
+        "communityReference": 300
+      }
+    },
+    {
+      "id": "devto-jobs",
+      "name": "DEV: búsqueda laboral",
+      "type": "devto",
+      "url": "https://dev.to/api/articles",
+      "defaultSection": "jobs",
+      "reliability": 0.5,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {
+        "tags": [
+          "hiring",
+          "jobs",
+          "interview",
+          "jobsearch"
+        ],
+        "top": 3,
+        "minPoints": 5,
+        "communityReference": 60
+      }
+    },
+    {
+      "id": "devto-freelance",
+      "name": "DEV: freelance y negocios",
+      "type": "devto",
+      "url": "https://dev.to/api/articles",
+      "defaultSection": "freelance",
+      "reliability": 0.5,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {
+        "tags": [
+          "freelance",
+          "business",
+          "startup",
+          "entrepreneurship"
+        ],
+        "top": 3,
+        "minPoints": 3,
+        "communityReference": 50
+      }
+    },
+    {
+      "id": "hn-freelance",
+      "name": "Hacker News: freelance y agencias",
+      "type": "hackernews",
+      "url": "https://hn.algolia.com/api/v1/",
+      "defaultSection": "freelance",
+      "reliability": 0.6,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {
+        "queries": [
+          "freelance",
+          "consulting",
+          "agency",
+          "solo founder",
+          "pricing"
+        ],
+        "minPoints": 30,
+        "communityReference": 300
+      }
+    },
+    {
+      "id": "kalzumeus",
+      "name": "Kalzumeus (Patrick McKenzie)",
+      "type": "rss",
+      "url": "https://www.kalzumeus.com/feed/",
+      "defaultSection": "freelance",
+      "reliability": 0.75,
+      "language": "en",
+      "maxItems": 5,
+      "enabled": true,
+      "params": {}
+    },
+    {
+      "id": "jonathan-stark",
+      "name": "Jonathan Stark",
+      "type": "rss",
+      "url": "https://jonathanstark.com/feed",
+      "defaultSection": "freelance",
+      "reliability": 0.6,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": false,
+      "params": {},
+      "notes": "Deshabilitada 2026-12-08: el feed responde 404."
+    },
+    {
+      "id": "indie-hackers",
+      "name": "Indie Hackers",
+      "type": "rss",
+      "url": "https://feed.indiehackers.world/posts.rss",
+      "defaultSection": "freelance",
+      "reliability": 0.5,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": false,
+      "params": {},
+      "notes": "Deshabilitada 2026-12-08: el feed responde 500."
+    },
+    {
+      "id": "devto-career",
+      "name": "DEV: carrera y primeros pasos",
+      "type": "devto",
+      "url": "https://dev.to/api/articles",
+      "defaultSection": "experiences",
+      "reliability": 0.5,
+      "language": "en",
+      "maxItems": 20,
+      "enabled": true,
+      "params": {
+        "tags": [
+          "career",
+          "beginners",
+          "codenewbie"
+        ],
+        "top": 2,
+        "minPoints": 10,
+        "communityReference": 80
+      }
+    },
+    {
+      "id": "devto-spanish",
+      "name": "DEV: en español",
+      "type": "devto",
+      "url": "https://dev.to/api/articles",
+      "defaultSection": "experiences",
+      "reliability": 0.5,
+      "language": "es",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {
+        "tags": [
+          "spanish",
+          "espanol",
+          "español"
+        ],
+        "top": 7,
+        "minPoints": 0,
+        "communityReference": 30
+      }
+    },
+    {
+      "id": "hn-ask-career",
+      "name": "Ask HN: carrera",
+      "type": "hackernews",
+      "url": "https://hn.algolia.com/api/v1/",
+      "defaultSection": "experiences",
+      "reliability": 0.55,
+      "language": "en",
+      "maxItems": 15,
+      "enabled": true,
+      "params": {
+        "hnTags": "ask_hn",
+        "queries": [
+          "career",
+          "junior",
+          "first job",
+          "interview",
+          "burnout",
+          "learned"
+        ],
+        "minPoints": 20,
+        "communityReference": 300
+      }
+    }
+  ]
+}
