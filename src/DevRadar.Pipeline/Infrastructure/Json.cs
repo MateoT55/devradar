@@ -15,6 +15,7 @@ public static class JsonFiles
         DefaultIgnoreCondition = JsonIgnoreCondition.Never,
         ReadCommentHandling = JsonCommentHandling.Skip,
         AllowTrailingCommas = true,
+        NewLine = "\n",
     };
 
     public static readonly JsonSerializerOptions Compact = new(Options) { WriteIndented = false };

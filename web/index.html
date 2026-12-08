@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Noticias de programación resumidas en español, todos los días.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#15130f" media="(prefers-color-scheme: dark)">
+  <title>DevRadar</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <div class="layout">
+    <header class="masthead">
+      <a class="brand" href="#/hoy" aria-label="DevRadar, ir a Hoy">
+        <span class="brand-name">DevRadar</span>
+        <span class="brand-tag">Noticias de programación, sin ruido</span>
+      </a>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Cambiar tema">Tema: auto</button>
+    </header>
+    <nav class="sitenav" aria-label="Secciones">
+      <ul>
+        <li><a href="#/hoy" data-route="hoy">Hoy</a></li>
+        <li><a href="#/mi-area" data-route="mi-area">Mi área</a></li>
+        <li><a href="#/ia-mundo" data-route="ia-mundo">IA en el mundo</a></li>
+        <li><a href="#/semanal" data-route="semanal">Semanal</a></li>
+        <li><a href="#/explorar" data-route="explorar">Explorar</a></li>
+        <li><a href="#/guardadas" data-route="guardadas">Guardadas</a></li>
+        <li><a href="#/estado" data-route="estado">Perfil y estado</a></li>
+      </ul>
+    </nav>
+    <div class="banners" id="banners" aria-live="polite"></div>
+    <main id="main" tabindex="-1">
+      <p class="state state-loading" role="status">Cargando…</p>
+    </main>
+    <footer class="sitefooter">
+      <p>Resúmenes propios hechos con IA a partir de fuentes públicas. Cada noticia lleva a su original.</p>
+      <p>Hecho con Claude Code. Sin cuentas, sin analíticas, sin rastreadores.</p>
+    </footer>
+  </div>
+  <noscript><p class="state">DevRadar necesita JavaScript para mostrar las noticias.</p></noscript>
+</body>
+</html>

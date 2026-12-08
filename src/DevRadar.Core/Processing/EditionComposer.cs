@@ -6,7 +6,7 @@ namespace DevRadar.Core.Processing;
 public static class EditionComposer
 {
     public const string FallbackNotice =
-        "Edición básica: la IA no estuvo disponible, así que ves los títulos originales ordenados por reglas. La próxima ejecución de hoy intenta completarla.";
+        "La IA no estuvo disponible, así que ves los títulos originales ordenados por reglas. La próxima ejecución de hoy intenta completarla.";
 
     public static EditionItem ToItem(ScoredCandidate s, ItemSummary? summary) => new()
     {

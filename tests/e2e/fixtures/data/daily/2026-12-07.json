@@ -1,0 +1,109 @@
+{
+ "schemaVersion": 1,
+ "type": "daily",
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T09:30:00Z",
+ "mode": "fallback",
+ "model": null,
+ "notice": "Edición básica: la IA no estuvo disponible.",
+ "stats": {
+  "sourcesOk": 44,
+  "sourcesFailed": 1,
+  "collected": 230,
+  "candidates": 110,
+  "published": 2,
+  "aiCalls": 9,
+  "words": 600
+ },
+ "brief": {
+  "headline": null,
+  "conclusion": null,
+  "itemIds": []
+ },
+ "items": [
+  {
+   "id": "8e03221b44a1",
+   "section": "ai-world",
+   "contentType": "model-launch",
+   "level": "important",
+   "score": 70,
+   "ratings": {
+    "relevance": 4,
+    "impact": 3,
+    "actionability": 3
+   },
+   "title": "Un laboratorio publica un modelo abierto",
+   "originalTitle": "Original Un laboratorio publica un modelo abierto",
+   "whatHappened": "Resumen de prueba número 7. Cuenta qué pasó en dos oraciones cortas.",
+   "plainAnalogy": null,
+   "glossary": [],
+   "whyItMatters": "Te importa porque es la prueba 7.",
+   "action": {
+    "type": "learn",
+    "text": "Leé la documentación."
+   },
+   "tags": [
+    "open-weights"
+   ],
+   "source": {
+    "id": "hn-ai-world",
+    "name": "Hacker News"
+   },
+   "author": null,
+   "url": "https://example.com/7",
+   "related": [
+    {
+     "sourceId": "hn",
+     "sourceName": "Hacker News (discusión)",
+     "url": "https://news.ycombinator.com/item?id=7"
+    }
+   ],
+   "publishedAt": "2026-12-08T10:00:00Z",
+   "readingMinutes": 5,
+   "basis": "full",
+   "isUpdate": false
+  },
+  {
+   "id": "6a92192aa965",
+   "section": "jobs",
+   "contentType": "job-market",
+   "level": "optional",
+   "score": 42,
+   "ratings": {
+    "relevance": 4,
+    "impact": 3,
+    "actionability": 3
+   },
+   "title": "Qué piden las empresas a un junior este mes",
+   "originalTitle": "Original Qué piden las empresas a un junior este mes",
+   "whatHappened": "Resumen de prueba número 8. Cuenta qué pasó en dos oraciones cortas.",
+   "plainAnalogy": null,
+   "glossary": [],
+   "whyItMatters": "Te importa porque es la prueba 8.",
+   "action": {
+    "type": "learn",
+    "text": "Leé la documentación."
+   },
+   "tags": [
+    "jobs"
+   ],
+   "source": {
+    "id": "hn-jobs-news",
+    "name": "Hacker News"
+   },
+   "author": null,
+   "url": "https://example.com/8",
+   "related": [
+    {
+     "sourceId": "hn",
+     "sourceName": "Hacker News (discusión)",
+     "url": "https://news.ycombinator.com/item?id=8"
+    }
+   ],
+   "publishedAt": "2026-12-08T10:00:00Z",
+   "readingMinutes": 5,
+   "basis": "full",
+   "isUpdate": false
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "role": "Desarrollador backend .NET / C#",
+  "level": "junior",
+  "region": "Argentina",
+  "knows": ["C#", "ASP.NET Core", "Entity Framework Core", "SQL Server", "REST", "JWT", "arquitectura en capas"],
+  "learning": ["arquitectura de software", "testing", "seguridad web", "diseño de sistemas", "IA aplicada al desarrollo"],
+  "goals": ["primer trabajo como programador", "trabajos freelance", "fundar una agencia de software"],
+  "prioritySections": ["dotnet", "ai"],
+  "boost": ["EF Core", "ASP.NET Core", "agentes de IA", "Claude Code", "entrevistas técnicas"],
+  "ignore": ["precios de criptomonedas", "rumores de celulares", "videojuegos sin relación con desarrollo"]
+}

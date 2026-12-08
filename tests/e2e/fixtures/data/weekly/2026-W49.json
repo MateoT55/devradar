@@ -1,0 +1,212 @@
+{
+ "schemaVersion": 1,
+ "type": "weekly",
+ "week": "2026-W49",
+ "from": "2026-11-30",
+ "to": "2026-12-06",
+ "generatedAt": "2026-12-06T21:30:00Z",
+ "mode": "ai",
+ "model": "gemini-3.8-flash",
+ "partial": false,
+ "notice": null,
+ "editions": [
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05"
+ ],
+ "words": 420,
+ "summary": [
+  {
+   "text": "EF Core se volvió más eficiente.",
+   "itemIds": [
+    "131616413ff6"
+   ]
+  },
+  {
+   "text": "Los agentes de código ya escriben tests.",
+   "itemIds": [
+    "904bec712ae0"
+   ]
+  }
+ ],
+ "topTopics": [
+  {
+   "title": "EF Core más rápido",
+   "text": "Menos viajes a la base de datos.",
+   "itemIds": [
+    "131616413ff6"
+   ]
+  }
+ ],
+ "trends": [
+  {
+   "topic": "Agentes que testean",
+   "text": "Dos fuentes coinciden.",
+   "tags": [
+    "agents"
+   ],
+   "direction": "up",
+   "itemIds": [
+    "131616413ff6",
+    "904bec712ae0"
+   ]
+  }
+ ],
+ "myArea": {
+  "key": "myArea",
+  "title": "Mi área",
+  "claims": [
+   {
+    "text": "Actualizá EF Core.",
+    "itemIds": [
+     "131616413ff6"
+    ]
+   }
+  ]
+ },
+ "aiWorld": {
+  "key": "aiWorld",
+  "title": "La IA en el mundo",
+  "claims": [
+   {
+    "text": "Mucho anuncio, poca prueba independiente.",
+    "itemIds": [
+     "904bec712ae0"
+    ]
+   }
+  ]
+ },
+ "jobMarket": {
+  "key": "jobMarket",
+  "title": "Mercado laboral junior",
+  "claims": [
+   {
+    "text": "Pocos avisos junior esta semana.",
+    "itemIds": [
+     "131616413ff6"
+    ]
+   }
+  ]
+ },
+ "others": [
+  {
+   "key": "architecture",
+   "title": "Arquitectura y buenas prácticas",
+   "claims": [
+    {
+     "text": "Reintentos con cabeza.",
+     "itemIds": [
+      "131616413ff6"
+     ]
+    }
+   ]
+  }
+ ],
+ "conclusion": {
+  "learn": [
+   {
+    "what": "EF Core 10",
+    "why": "Lo usás todos los días.",
+    "itemIds": [
+     "131616413ff6"
+    ]
+   }
+  ],
+  "try": {
+   "what": "Medí una consulta con y sin agrupar",
+   "why": "Te lleva una hora.",
+   "itemIds": [
+    "131616413ff6"
+   ]
+  },
+  "ignore": [
+   {
+    "what": "Rumores de modelos",
+    "why": "Sin datos.",
+    "itemIds": [
+     "904bec712ae0"
+    ]
+   }
+  ]
+ },
+ "jobMetrics": {
+  "analyzed": 12,
+  "dotNetPostings": 7,
+  "sources": [
+   "getonbrd-jobs",
+   "remotive-jobs"
+  ],
+  "from": "2026-11-30",
+  "to": "2026-12-06",
+  "usesPercentages": false,
+  "topTechnologiesWithDotNet": [
+   {
+    "label": "Azure",
+    "count": 4,
+    "percent": null
+   },
+   {
+    "label": "SQL Server",
+    "count": 3,
+    "percent": null
+   }
+  ],
+  "junior": {
+   "label": "junior",
+   "count": 3,
+   "percent": null
+  },
+  "modality": [
+   {
+    "label": "remote",
+    "count": 8,
+    "percent": null
+   },
+   {
+    "label": "hybrid",
+    "count": 4,
+    "percent": null
+   }
+  ],
+  "englishRequired": {
+   "label": "inglés requerido",
+   "count": 5,
+   "percent": null
+  },
+  "salaries": [
+   {
+    "currency": "USD",
+    "period": "month",
+    "count": 3,
+    "min": 1200,
+    "median": 1800,
+    "max": 2500
+   }
+  ],
+  "disclaimer": "Es una muestra de los avisos de estas fuentes, no todo el mercado."
+ },
+ "items": [
+  {
+   "id": "131616413ff6",
+   "date": "2026-12-05",
+   "title": "EF Core 10 junta las consultas en un solo viaje",
+   "url": "https://example.com/1",
+   "section": "dotnet",
+   "level": "must",
+   "score": 88,
+   "sourceName": ".NET Blog"
+  },
+  {
+   "id": "904bec712ae0",
+   "date": "2026-12-05",
+   "title": "Un agente de código que escribe tests por vos",
+   "url": "https://example.com/2",
+   "section": "ai",
+   "level": "must",
+   "score": 84,
+   "sourceName": "Simon Willison"
+  }
+ ]
+}

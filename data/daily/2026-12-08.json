@@ -5,7 +5,7 @@
   "generatedAt": "2026-12-08T18:04:18.6724818+00:00",
   "mode": "fallback",
   "model": null,
-  "notice": "Edición básica: la IA no estuvo disponible, así que ves los títulos originales ordenados por reglas. La próxima ejecución de hoy intenta completarla.",
+  "notice": "La IA no estuvo disponible, así que ves los títulos originales ordenados por reglas. La próxima ejecución de hoy intenta completarla.",
   "stats": {
     "sourcesOk": 45,
     "sourcesFailed": 0,

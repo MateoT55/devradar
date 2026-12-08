@@ -1,0 +1,285 @@
+{
+ "schemaVersion": 1,
+ "type": "daily",
+ "date": "2026-12-08",
+ "generatedAt": "2026-12-08T09:30:00Z",
+ "mode": "ai",
+ "model": "gemini-3.8-flash",
+ "notice": null,
+ "stats": {
+  "sourcesOk": 44,
+  "sourcesFailed": 1,
+  "collected": 230,
+  "candidates": 110,
+  "published": 6,
+  "aiCalls": 9,
+  "words": 600
+ },
+ "brief": {
+  "headline": "Hoy EF Core se puso más eficiente",
+  "conclusion": "Mirá primero lo de EF Core: te ahorra viajes a la base.",
+  "itemIds": [
+   "131616413ff6"
+  ]
+ },
+ "items": [
+  {
+   "id": "131616413ff6",
+   "section": "dotnet",
+   "contentType": "release",
+   "level": "must",
+   "score": 88,
+   "ratings": {
+    "relevance": 4,
+    "impact": 3,
+    "actionability": 3
+   },
+   "title": "EF Core 10 junta las consultas en un solo viaje",
+   "originalTitle": "Original EF Core 10 junta las consultas en un solo viaje",
+   "whatHappened": "Resumen de prueba número 1. Cuenta qué pasó en dos oraciones cortas.",
+   "plainAnalogy": "Es como ir al súper con la lista completa.",
+   "glossary": [
+    {
+     "term": "ORM",
+     "meaning": "Herramienta que conecta tus clases con las tablas."
+    }
+   ],
+   "whyItMatters": "Te importa porque es la prueba 1.",
+   "action": {
+    "type": "learn",
+    "text": "Leé la documentación."
+   },
+   "tags": [
+    "efcore"
+   ],
+   "source": {
+    "id": "dotnet-blog",
+    "name": ".NET Blog"
+   },
+   "author": null,
+   "url": "https://example.com/1",
+   "related": [
+    {
+     "sourceId": "hn",
+     "sourceName": "Hacker News (discusión)",
+     "url": "https://news.ycombinator.com/item?id=1"
+    }
+   ],
+   "publishedAt": "2026-12-08T10:00:00Z",
+   "readingMinutes": 5,
+   "basis": "full",
+   "isUpdate": false
+  },
+  {
+   "id": "904bec712ae0",
+   "section": "ai",
+   "contentType": "agent-launch",
+   "level": "must",
+   "score": 84,
+   "ratings": {
+    "relevance": 4,
+    "impact": 3,
+    "actionability": 3
+   },
+   "title": "Un agente de código que escribe tests por vos",
+   "originalTitle": "Original Un agente de código que escribe tests por vos",
+   "whatHappened": "Resumen de prueba número 2. Cuenta qué pasó en dos oraciones cortas.",
+   "plainAnalogy": null,
+   "glossary": [],
+   "whyItMatters": "Te importa porque es la prueba 2.",
+   "action": {
+    "type": "learn",
+    "text": "Leé la documentación."
+   },
+   "tags": [
+    "agents",
+    "testing"
+   ],
+   "source": {
+    "id": "simon-willison",
+    "name": "Simon Willison"
+   },
+   "author": null,
+   "url": "https://example.com/2",
+   "related": [
+    {
+     "sourceId": "hn",
+     "sourceName": "Hacker News (discusión)",
+     "url": "https://news.ycombinator.com/item?id=2"
+    }
+   ],
+   "publishedAt": "2026-12-08T10:00:00Z",
+   "readingMinutes": 5,
+   "basis": "full",
+   "isUpdate": false
+  },
+  {
+   "id": "b7787e813c1a",
+   "section": "ai-world",
+   "contentType": "model-launch",
+   "level": "important",
+   "score": 72,
+   "ratings": {
+    "relevance": 4,
+    "impact": 3,
+    "actionability": 3
+   },
+   "title": "Sale un modelo nuevo que promete razonar mejor",
+   "originalTitle": "Original Sale un modelo nuevo que promete razonar mejor",
+   "whatHappened": "Resumen de prueba número 3. Cuenta qué pasó en dos oraciones cortas.",
+   "plainAnalogy": null,
+   "glossary": [],
+   "whyItMatters": "Te importa porque es la prueba 3.",
+   "action": {
+    "type": "learn",
+    "text": "Leé la documentación."
+   },
+   "tags": [
+    "llm"
+   ],
+   "source": {
+    "id": "openai-news",
+    "name": "OpenAI News"
+   },
+   "author": null,
+   "url": "https://example.com/3",
+   "related": [
+    {
+     "sourceId": "hn",
+     "sourceName": "Hacker News (discusión)",
+     "url": "https://news.ycombinator.com/item?id=3"
+    }
+   ],
+   "publishedAt": "2026-12-08T10:00:00Z",
+   "readingMinutes": 5,
+   "basis": "full",
+   "isUpdate": false
+  },
+  {
+   "id": "6775bc1338fa",
+   "section": "architecture",
+   "contentType": "news",
+   "level": "important",
+   "score": 65,
+   "ratings": {
+    "relevance": 4,
+    "impact": 3,
+    "actionability": 3
+   },
+   "title": "Cómo Netflix reintenta sin tumbar sus servicios",
+   "originalTitle": "Original Cómo Netflix reintenta sin tumbar sus servicios",
+   "whatHappened": "Resumen de prueba número 4. Cuenta qué pasó en dos oraciones cortas.",
+   "plainAnalogy": null,
+   "glossary": [],
+   "whyItMatters": "Te importa porque es la prueba 4.",
+   "action": {
+    "type": "learn",
+    "text": "Leé la documentación."
+   },
+   "tags": [
+    "resilience"
+   ],
+   "source": {
+    "id": "netflix-tech",
+    "name": "Netflix TechBlog"
+   },
+   "author": null,
+   "url": "https://example.com/4",
+   "related": [
+    {
+     "sourceId": "hn",
+     "sourceName": "Hacker News (discusión)",
+     "url": "https://news.ycombinator.com/item?id=4"
+    }
+   ],
+   "publishedAt": "2026-12-08T10:00:00Z",
+   "readingMinutes": 5,
+   "basis": "full",
+   "isUpdate": false
+  },
+  {
+   "id": "0e48857f9f91",
+   "section": "general",
+   "contentType": "news",
+   "level": "optional",
+   "score": 48,
+   "ratings": {
+    "relevance": 4,
+    "impact": 3,
+    "actionability": 3
+   },
+   "title": "Una herramienta de terminal que vale la pena mirar",
+   "originalTitle": "Original Una herramienta de terminal que vale la pena mirar",
+   "whatHappened": "Resumen de prueba número 5. Cuenta qué pasó en dos oraciones cortas.",
+   "plainAnalogy": null,
+   "glossary": [],
+   "whyItMatters": "Te importa porque es la prueba 5.",
+   "action": {
+    "type": "learn",
+    "text": "Leé la documentación."
+   },
+   "tags": [
+    "cli"
+   ],
+   "source": {
+    "id": "lobsters",
+    "name": "Lobsters"
+   },
+   "author": null,
+   "url": "https://example.com/5",
+   "related": [
+    {
+     "sourceId": "hn",
+     "sourceName": "Hacker News (discusión)",
+     "url": "https://news.ycombinator.com/item?id=5"
+    }
+   ],
+   "publishedAt": "2026-12-08T10:00:00Z",
+   "readingMinutes": 5,
+   "basis": "full",
+   "isUpdate": false
+  },
+  {
+   "id": "a6b81a077c6c",
+   "section": "experiences",
+   "contentType": "news",
+   "level": "optional",
+   "score": 45,
+   "ratings": {
+    "relevance": 4,
+    "impact": 3,
+    "actionability": 3
+   },
+   "title": "<img src=x onerror=alert('xss')> Alguien cuenta su primera entrevista",
+   "originalTitle": "Original <img src=x onerror=alert('xss')> Alguien cuenta su primera entrevista",
+   "whatHappened": "<script>alert('xss')</script> Texto con etiquetas que no deben ejecutarse.",
+   "plainAnalogy": null,
+   "glossary": [],
+   "whyItMatters": "Te importa porque es la prueba 6.",
+   "action": {
+    "type": "learn",
+    "text": "Leé la documentación."
+   },
+   "tags": [
+    "career"
+   ],
+   "source": {
+    "id": "devto-career",
+    "name": "DEV"
+   },
+   "author": null,
+   "url": "javascript:alert('xss')",
+   "related": [
+    {
+     "sourceId": "x",
+     "sourceName": "Enlace raro",
+     "url": "javascript:alert(2)"
+    }
+   ],
+   "publishedAt": "2026-12-08T10:00:00Z",
+   "readingMinutes": 5,
+   "basis": "full",
+   "isUpdate": false
+  }
+ ]
+}

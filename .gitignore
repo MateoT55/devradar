@@ -12,3 +12,4 @@ tests/e2e/playwright-report/
 .env.*
 secrets.json
 _site/
+tests/e2e/test-results/

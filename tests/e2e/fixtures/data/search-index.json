@@ -1,0 +1,127 @@
+{
+ "schemaVersion": 1,
+ "updatedAt": "2026-12-08T09:30:00Z",
+ "items": [
+  {
+   "id": "131616413ff6",
+   "date": "2026-12-08",
+   "section": "dotnet",
+   "level": "must",
+   "score": 88,
+   "title": "EF Core 10 junta las consultas en un solo viaje",
+   "tags": [
+    "efcore"
+   ],
+   "sourceId": "dotnet-blog",
+   "sourceName": ".NET Blog",
+   "url": "https://example.com/1",
+   "contentType": "release"
+  },
+  {
+   "id": "904bec712ae0",
+   "date": "2026-12-08",
+   "section": "ai",
+   "level": "must",
+   "score": 84,
+   "title": "Un agente de código que escribe tests por vos",
+   "tags": [
+    "agents",
+    "testing"
+   ],
+   "sourceId": "simon-willison",
+   "sourceName": "Simon Willison",
+   "url": "https://example.com/2",
+   "contentType": "agent-launch"
+  },
+  {
+   "id": "b7787e813c1a",
+   "date": "2026-12-08",
+   "section": "ai-world",
+   "level": "important",
+   "score": 72,
+   "title": "Sale un modelo nuevo que promete razonar mejor",
+   "tags": [
+    "llm"
+   ],
+   "sourceId": "openai-news",
+   "sourceName": "OpenAI News",
+   "url": "https://example.com/3",
+   "contentType": "model-launch"
+  },
+  {
+   "id": "6775bc1338fa",
+   "date": "2026-12-08",
+   "section": "architecture",
+   "level": "important",
+   "score": 65,
+   "title": "Cómo Netflix reintenta sin tumbar sus servicios",
+   "tags": [
+    "resilience"
+   ],
+   "sourceId": "netflix-tech",
+   "sourceName": "Netflix TechBlog",
+   "url": "https://example.com/4",
+   "contentType": "news"
+  },
+  {
+   "id": "0e48857f9f91",
+   "date": "2026-12-08",
+   "section": "general",
+   "level": "optional",
+   "score": 48,
+   "title": "Una herramienta de terminal que vale la pena mirar",
+   "tags": [
+    "cli"
+   ],
+   "sourceId": "lobsters",
+   "sourceName": "Lobsters",
+   "url": "https://example.com/5",
+   "contentType": "news"
+  },
+  {
+   "id": "a6b81a077c6c",
+   "date": "2026-12-08",
+   "section": "experiences",
+   "level": "optional",
+   "score": 45,
+   "title": "<img src=x onerror=alert('xss')> Alguien cuenta su primera entrevista",
+   "tags": [
+    "career"
+   ],
+   "sourceId": "devto-career",
+   "sourceName": "DEV",
+   "url": "javascript:alert('xss')",
+   "contentType": "news"
+  },
+  {
+   "id": "8e03221b44a1",
+   "date": "2026-12-07",
+   "section": "ai-world",
+   "level": "important",
+   "score": 70,
+   "title": "Un laboratorio publica un modelo abierto",
+   "tags": [
+    "open-weights"
+   ],
+   "sourceId": "hn-ai-world",
+   "sourceName": "Hacker News",
+   "url": "https://example.com/7",
+   "contentType": "model-launch"
+  },
+  {
+   "id": "6a92192aa965",
+   "date": "2026-12-07",
+   "section": "jobs",
+   "level": "optional",
+   "score": 42,
+   "title": "Qué piden las empresas a un junior este mes",
+   "tags": [
+    "jobs"
+   ],
+   "sourceId": "hn-jobs-news",
+   "sourceName": "Hacker News",
+   "url": "https://example.com/8",
+   "contentType": "job-market"
+  }
+ ]
+}
