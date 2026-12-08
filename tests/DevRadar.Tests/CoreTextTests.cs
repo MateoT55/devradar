@@ -91,3 +91,14 @@ public class NumberCheckerTests
     [Fact]
     public void Version_with_trailing_zero_matches() => Assert.Empty(NumberChecker.FindMissing(".NET 10.0", "Announcing .NET 10"));
 }
+
+public class UrlCleanTests
+{
+    [Fact]
+    public void Published_link_keeps_www_and_path_but_drops_tracking()
+    {
+        Assert.Equal("https://www.infoq.com/podcasts/x/?id=3",
+            UrlCanonicalizer.Clean("https://www.infoq.com/podcasts/x/?utm_source=rss&id=3#comments"));
+        Assert.Equal(UrlCanonicalizer.Canonicalize("https://www.infoq.com/podcasts/x/"), UrlCanonicalizer.Canonicalize("https://infoq.com/podcasts/x"));
+    }
+}

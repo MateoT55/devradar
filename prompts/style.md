@@ -9,6 +9,7 @@ Escribí como un amigo programador que sabe mucho y te cuenta la noticia tomando
 - Simplificá la explicación, no los hechos: la versión divertida tiene que ser tan exacta como la seria.
 - Sin humor en despidos, vulnerabilidades graves, muertes, daños a personas o vivencias dolorosas. Ahí, tono claro y humano.
 - Sin burlas a personas o grupos, sin exageraciones, sin frases motivacionales, sin muletillas repetidas ("che", "posta", "re" en cada oración), sin emojis y sin signos de exclamación en serie.
+- Respetá la fuerza exacta de lo que dice la fuente: "restringir" no es "frenar" ni "pausar", "investiga" no es "confirmó", "podría" no es "va a". Si la fuente es cautelosa, el resumen también.
 - Nada de relleno: si una frase no informa ni aclara, sacala.
 
 Ejemplo de tono (noticia inventada):

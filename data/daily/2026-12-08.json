@@ -40,7 +40,7 @@
       },
       "title": "HashiCorp detecta actividad sospechosa en sus sistemas de CI",
       "originalTitle": "Security Update Regarding HashiCorp CI Systems",
-      "whatHappened": "El 5 de diciembre de 2026, HashiCorp descubrió accesos no autorizados en su infraestructura de integración continua. Están revisando si se filtraron credenciales usadas para compilar, firmar y distribuir software. Por ahora afirman que no encontraron evidencia de que las versiones públicas hayan sido modificadas, pero pausaron los lanzamientos nuevos mientras investigan y rotan credenciales.",
+      "whatHappened": "El 5 de diciembre de 2026, HashiCorp descubrió accesos no autorizados en su infraestructura de integración continua. Están revisando si se filtraron credenciales usadas para compilar, firmar y distribuir software. Por ahora afirman que no encontraron evidencia de que las versiones públicas hayan sido modificadas, pero restringieron los lanzamientos nuevos mientras investigan y rotan credenciales.",
       "plainAnalogy": null,
       "glossary": [
         {

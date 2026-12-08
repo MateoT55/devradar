@@ -9,8 +9,9 @@ public sealed class Normalizer(Func<string, string> htmlToText, int maxContentCh
     /// <summary>Returns null when the item cannot be used (bad URL, empty title or no date).</summary>
     public Candidate? Normalize(RawItem raw, SourceDefinition source)
     {
-        var url = UrlCanonicalizer.Canonicalize(raw.Url);
-        if (url is null) return null;
+        var canonical = UrlCanonicalizer.Canonicalize(raw.Url);
+        var url = UrlCanonicalizer.Clean(raw.Url);
+        if (canonical is null || url is null) return null;
         var title = TextTools.CollapseWhitespace(htmlToText(raw.Title));
         if (title.Length == 0 || raw.PublishedAt is null) return null;
 
@@ -19,7 +20,7 @@ public sealed class Normalizer(Func<string, string> htmlToText, int maxContentCh
 
         return new Candidate
         {
-            Id = UrlCanonicalizer.StableId(url),
+            Id = UrlCanonicalizer.StableId(canonical),
             SourceId = source.Id,
             SourceName = source.Name,
             SourceType = source.Type,
@@ -31,7 +32,7 @@ public sealed class Normalizer(Func<string, string> htmlToText, int maxContentCh
             Language = raw.Language ?? TextTools.DetectLanguage(title + ". " + content, source.Language),
             Points = raw.Points,
             CommentCount = raw.CommentCount,
-            DiscussionUrl = UrlCanonicalizer.Canonicalize(raw.DiscussionUrl),
+            DiscussionUrl = UrlCanonicalizer.Clean(raw.DiscussionUrl),
             ExternalId = raw.ExternalId,
             SourceTags = raw.SourceTags.Select(NormalizeTag).Where(t => t.Length > 0).Distinct().Take(5).ToList(),
             DefaultSection = source.DefaultSection,
