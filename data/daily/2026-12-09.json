@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "type": "daily",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T22:41:23.4436094+00:00",
+  "mode": "ai",
+  "model": "gemini-3.8-flash",
+  "notice": null,
+  "stats": {
+    "sourcesOk": 45,
+    "sourcesFailed": 0,
+    "collected": 204,
+    "candidates": 120,
+    "published": 4,
+    "aiCalls": 8,
+    "words": 798
+  },
+  "brief": {
+    "headline": "Día de parches críticos en .NET y trucos para no fundirte usando inteligencia artificial en tus proyectos.",
+    "conclusion": "Primero lo urgente: andá directo a revisar tus APIs porque Microsoft lanzó parches de seguridad para .NET 10 y 11, mientras que .NET 8 y 9 ya no tienen soporte. Una vez blindado el backend, mirá la integración de vLLM con Aspire para correr modelos abiertos desde C# sin depender de APIs externas. Y si ya experimentás con agentes como Claude Code, el truco de Spotify para filtrar lecturas con modelos baratos te va a ahorrar dolores de cabeza en la factura.",
+    "itemIds": [
+      "a8cc78340e8c",
+      "937217d52dd3",
+      "12c64f3e7aae",
+      "dffb78c814c9"
+    ]
+  },
+  "items": [
+    {
+      "id": "a8cc78340e8c",
+      "section": "dotnet",
+      "contentType": "release",
+      "level": "must",
+      "score": 99,
+      "ratings": {
+        "relevance": 5,
+        "impact": 5,
+        "actionability": 5
+      },
+      "title": "Parches urgentes de diciembre para .NET 10 y 11: .NET 8 y 9 ya no reciben soporte",
+      "originalTitle": ".NET and .NET Framework December 2026 servicing updates",
+      "whatHappened": "Microsoft publicó las actualizaciones mensuales de servicio para .NET 10 y .NET 11 con múltiples correcciones de seguridad. Cubren varias fallas críticas, entre ellas ataques de denegación de servicio en ASP.NET Core y ejecución remota de código. Además, recordaron que .NET 8 y .NET 9 llegaron al fin de su soporte el 10 de noviembre de 2026, por lo que quedaron sin parches.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "Denial of Service (DoS)",
+          "meaning": "Ataque que satura un servidor con tráfico o pedidos pesados para dejarlo fuera de servicio."
+        },
+        {
+          "term": "Remote Code Execution (RCE)",
+          "meaning": "Vulnerabilidad grave que permite a un atacante ejecutar código propio en el servidor afectado."
+        }
+      ],
+      "whyItMatters": "Si tenés APIs en producción con .NET 8 o 9, estás expuesto a vulnerabilidades sin solución oficial. Tenés que migrar a .NET 10 u 11 y actualizar tus paquetes de NuGet cuanto antes.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Actualizá tus SDK y runtimes a las versiones 10.0.16 u 11.0.1, y subí paquetes como System.Net.Http.WinHttpHandler."
+      },
+      "tags": [
+        "dotnet",
+        "security"
+      ],
+      "source": {
+        "id": "dotnet-blog",
+        "name": ".NET Blog"
+      },
+      "author": "Jamshed Damkewala, Rahul Bhandari (MSFT), Tara Overfield",
+      "url": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/",
+      "related": [],
+      "publishedAt": "2026-12-08T22:35:06+00:00",
+      "readingMinutes": 2,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "937217d52dd3",
+      "section": "dotnet",
+      "contentType": "tool",
+      "level": "must",
+      "score": 84,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 4
+      },
+      "title": "Corré modelos abiertos de IA en .NET y Aspire con la nueva integración de vLLM",
+      "originalTitle": "Serve open models with vLLM, .NET, and Aspire",
+      "whatHappened": "Aspire Community Toolkit sumó soporte para vLLM, un servidor de inferencia de código abierto que expone APIs compatibles con OpenAI. Con pocas líneas de C# en el AppHost de Aspire, podés orquestar contenedores para correr modelos como Qwen3 tanto en GPU como en CPU. Esto te permite conectar aplicaciones .NET directamente a modelos abiertos sin depender de servicios de terceros.",
+      "plainAnalogy": "Es como poner tu propio generador eléctrico en el patio en vez de pagarle la factura de luz a una empresa: vos manejás el consumo y los datos quedan en tu casa.",
+      "glossary": [
+        {
+          "term": "Inference server",
+          "meaning": "Programa optimizado para cargar un modelo de IA en memoria y responder consultas vía HTTP."
+        },
+        {
+          "term": "Continuous batching",
+          "meaning": "Técnica que suma nuevos pedidos a lotes que ya se están procesando para no desaprovechar la placa de video."
+        }
+      ],
+      "whyItMatters": "Te permite armar soluciones de IA y búsqueda semántica con tus propios documentos respetando la privacidad de los datos, usando C# y la infraestructura estándar de .NET Aspire.",
+      "action": {
+        "type": "try",
+        "text": "Probá instalar CommunityToolkit.Aspire.Hosting.VLLM en un proyecto Aspire y levantá un modelo de Hugging Face en local."
+      },
+      "tags": [
+        "dotnet",
+        "aspnet-core",
+        "ai",
+        "llm"
+      ],
+      "source": {
+        "id": "dotnet-blog",
+        "name": ".NET Blog"
+      },
+      "author": "Luis Quintanilla",
+      "url": "https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/",
+      "related": [],
+      "publishedAt": "2026-12-09T18:05:00+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "12c64f3e7aae",
+      "section": "ai",
+      "contentType": "case-study",
+      "level": "must",
+      "score": 83,
+      "ratings": {
+        "relevance": 5,
+        "impact": 4,
+        "actionability": 3
+      },
+      "title": "Cómo Spotify recortó un 90% el consumo de tokens en Claude Code con Portal",
+      "originalTitle": "How Spotify Used Portal to Reduce Claude Code Tokens by 90%",
+      "whatHappened": "Al usar agentes de código como Claude Code, leer repositorios enteros o generar archivos repetitivos quema miles de tokens caros. Para frenar ese gasto, Spotify armó \u0027Portal\u0027, un sistema que delega la lectura pesada y tareas sencillas a un modelo más económico como Gemini 2.5 Flash con temperatura 0.2. Claude recibe solo un resumen compacto con lo necesario y se concentra en el razonamiento complejo.",
+      "plainAnalogy": "En un estudio jurídico, el abogado principal no lee caja por caja del archivo: pone a un asistente a buscar las fojas clave y él solo analiza lo importante.",
+      "glossary": [
+        {
+          "term": "Agentic loop",
+          "meaning": "Ciclo repetitivo donde un modelo de IA consulta herramientas, analiza resultados y decide la siguiente acción."
+        },
+        {
+          "term": "Context window",
+          "meaning": "Límite de texto, instrucciones y código que un modelo de IA puede procesar en una sola interacción."
+        }
+      ],
+      "whyItMatters": "Al diseñar sistemas o agentes de software con LLMs, rutear tareas mecánicas a modelos más chicos abarata drásticamente los costos de operar con inteligencia artificial.",
+      "action": {
+        "type": "learn",
+        "text": "Leé sobre patrones de model routing para entender cómo separar tareas mecánicas de I/O de las de razonamiento profundo."
+      },
+      "tags": [
+        "ai",
+        "coding-agents"
+      ],
+      "source": {
+        "id": "bytebytego",
+        "name": "ByteByteGo"
+      },
+      "author": "ByteByteGo",
+      "url": "https://blog.bytebytego.com/p/how-spotify-used-portal-to-reduce",
+      "related": [],
+      "publishedAt": "2026-12-09T16:31:01+00:00",
+      "readingMinutes": 6,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "dffb78c814c9",
+      "section": "architecture",
+      "contentType": "tool",
+      "level": "important",
+      "score": 79,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Protegé la seguridad de tus repositorios en dos minutos con gh secure",
+      "originalTitle": "Secure your repository in two minutes with gh secure",
+      "whatHappened": "GitHub Security Lab lanzó gh secure, una extensión oficial y gratuita para la consola de GitHub CLI. Con un solo comando revisa repositorios públicos y activa cinco medidas clave: protección de ramas, reporte privado de vulnerabilidades, escaneo de secretos con bloqueo de push, alertas de Dependabot y análisis de código con CodeQL. Funciona modificando la configuración del repositorio sin alterar tu código.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "Push protection",
+          "meaning": "Filtro que te frena el commit si detecta por accidente una contraseña o API key antes de subirla."
+        },
+        {
+          "term": "CodeQL",
+          "meaning": "Herramienta que analiza el código fuente buscando patrones de fallas comunes como inyecciones SQL."
+        }
+      ],
+      "whyItMatters": "Como backend junior es fácil olvidarse de asegurar los repositorios; esta herramienta te deja las ramas protegidas y el escaneo de credenciales configurado en segundos sin tocar la web.",
+      "action": {
+        "type": "try",
+        "text": "Instalá la extensión con \u0027gh extension install GitHubSecurityLab/gh-secure\u0027 y probala en tus repositorios con el flag --dry-run."
+      },
+      "tags": [
+        "security",
+        "dotnet"
+      ],
+      "source": {
+        "id": "github-blog-ai",
+        "name": "GitHub Blog: IA y ML"
+      },
+      "author": "Xavier René-Corail",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "related": [],
+      "publishedAt": "2026-12-08T20:06:26+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    }
+  ]
+}

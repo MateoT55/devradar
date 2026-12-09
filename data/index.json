@@ -1,7 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T20:43:02.3759241+00:00",
+  "updatedAt": "2026-12-09T22:41:23.4979505+00:00",
   "daily": [
+    {
+      "date": "2026-12-09",
+      "mode": "ai",
+      "published": 4,
+      "headline": "Día de parches críticos en .NET y trucos para no fundirte usando inteligencia artificial en tus proyectos.",
+      "generatedAt": "2026-12-09T22:41:23.4436094+00:00"
+    },
     {
       "date": "2026-12-08",
       "mode": "ai",
