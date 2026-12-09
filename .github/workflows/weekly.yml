@@ -3,6 +3,7 @@ name: Informe semanal
 on:
   schedule:
     - cron: '23 21 * * 0'  # domingo 18:23 en Argentina
+    - cron: '23 1 * * 1'   # domingo 22:23, respaldo: no hace nada si el informe ya existe
   workflow_dispatch:
     inputs:
       force:

@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: '17 9 * * *'   # 06:17 en Argentina
     - cron: '47 10 * * *'  # 07:47, segundo intento: no hace nada si la edición ya está completa
+    # Respaldo: GitHub a veces no dispara los horarios programados.
+    - cron: '23 13 * * *'  # 10:23
+    - cron: '41 16 * * *'  # 13:41
   workflow_dispatch:
     inputs:
       force:
