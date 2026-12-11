@@ -89,3 +89,9 @@ Total: 45 fuentes habilitadas, al menos 3 por sección.
 - Con Gemini saturado, Flash tardó hasta 2 minutos por lote: el workflow diario tiene 45 minutos de límite.
 - Revisión de la primera edición real (5 noticias): resúmenes fieles a los títulos y extractos, números verificados contra la fuente, tono rioplatense correcto, sin relleno ni exageraciones. Ninguna salió como imprescindible, lo que es coherente con un día sin noticias críticas de .NET. Quedaron pocas noticias por los rechazos del detector de enlaces, ya corregido.
 - El feed de DeepMind llega comprimido con gzip: los clientes HTTP de fuentes descomprimen automáticamente.
+
+## Alertas de seguridad de dependencias (2026-12-10)
+
+- Microsoft publicó dos alertas altas para `System.Text.Json` 11.0.0 (CVE-2026-128145 y CVE-2026-136570). Con `TreatWarningsAsErrors`, el aviso NU1903 frenó el build de la edición diaria. Se actualizó a 11.0.1 (vía `Microsoft.Extensions.Hosting` y `System.ServiceModel.Syndication` 11.0.1).
+- Los workflows de datos compilan con `-p:DevRadarDataRun=true`, que deja NU1901-NU1904 como advertencias: una alerta publicada de noche no puede dejar el día sin edición. El CI sigue tratándolas como error, así que la alerta pone el CI en rojo y se actualiza la dependencia.
+- GitHub no disparó ningún horario programado el 2026-12-10 (hubo incidentes en sus servicios) y los del 9 corrieron con horas de demora. Hay 4 horarios diarios; si ninguno corre, se lanza a mano.
