@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "type": "daily",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-11T02:35:51.122127+00:00",
+  "mode": "ai",
+  "model": "gemini-3.8-flash",
+  "notice": null,
+  "stats": {
+    "sourcesOk": 45,
+    "sourcesFailed": 0,
+    "collected": 213,
+    "candidates": 120,
+    "published": 5,
+    "aiCalls": 10,
+    "words": 708
+  },
+  "brief": {
+    "headline": null,
+    "conclusion": null,
+    "itemIds": []
+  },
+  "items": [
+    {
+      "id": "f4499d5192c5",
+      "section": "dotnet",
+      "contentType": "security",
+      "level": "must",
+      "score": 92,
+      "ratings": {
+        "relevance": 4,
+        "impact": 5,
+        "actionability": 5
+      },
+      "title": "Falla crítica en .NET permite ejecutar código remoto al reutilizar sockets",
+      "originalTitle": "[high] Microsoft Security Advisory CVE-2026-133293 - .NET Remote Code Execution Vulnerability (Microsoft.NETCore.App.Runtime.win-arm64, Microsoft.NETCore.App.Runtime.win-x64, Microsoft.NETCore.App.Runtime.win-x86)",
+      "whatHappened": "Microsoft publicó un aviso de seguridad por una vulnerabilidad grave en .NET sobre Windows. El problema ocurre si reutilizás una instancia de SocketAsyncEventArgs después de SendPacketsAsync, ya que quedan punteros viejos en memoria. Esto permite que un atacante ejecute código a través de la red.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "Use After Free",
+          "meaning": "Error de memoria donde el programa sigue usando un puntero después de haber liberado el espacio al que apuntaba."
+        },
+        {
+          "term": "Runtime",
+          "meaning": "El entorno de ejecución necesario para que tus aplicaciones compiladas en .NET puedan correr."
+        }
+      ],
+      "whyItMatters": "Si tenés APIs o servicios en Windows con .NET 10 u 11, tu servidor queda expuesto. Las apps autocontenidas exigen recompilar y redesplegar; no alcanza con actualizar la máquina.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Actualizá a las versiones parcheadas (10.0.16 u 11.0.1) y redesplegá tus aplicaciones autocontenidas en Windows."
+      },
+      "tags": [
+        "security",
+        "csharp",
+        "sockets"
+      ],
+      "source": {
+        "id": "nuget-advisories",
+        "name": "Alertas de seguridad NuGet (GitHub)"
+      },
+      "author": null,
+      "url": "https://github.com/advisories/GHSA-f3q6-ghr7-mw27",
+      "related": [],
+      "publishedAt": "2026-12-10T00:33:48+00:00",
+      "readingMinutes": 2,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "b7d767108942",
+      "section": "ai",
+      "contentType": "tool",
+      "level": "must",
+      "score": 87,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Anthropic aconseja podar los prompts complejos en agentes para Claude",
+      "originalTitle": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses",
+      "whatHappened": "Anthropic sostiene que sobrecargar de reglas y verificaciones a los agentes con modelos nuevos solo infla los costos sin mejorar resultados. Según sus pruebas en un soporte técnico ficticio, agregar un revisor para cada llamada a herramientas encareció el costo un 89% sin sumar precisión. Para corregirlo, sumaron comandos de auditoría en Claude Code.",
+      "plainAnalogy": "Es como ponerle tres supervisores a un empleado experimentado para que vigilen cada renglón que escribe: gastás el triple y hace el mismo trabajo.",
+      "glossary": [
+        {
+          "term": "Harness",
+          "meaning": "La estructura de código y configuración que envuelve a un modelo de IA para manejar sus entradas y herramientas."
+        },
+        {
+          "term": "Token",
+          "meaning": "Unidad básica de texto (palabras o pedazos de palabras) que procesa y cobra un modelo de lenguaje."
+        }
+      ],
+      "whyItMatters": "Al crear asistentes con Claude Code o la API, meter prompts interminables o verificadores redundantes dispara tus costos sin darte mejor código.",
+      "action": {
+        "type": "try",
+        "text": "Probá el comando /doctor prompt-audit en Claude Code para detectar reglas obsoletas que estén inflando tu consumo de tokens."
+      },
+      "tags": [
+        "ai",
+        "llm",
+        "claude",
+        "agents"
+      ],
+      "source": {
+        "id": "infoq",
+        "name": "InfoQ"
+      },
+      "author": "Robert Krzaczyński",
+      "url": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/",
+      "related": [],
+      "publishedAt": "2026-12-10T17:59:00+00:00",
+      "readingMinutes": 2,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "a95767737470",
+      "section": "dotnet",
+      "contentType": "security",
+      "level": "must",
+      "score": 86,
+      "ratings": {
+        "relevance": 4,
+        "impact": 4,
+        "actionability": 5
+      },
+      "title": "Vulnerabilidad en Linux permite saltarse la validación TLS en .NET",
+      "originalTitle": "[high] Microsoft Security Advisory CVE-2026-133284 - .NET Security Feature Bypass Vulnerability (Microsoft.NETCore.App.Runtime.linux-arm, Microsoft.NETCore.App.Runtime.linux-arm64, Microsoft.NETCore.App.Runtime.linux-musl-arm)",
+      "whatHappened": "Microsoft advirtió sobre una falla de severidad alta en .NET corriendo sobre Linux. El error radica en una validación incorrecta de las respuestas OCSP, lo que permite saltarse la autenticación de certificados TLS. Afecta a versiones puntuales de .NET 10 y .NET 11 en todas sus arquitecturas.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "OCSP",
+          "meaning": "Protocolo para consultar en tiempo real si un certificado digital de seguridad fue revocado."
+        },
+        {
+          "term": "TLS",
+          "meaning": "Protocolo criptográfico que cifra y asegura la comunicación de datos en la red."
+        }
+      ],
+      "whyItMatters": "La mayoría de los contenedores Docker con ASP.NET Core corren sobre Linux. Si consumís o exponés servicios TLS ahí, la identidad de los certificados puede verse comprometida.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Revisá tus contenedores Linux y actualizá el runtime de .NET a 10.0.16 o 11.0.1 para mantener seguras las conexiones TLS."
+      },
+      "tags": [
+        "security",
+        "csharp",
+        "linux",
+        "tls"
+      ],
+      "source": {
+        "id": "nuget-advisories",
+        "name": "Alertas de seguridad NuGet (GitHub)"
+      },
+      "author": null,
+      "url": "https://github.com/advisories/GHSA-qq45-j3hf-6c4j",
+      "related": [],
+      "publishedAt": "2026-12-11T00:16:22+00:00",
+      "readingMinutes": 3,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "5f42d257efc8",
+      "section": "dotnet",
+      "contentType": "security",
+      "level": "important",
+      "score": 86,
+      "ratings": {
+        "relevance": 4,
+        "impact": 4,
+        "actionability": 5
+      },
+      "title": "Falla en ASP.NET Core en Linux abre la puerta a escalada de privilegios",
+      "originalTitle": "[high] Microsoft Security Advisory CVE-2026-133290 - ASP.NET Core Elevation of Privilege Vulnerability (Microsoft.NETCore.App.Runtime.linux-arm, Microsoft.NETCore.App.Runtime.linux-arm64, Microsoft.NETCore.App.Runtime.linux-musl-arm)",
+      "whatHappened": "Una vulnerabilidad en ASP.NET Core sobre plataformas Linux permite que usuarios autenticados eleven sus permisos indebidamente. Al usar autenticación Negotiate, el sistema puede fallar al asociar los identificadores de seguridad de LDAP con el usuario autenticado en Kerberos. Microsoft ya publicó parches para solucionarlo.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "Kerberos",
+          "meaning": "Protocolo de autenticación de red que usa tickets para permitir la comunicación segura entre identidades."
+        },
+        {
+          "term": "LDAP",
+          "meaning": "Protocolo para buscar y gestionar información sobre usuarios y permisos en un directorio centralizado."
+        }
+      ],
+      "whyItMatters": "En entornos empresariales es común usar Kerberos y LDAP para controlar accesos. Si tu API corre en Linux con este esquema, un usuario con permisos bajos podría conseguir privilegios indebidos.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Actualizá tus paquetes de runtime de .NET 10 a 10.0.16 o de .NET 11 a 11.0.1 si usás autenticación corporativa en Linux."
+      },
+      "tags": [
+        "aspnet-core",
+        "security",
+        "csharp",
+        "linux"
+      ],
+      "source": {
+        "id": "nuget-advisories",
+        "name": "Alertas de seguridad NuGet (GitHub)"
+      },
+      "author": null,
+      "url": "https://github.com/advisories/GHSA-h75v-rcgg-854x",
+      "related": [],
+      "publishedAt": "2026-12-11T00:06:57+00:00",
+      "readingMinutes": 3,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "a7ae5216fc24",
+      "section": "ai",
+      "contentType": "tutorial",
+      "level": "important",
+      "score": 75,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Cómo conectar Claude Code a la documentación interna de tu equipo",
+      "originalTitle": "Cómo darle a Claude Code acceso a la wiki de tu equipo (MCP, paso a paso)",
+      "whatHappened": "Un tutorial muestra cómo darle acceso de lectura y escritura a Claude Code sobre la wiki de código abierto Folio mediante el protocolo MCP. La herramienta permite consultar arquitectura o crear páginas de notas de versión usando tokens, plugins u OAuth. Cada cambio que genera el modelo queda guardado como un commit en Git.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "MCP",
+          "meaning": "Protocolo estándar que permite a los asistentes de inteligencia artificial conectarse con herramientas y datos externos."
+        }
+      ],
+      "whyItMatters": "Te permite darle contexto vivo de arquitectura y despliegue a Claude Code para que entienda las reglas de tu backend sin tener que pegarle texto a mano en cada charla.",
+      "action": {
+        "type": "try",
+        "text": "Probá conectar Folio con el comando de demo mediante claude mcp add para experimentar cómo interactúa con documentación externa."
+      },
+      "tags": [
+        "claude-code",
+        "mcp",
+        "ai-tools",
+        "workflow"
+      ],
+      "source": {
+        "id": "devto-spanish",
+        "name": "DEV: en español"
+      },
+      "author": "Sergii Kravtsov",
+      "url": "https://dev.to/svkravtsov/como-darle-a-claude-code-acceso-a-la-wiki-de-tu-equipo-mcp-paso-a-paso-4n34",
+      "related": [],
+      "publishedAt": "2026-12-10T09:31:56+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    }
+  ]
+}
