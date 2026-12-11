@@ -37,7 +37,7 @@ jobs:
         with:
           global-json-file: global.json
       - name: Compilar
-        run: dotnet build src/DevRadar.Pipeline --configuration Release
+        run: dotnet build src/DevRadar.Pipeline --configuration Release -p:DevRadarDataRun=true
       - name: Ejecutar el pipeline
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

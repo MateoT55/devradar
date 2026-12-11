@@ -8,4 +8,11 @@
     <AnalysisLevel>latest</AnalysisLevel>
     <InvariantGlobalization>false</InvariantGlobalization>
   </PropertyGroup>
+  <!--
+    Scheduled data runs pass -p:DevRadarDataRun=true: a vulnerability advisory published overnight for a dependency
+    (NU1901-NU1904) must not stop the daily edition. CI keeps them as errors, so the alert still turns the build red.
+  -->
+  <PropertyGroup Condition="'$(DevRadarDataRun)' == 'true'">
+    <WarningsNotAsErrors>$(WarningsNotAsErrors);NU1901;NU1902;NU1903;NU1904</WarningsNotAsErrors>
+  </PropertyGroup>
 </Project>
