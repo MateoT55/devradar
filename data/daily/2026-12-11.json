@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "type": "daily",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T03:58:10.5095107+00:00",
+  "mode": "ai",
+  "model": "gemini-3.8-flash",
+  "notice": null,
+  "stats": {
+    "sourcesOk": 45,
+    "sourcesFailed": 0,
+    "collected": 175,
+    "candidates": 120,
+    "published": 4,
+    "aiCalls": 8,
+    "words": 787
+  },
+  "brief": {
+    "headline": "Día cargado de parches en .NET: alertan por fallas de denegación de servicio y ejecución remota de código.",
+    "conclusion": "Hoy toca frenar y revisar dependencias en tus proyectos de backend. Lo primero que tenés que mirar son los parches de System.Text.Json y Newtonsoft.Json, porque procesan datos de entrada en casi cualquier API y un atacante anónimo podría colgarte el servidor consumiendo toda la CPU. Si usás ASP.NET Core Identity, también hay una corrección clave en la normalización de texto que tenés que actualizar. Acordate de que si publicás aplicaciones autocontenidas, no alcanza con actualizar la máquina: hay que recompilar y volver a desplegar.",
+    "itemIds": [
+      "7cac93adfb38",
+      "12e6966bad0d",
+      "18dd93897afe",
+      "4465c1c52823"
+    ]
+  },
+  "items": [
+    {
+      "id": "12e6966bad0d",
+      "section": "dotnet",
+      "contentType": "security",
+      "level": "must",
+      "score": 99,
+      "ratings": {
+        "relevance": 5,
+        "impact": 5,
+        "actionability": 5
+      },
+      "title": "Alerta en ASP.NET Core: parchean una falla de denegación de servicio en Newtonsoft.Json",
+      "originalTitle": "[high] Microsoft Security Advisory CVE-2026-133292 - ASP.NET Core Denial of Service Vulnerability (Microsoft.AspNetCore.Mvc.Formatters.Json, Microsoft.AspNetCore.Mvc.NewtonsoftJson)",
+      "whatHappened": "Microsoft publicó un aviso de seguridad por una falla calificada como alta en ASP.NET Core. Si usás Newtonsoft.Json para procesar peticiones, la deserialización de datos sigue corriendo incluso tras superar el límite de errores del estado del modelo. Un atacante puede mandar peticiones armadas especialmente para consumir CPU de más y colgar el servicio. Para solucionarlo hay que subir de versión los paquetes NuGet afectados y volver a compilar tu aplicación.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "Deserialización",
+          "meaning": "Proceso de convertir un texto con formato (como JSON) en objetos utilizables dentro del código en memoria."
+        },
+        {
+          "term": "Denegación de servicio (DoS)",
+          "meaning": "Ataque que satura los recursos de un servidor para que no pueda responder a los usuarios legítimos."
+        }
+      ],
+      "whyItMatters": "Como desarrollás APIs en ASP.NET Core, si tu proyecto utiliza paquetes independientes de Newtonsoft.Json necesitás actualizar las dependencias NuGet a mano; actualizar solo el runtime de la máquina no corrige la vulnerabilidad.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Revisá las versiones de Microsoft.AspNetCore.Mvc.NewtonsoftJson en tus proyectos y actualizá a las versiones parcheadas (como 10.0.16 u 11.0.1 según corresponda)."
+      },
+      "tags": [
+        "aspnet-core",
+        "security",
+        "cve"
+      ],
+      "source": {
+        "id": "nuget-advisories",
+        "name": "Alertas de seguridad NuGet (GitHub)"
+      },
+      "author": null,
+      "url": "https://github.com/advisories/GHSA-ffhp-5cmr-mj35",
+      "related": [],
+      "publishedAt": "2026-12-10T01:46:58+00:00",
+      "readingMinutes": 2,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "7cac93adfb38",
+      "section": "dotnet",
+      "contentType": "security",
+      "level": "must",
+      "score": 99,
+      "ratings": {
+        "relevance": 5,
+        "impact": 5,
+        "actionability": 5
+      },
+      "title": "Vulnerabilidad en el runtime de .NET: validar entradas JSON o CBOR puede voltear tu servidor",
+      "originalTitle": "[high] Microsoft Security Advisory CVE-2026-128145 - .NET Denial of Service Vulnerability (Microsoft.NETCore.App.Runtime.win-arm64, Microsoft.NETCore.App.Runtime.win-x64, Microsoft.NETCore.App.Runtime.win-x86)",
+      "whatHappened": "Se descubrió una vulnerabilidad de severidad alta que afecta al runtime de .NET y a paquetes como System.Text.Json y System.Formats.Cbor. Un atacante sin autenticarse puede enviar entradas manipuladas de JSON o CBOR para disparar un consumo excesivo de CPU debido a una complejidad algorítmica ineficiente. Microsoft liberó parches tanto para los paquetes independientes como para las distintas arquitecturas del runtime en versiones 10.0 y 11.0.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "CBOR",
+          "meaning": "Formato de intercambio de datos binario, pensado para ser más compacto y rápido de procesar que JSON."
+        },
+        {
+          "term": "Self-contained",
+          "meaning": "Modo de publicar una app de .NET donde se incluye el runtime dentro del propio despliegue, sin depender del sistema."
+        }
+      ],
+      "whyItMatters": "System.Text.Json es el serializador por defecto que usás en cualquier API moderna con .NET. Si publicás aplicaciones self-contained, actualizar el runtime en el servidor no alcanza: tenés que recompilar y redesplegar tu app con los parches.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Actualizá el paquete System.Text.Json o el runtime de tu servidor a las versiones corregidas (10.0.16 u 11.0.1) y redesplegá tus aplicaciones."
+      },
+      "tags": [
+        "dotnet",
+        "security",
+        "cve"
+      ],
+      "source": {
+        "id": "nuget-advisories",
+        "name": "Alertas de seguridad NuGet (GitHub)"
+      },
+      "author": null,
+      "url": "https://github.com/advisories/GHSA-jhxf-6qff-p2jg",
+      "related": [
+        {
+          "sourceId": "nuget-advisories",
+          "sourceName": "Alertas de seguridad NuGet (GitHub)",
+          "url": "https://github.com/advisories/GHSA-v6gj-8rrw-2vg5"
+        },
+        {
+          "sourceId": "nuget-advisories",
+          "sourceName": "Alertas de seguridad NuGet (GitHub)",
+          "url": "https://github.com/advisories/GHSA-mr7c-36pq-2g89"
+        }
+      ],
+      "publishedAt": "2026-12-10T01:42:20+00:00",
+      "readingMinutes": 3,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "18dd93897afe",
+      "section": "dotnet",
+      "contentType": "security",
+      "level": "must",
+      "score": 99,
+      "ratings": {
+        "relevance": 5,
+        "impact": 5,
+        "actionability": 5
+      },
+      "title": "Falla en ASP.NET Core Identity permite provocar denegación de servicio con entradas de texto",
+      "originalTitle": "[high] Microsoft Security Advisory CVE-2026-136580 - ASP.NET Core Denial of Service Vulnerability (Microsoft.AspNetCore.App.Runtime.win-arm64, Microsoft.AspNetCore.App.Runtime.win-x64, Microsoft.AspNetCore.App.Runtime.win-x86)",
+      "whatHappened": "Microsoft emitió una alerta por una falla de severidad alta en ASP.NET Core Identity. El problema está en la normalización de Unicode: un atacante puede mandar texto especialmente preparado que vuelve muy costoso este cálculo, consumiendo la CPU por completo y dejando la app sin responder. Se lanzaron parches para el runtime y para el paquete independiente Microsoft.Extensions.Identity.Core en las ramas 2.3, 10.0 y 11.0.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "Normalización Unicode",
+          "meaning": "Conversión de caracteres equivalentes a una representación estándar para poder comparar textos de manera consistente."
+        },
+        {
+          "term": "ASP.NET Core Identity",
+          "meaning": "Librería estándar de Microsoft para gestionar usuarios, contraseñas, roles y autenticación en aplicaciones .NET."
+        }
+      ],
+      "whyItMatters": "Si usás Identity para registrar y autenticar usuarios en tus proyectos backend, un usuario anónimo podría tirarte el sistema enviando entradas con caracteres especialmente diseñados.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Verificá la versión de Microsoft.Extensions.Identity.Core en tus soluciones y pasala a la versión parcheada indicada en el boletín."
+      },
+      "tags": [
+        "aspnet-core",
+        "security",
+        "cve"
+      ],
+      "source": {
+        "id": "nuget-advisories",
+        "name": "Alertas de seguridad NuGet (GitHub)"
+      },
+      "author": null,
+      "url": "https://github.com/advisories/GHSA-7r29-2rcm-vc52",
+      "related": [
+        {
+          "sourceId": "nuget-advisories",
+          "sourceName": "Alertas de seguridad NuGet (GitHub)",
+          "url": "https://github.com/advisories/GHSA-xvjv-g278-r2pg"
+        },
+        {
+          "sourceId": "nuget-advisories",
+          "sourceName": "Alertas de seguridad NuGet (GitHub)",
+          "url": "https://github.com/advisories/GHSA-rqwp-67g9-2w53"
+        },
+        {
+          "sourceId": "nuget-advisories",
+          "sourceName": "Alertas de seguridad NuGet (GitHub)",
+          "url": "https://github.com/advisories/GHSA-c35g-x539-955v"
+        },
+        {
+          "sourceId": "nuget-advisories",
+          "sourceName": "Alertas de seguridad NuGet (GitHub)",
+          "url": "https://github.com/advisories/GHSA-fq9x-gv3c-8fxr"
+        }
+      ],
+      "publishedAt": "2026-12-10T00:22:11+00:00",
+      "readingMinutes": 3,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "4465c1c52823",
+      "section": "dotnet",
+      "contentType": "security",
+      "level": "important",
+      "score": 83,
+      "ratings": {
+        "relevance": 4,
+        "impact": 4,
+        "actionability": 5
+      },
+      "title": "Falla grave en el viejo .NET Framework permite ejecución remota de código sin autenticación",
+      "originalTitle": ".NET Framework flaw lets unauthenticated attackers run code",
+      "whatHappened": "Una vulnerabilidad en el pipeline de compilación en tiempo de ejecución del viejo .NET Framework permite que atacantes remotos ejecuten código en el servidor enviando una petición maliciosa sin necesidad de identificarse. En los comentarios de Hacker News se señala que afecta a apps desplegadas en IIS y que el organismo británico NCSC alertó sobre explotación activa. Varios usuarios señalan que .NET Core y las versiones modernas a partir de .NET 5 no sufren este problema.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "IIS",
+          "meaning": "Internet Information Services, el servidor web tradicional de Microsoft en entornos Windows."
+        },
+        {
+          "term": "WAF",
+          "meaning": "Web Application Firewall, un filtro de seguridad que bloquea ataques y tráfico malicioso antes de que toquen tu API."
+        }
+      ],
+      "whyItMatters": "Si entrás como junior a mantener sistemas heredados que todavía corren en .NET Framework, tenés que saber que son un blanco vulnerable si están expuestos sin parches o sin protección.",
+      "action": {
+        "type": "read",
+        "text": "Si trabajás con sistemas en .NET Framework tradicional, revisá el estado de los parches y seguí de cerca las alertas de seguridad de tu infraestructura."
+      },
+      "tags": [
+        "dotnet-framework",
+        "security",
+        "vulnerability"
+      ],
+      "source": {
+        "id": "hn-front",
+        "name": "Hacker News: lo más votado"
+      },
+      "author": "testemailfordg2",
+      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "related": [],
+      "publishedAt": "2026-12-09T21:03:04+00:00",
+      "readingMinutes": 0,
+      "basis": "excerpt",
+      "isUpdate": false
+    }
+  ]
+}

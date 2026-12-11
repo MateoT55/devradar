@@ -1,7 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T02:35:51.1649345+00:00",
+  "updatedAt": "2026-12-11T03:58:10.5650944+00:00",
   "daily": [
+    {
+      "date": "2026-12-11",
+      "mode": "ai",
+      "published": 4,
+      "headline": "Día cargado de parches en .NET: alertan por fallas de denegación de servicio y ejecución remota de código.",
+      "generatedAt": "2026-12-11T03:58:10.5095107+00:00"
+    },
     {
       "date": "2026-12-10",
       "mode": "ai",
