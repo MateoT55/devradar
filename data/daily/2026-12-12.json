@@ -1,0 +1,297 @@
+{
+  "schemaVersion": 1,
+  "type": "daily",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T03:49:27.9651306+00:00",
+  "mode": "ai",
+  "model": "gemini-3.8-flash",
+  "notice": null,
+  "stats": {
+    "sourcesOk": 45,
+    "sourcesFailed": 0,
+    "collected": 179,
+    "candidates": 120,
+    "published": 6,
+    "aiCalls": 7,
+    "words": 964
+  },
+  "brief": {
+    "headline": "Día cargado en .NET con parches urgentes de seguridad en QUIC y optimizaciones clave para tu código e IA",
+    "conclusion": "Lo primero que tenés que mirar hoy es la seguridad: hay fallos críticos de Use After Free en MsQuic que permiten ejecutar código remoto en .NET sin pedir permisos, así que toca revisar versiones y compilar de nuevo las apps self-contained. Si usás servicios de IA en Python, ojo también con orjson que tiene fallas sin parchear. Para el código de todos los días, acordate de pasar StringComparison.Ordinal en IndexOf para no matar la CPU al procesar texto. Y si estás armando APIs, organizar tu solución en vertical slices demostró bajar la cantidad de archivos que lee Claude Code y abaratar costos.",
+    "itemIds": [
+      "425f889da9f6",
+      "9bdac3e981d4",
+      "a4ab4564795f",
+      "662f458f4b05",
+      "c35dee7b7cca",
+      "578fdc22c174"
+    ]
+  },
+  "items": [
+    {
+      "id": "425f889da9f6",
+      "section": "dotnet",
+      "contentType": "security",
+      "level": "must",
+      "score": 99,
+      "ratings": {
+        "relevance": 5,
+        "impact": 5,
+        "actionability": 5
+      },
+      "title": "Fallo crítico en .NET para Windows permite ejecutar código remoto mediante QUIC",
+      "originalTitle": "[critical] Microsoft Security Advisory CVE-2026-135352 - Microsoft QUIC Remote Code Execution Vulnerability (Microsoft.NETCore.App.Runtime.win-arm64, Microsoft.NETCore.App.Runtime.win-x64, Microsoft.NETCore.App.Runtime.win-x86)",
+      "whatHappened": "Microsoft publicó un aviso de seguridad crítico calificado con 9.8 en CVSS. Se trata de una falla de tipo Use After Free en el manejo de referencias de MsQuic al actualizar rutas. Afecta al soporte de QUIC en .NET sobre Windows en arquitecturas x86, x64 y Arm64.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "Use After Free",
+          "meaning": "Error donde el programa sigue usando un espacio de memoria que ya fue liberado, permitiendo que se altere la ejecución."
+        },
+        {
+          "term": "QUIC",
+          "meaning": "Protocolo de red moderno basado en UDP pensado para conexiones más rápidas y seguras en la web."
+        }
+      ],
+      "whyItMatters": "Si usás .NET 10.0 u 11.0 en Windows, tus aplicaciones pueden quedar expuestas sin requerir permisos ni interacción del usuario. Además, las apps self-contained no se corrigen solas al actualizar el sistema operativo.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Actualizá el runtime a 10.0.16 o 11.0.1 y recompilá tus aplicaciones self-contained para reemplazar el runtime embebido."
+      },
+      "tags": [
+        "security",
+        "dotnet",
+        "cve"
+      ],
+      "source": {
+        "id": "nuget-advisories",
+        "name": "Alertas de seguridad NuGet (GitHub)"
+      },
+      "author": null,
+      "url": "https://github.com/advisories/GHSA-xgmw-vgg5-rr4v",
+      "related": [
+        {
+          "sourceId": "nuget-advisories",
+          "sourceName": "Alertas de seguridad NuGet (GitHub)",
+          "url": "https://github.com/advisories/GHSA-g8h8-gjm6-rcx9"
+        }
+      ],
+      "publishedAt": "2026-12-11T22:35:41+00:00",
+      "readingMinutes": 3,
+      "basis": "full",
+      "isUpdate": true
+    },
+    {
+      "id": "9bdac3e981d4",
+      "section": "dotnet",
+      "contentType": "security",
+      "level": "must",
+      "score": 92,
+      "ratings": {
+        "relevance": 4,
+        "impact": 5,
+        "actionability": 5
+      },
+      "title": "Alerta crítica en MsQuic: vulnerabilidad de red abre la puerta a ejecución remota",
+      "originalTitle": "[critical] MsQuic use-after-free in NEWCONNECTIONID processing allows remote code execution (microsoft.native.quic.msquic.schannel, microsoft.native.quic.msquic.openssl)",
+      "whatHappened": "Se detectó un fallo crítico en los paquetes de NuGet de MsQuic al procesar NEWCONNECTIONID. El problema radica en un Use After Free que permite a un atacante no autenticado ejecutar código a través de la red sin interacción del usuario.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "CVSS",
+          "meaning": "Sistema estándar que mide del 0 al 10 la gravedad y facilidad de explotación de una vulnerabilidad."
+        }
+      ],
+      "whyItMatters": "Alcanza a versiones de microsoft.native.quic.msquic.openssl y schannel por debajo de 2.5.14 y entre 2.6.0-rc y 2.6.5, librerías que sustentan la comunicación QUIC en .NET.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Subí las dependencias de MsQuic en tus proyectos a las versiones corregidas 2.5.14 o 2.6.5 según corresponda."
+      },
+      "tags": [
+        "security",
+        "nuget",
+        "cve"
+      ],
+      "source": {
+        "id": "nuget-advisories",
+        "name": "Alertas de seguridad NuGet (GitHub)"
+      },
+      "author": null,
+      "url": "https://github.com/advisories/GHSA-4jrm-58g5-fxfv",
+      "related": [],
+      "publishedAt": "2026-12-11T22:35:09+00:00",
+      "readingMinutes": 1,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "a4ab4564795f",
+      "section": "dotnet",
+      "contentType": "security",
+      "level": "must",
+      "score": 86,
+      "ratings": {
+        "relevance": 4,
+        "impact": 4,
+        "actionability": 5
+      },
+      "title": "Vulnerabilidad alta en MsQuic permite denegación de servicio o ejecución de código",
+      "originalTitle": "[high] msquic: Remote pre-auth QUIC path-compaction UAF leading to SYSTEM DoS (microsoft.native.quic.msquic.schannel, microsoft.native.quic.msquic.openssl)",
+      "whatHappened": "GitHub publicó una alerta clasificada como severidad alta vinculada a CVE-2026-139922 en MsQuic. El fallo proviene de un Use After Free previo a la autenticación durante la compactación de rutas, lo que expone a caídas del sistema o ejecución de código mediante la red.",
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": "Impacta a los paquetes de NuGet de MsQuic anteriores a 2.5.14 y entre 2.6.0-rc y 2.6.5. Si tus servicios en .NET procesan tráfico QUIC, quedan vulnerables a ataques remotos.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Verificá si usás paquetes Schannel u OpenSSL de MsQuic y migrá inmediatamente a las versiones 2.5.14 o 2.6.5."
+      },
+      "tags": [
+        "security",
+        "nuget",
+        "cve"
+      ],
+      "source": {
+        "id": "nuget-advisories",
+        "name": "Alertas de seguridad NuGet (GitHub)"
+      },
+      "author": null,
+      "url": "https://github.com/advisories/GHSA-cq3q-3qc2-2cpx",
+      "related": [],
+      "publishedAt": "2026-12-12T00:11:37+00:00",
+      "readingMinutes": 1,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "578fdc22c174",
+      "section": "architecture",
+      "contentType": "analysis",
+      "level": "important",
+      "score": 82,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 4
+      },
+      "title": "Vertical slices en .NET: menos archivos y menor costo al programar con agentes de IA",
+      "originalTitle": "Vertical Slices Aged Better Than Layered Architecture in the AI Era",
+      "whatHappened": "Milan Jovanović comparó Clean Architecture frente a Vertical Slice Architecture usando Claude Code con Opus 5.5 en una API de reservas. Con slices, el agente leyó 81 archivos en vez de 144 y el costo bajó un 10%, pasando de 3.70 a 3.33 dólares en promedio tras 50 ejecuciones.",
+      "plainAnalogy": "En vez de buscar cada ingrediente en cuatro pisos distintos, tenés todo lo necesario para cocinar en un solo cajón.",
+      "glossary": [
+        {
+          "term": "Vertical Slice",
+          "meaning": "Forma de organizar el código agrupando por funcionalidad (comando, lógica y endpoint juntos) en vez de por capas técnicas."
+        },
+        {
+          "term": "Claude Code",
+          "meaning": "Herramienta que ejecuta un modelo de inteligencia artificial como agente para editar y programar directamente sobre el código."
+        }
+      ],
+      "whyItMatters": "Organizar tus módulos en vertical slices facilita el trabajo con asistentes de IA, evita conflictos al editar en paralelo y simplifica la estructura de tu backend en ASP.NET Core.",
+      "action": {
+        "type": "try",
+        "text": "Probá agrupar un endpoint, su comando y su handler en un único archivo dentro de un proyecto de prueba en ASP.NET Core."
+      },
+      "tags": [
+        "dotnet",
+        "architecture",
+        "clean-architecture"
+      ],
+      "source": {
+        "id": "milan-jovanovic",
+        "name": "Milan Jovanović"
+      },
+      "author": "Milan Jovanović",
+      "url": "https://milanjovanovic.tech/blog/vertical-slices-vs-layered-architecture-ai-agents",
+      "related": [],
+      "publishedAt": "2026-12-12T00:00:00+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "662f458f4b05",
+      "section": "architecture",
+      "contentType": "security",
+      "level": "important",
+      "score": 77,
+      "ratings": {
+        "relevance": 3,
+        "impact": 4,
+        "actionability": 5
+      },
+      "title": "Vulnerabilidades críticas sin parche amenazan a orjson, librería con millones de descargas",
+      "originalTitle": "Unpatched critical vulnerabilities in orjson",
+      "whatHappened": "Simon Willison advirtió que orjson contiene vulnerabilidades críticas sin parchar si se procesa JSON de fuentes no confiables. El paquete cuenta con 227 millones de descargas mensuales en PyPI y forma parte de dependencias de proyectos como Streamlit, vLLM, AutoGPT y DSPy.",
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": "Aunque es una librería de Python, muchas herramientas y servicios de IA que se integran con backends dependen de ella, por lo que tus servicios auxiliares podrían estar expuestos.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Si usás herramientas del ecosistema Python o IA, revisá si tienen a orjson y considerá removerlo o migrar al fork meteorjson."
+      },
+      "tags": [
+        "security",
+        "python",
+        "json"
+      ],
+      "source": {
+        "id": "simon-willison",
+        "name": "Simon Willison"
+      },
+      "author": null,
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "related": [],
+      "publishedAt": "2026-12-11T08:30:19+00:00",
+      "readingMinutes": 1,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "c35dee7b7cca",
+      "section": "dotnet",
+      "contentType": "tutorial",
+      "level": "important",
+      "score": 76,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Por qué IndexOf sin parámetros puede ser seis veces más lento en C#",
+      "originalTitle": "One Default Made IndexOf Six Times Slower",
+      "whatHappened": "Al medir el rendimiento de un proceso que leía logs, el autor descubrió que una simple búsqueda con \u0060IndexOf\u0060 consumía más CPU que el parseo de datos. El motivo es que la sobrecarga común de \u0060string.IndexOf\u0060 usa las reglas del idioma actual por defecto, analizando acentos y caracteres especiales. Al cambiarlo explícitamente a comparación ordinal, la ejecución pasó de 34,3 ms a 5,7 ms en 500.000 líneas.",
+      "plainAnalogy": "Es como pedirle a un filólogo que revise un texto buscando sutilezas gramaticales cuando vos solo necesitabas que el guardia de la puerta se fije si el documento tiene el sello exacto.",
+      "glossary": [
+        {
+          "term": "Ordinal",
+          "meaning": "Comparación directa byte a byte de los caracteres, sin considerar reglas lingüísticas, mayúsculas regionales ni acentos."
+        },
+        {
+          "term": "CurrentCulture",
+          "meaning": "Configuración regional activa del hilo, que aplica reglas de idioma específicas al comparar o dar formato a cadenas."
+        }
+      ],
+      "whyItMatters": "En backend .NET es común procesar logs, tokens o cabeceras HTTP. Usar la sobrecarga por defecto de \u0060IndexOf\u0060 desperdicia CPU; pasar \u0060StringComparison.Ordinal\u0060 acelera el código sin esfuerzo.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Pasá siempre StringComparison.Ordinal en IndexOf cuando busques valores técnicos y dejá que los analizadores CA1307 y CA1310 te avisen si te olvidás."
+      },
+      "tags": [
+        "csharp",
+        "performance"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/one-default-made-indexof-six-times-slower-7jf",
+      "related": [],
+      "publishedAt": "2026-12-11T08:13:44+00:00",
+      "readingMinutes": 4,
+      "basis": "full",
+      "isUpdate": false
+    }
+  ]
+}

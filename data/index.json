@@ -1,7 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T03:58:10.5650944+00:00",
+  "updatedAt": "2026-12-12T03:49:28.0083226+00:00",
   "daily": [
+    {
+      "date": "2026-12-12",
+      "mode": "ai",
+      "published": 6,
+      "headline": "Día cargado en .NET con parches urgentes de seguridad en QUIC y optimizaciones clave para tu código e IA",
+      "generatedAt": "2026-12-12T03:49:27.9651306+00:00"
+    },
     {
       "date": "2026-12-11",
       "mode": "ai",
