@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 1,
+  "type": "daily",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T05:22:19.2406153+00:00",
+  "mode": "ai",
+  "model": "gemini-3.8-flash",
+  "notice": null,
+  "stats": {
+    "sourcesOk": 45,
+    "sourcesFailed": 0,
+    "collected": 125,
+    "candidates": 79,
+    "published": 5,
+    "aiCalls": 9,
+    "words": 925
+  },
+  "brief": {
+    "headline": "Cuidá la seguridad de tus llamadas al sistema y hacé volar tus tests y consultas en .NET.",
+    "conclusion": "Primero revisá tus paquetes NuGet: si usás CliInvoke, hay una falla grave que permite escalar privilegios si ejecutás comandos con runners como sudo. Para tu código diario, mirá el truco de aislar handlers en Minimal APIs para acelerar tus pruebas unitarias sin levantar el servidor HTTP. Después podés chusmear cómo encapsular EF Core con una caché propia usando el patrón Decorator y cómo evitar reservar memoria en bucles pesados usando Stopwatch.GetTimestamp.",
+    "itemIds": [
+      "0fc8583b707a",
+      "8d77e2bc45c9",
+      "7b6d63454c57",
+      "9be93d94f19d",
+      "03d527a35611"
+    ]
+  },
+  "items": [
+    {
+      "id": "0fc8583b707a",
+      "section": "dotnet",
+      "contentType": "security",
+      "level": "must",
+      "score": 88,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Falla de seguridad en CliInvoke permite inyección de argumentos y escalado a root",
+      "originalTitle": "[high] CliInvoke has argument injection via missing option terminator in RunnerConfigurationFactory non-shell branch (CliInvoke, AlastairLundy.CliInvoke)",
+      "whatHappened": "Se descubrió una vulnerabilidad de severidad alta (CVE-2026-149199) en los paquetes NuGet CliInvoke y AlastairLundy.CliInvoke. El problema ocurre cuando se ejecutan comandos sin consola usando runners como sudo. Al no incluir el separador \u0022--\u0022 antes de la ruta del archivo, un atacante puede mandar parámetros que empiezan con guión y pasar opciones como \u0022-s\u0022 o \u0022--preserve-env\u0022 para conseguir acceso de root.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "Inyección de argumentos",
+          "meaning": "Fallo donde un atacante mete opciones extrañas en un comando del sistema para cambiar cómo se ejecuta."
+        },
+        {
+          "term": "Terminador de opciones (--)",
+          "meaning": "Marca en la consola que indica que todo lo que viene después es un archivo o comando, no una opción."
+        }
+      ],
+      "whyItMatters": "Si usás librerías para ejecutar comandos del sistema desde .NET con permisos elevados, validar y sanear los argumentos que vienen de usuarios es clave para evitar que tomen el control de tu servidor.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Revisá si tus proyectos usan CliInvoke en versión 3.0.2 o afectadas y evitá pasar rutas sin validar a procesos elevados."
+      },
+      "tags": [
+        "security",
+        "nuget",
+        "csharp"
+      ],
+      "source": {
+        "id": "nuget-advisories",
+        "name": "Alertas de seguridad NuGet (GitHub)"
+      },
+      "author": null,
+      "url": "https://github.com/advisories/GHSA-h4rx-7jm8-fr3g",
+      "related": [],
+      "publishedAt": "2026-12-11T22:31:31+00:00",
+      "readingMinutes": 4,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "7b6d63454c57",
+      "section": "dotnet",
+      "contentType": "tutorial",
+      "level": "important",
+      "score": 70,
+      "ratings": {
+        "relevance": 5,
+        "impact": 2,
+        "actionability": 5
+      },
+      "title": "Cómo armar tu propia caché en memoria con EF Core y el patrón Decorator",
+      "originalTitle": "Build a Custom Cache in C# with EF Core and the Decorator Pattern",
+      "whatHappened": "Spyros Ponaris preparó una guía para implementar desde cero una caché LRU en C# en vez de usar directo IMemoryCache. Muestra cómo manejar desalojos por tiempo (TTL) y evitar consultas duplicadas a la base usando SemaphoreSlim. Para separar las búsquedas con Entity Framework Core del código de la caché, usa el patrón Decorator.",
+      "plainAnalogy": "Es como tener un escritorio chico donde sólo entran los papeles más usados; cuando se llena, mandás al cajón lo que hace más tiempo no tocás.",
+      "glossary": [
+        {
+          "term": "LRU (Least Recently Used)",
+          "meaning": "Estrategia que borra de la memoria los datos que hace más tiempo que no se leen o usan."
+        },
+        {
+          "term": "Patrón Decorator",
+          "meaning": "Diseño que te permite envolver una clase para sumarle funciones (como cachear) sin modificar su código original."
+        }
+      ],
+      "whyItMatters": "Te viene bárbaro para entender qué hace una caché por dentro y aprender a desacoplar tus consultas de base de datos usando patrones de diseño limpios.",
+      "action": {
+        "type": "read",
+        "text": "Leé el tutorial si querés ver cómo combinar SemaphoreSlim con EF Core para no saturar la base en lecturas concurrentes."
+      },
+      "tags": [
+        "csharp",
+        "efcore",
+        "architecture"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Spyros Ponaris",
+      "url": "https://dev.to/stevsharp/build-a-custom-cache-in-c-with-ef-core-and-the-decorator-pattern-371o",
+      "related": [],
+      "publishedAt": "2026-12-12T12:19:52+00:00",
+      "readingMinutes": 8,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "8d77e2bc45c9",
+      "section": "dotnet",
+      "contentType": "tutorial",
+      "level": "important",
+      "score": 70,
+      "ratings": {
+        "relevance": 5,
+        "impact": 2,
+        "actionability": 5
+      },
+      "title": "Hacé tests de handlers en ASP.NET Core 200 veces más rápidos sin levantar el servidor",
+      "originalTitle": "My Handler Test Ran 200x Faster Without a Server",
+      "whatHappened": "Al probar endpoints de Minimal APIs, muchas veces se levanta todo el servidor de pruebas para chequear un simple resultado. El autor comprobó que separando los handlers en métodos estáticos que devuelvan el tipo unión Results\u003C\u003E, se pueden testear de forma directa con pattern matching. Al llamar al método directo en vez de simular el request HTTP, los tests pasaron a ejecutarse 200 veces más rápido.",
+      "plainAnalogy": "En vez de pedir comida por delivery para ver qué menú tienen, vas y le preguntás directo al cocinero.",
+      "glossary": [
+        {
+          "term": "TypedResults",
+          "meaning": "Forma en ASP.NET Core de devolver resultados HTTP con tipos explícitos y seguros en vez de genéricos como IResult."
+        },
+        {
+          "term": "Minimal APIs",
+          "meaning": "Sintaxis compacta de ASP.NET Core para crear endpoints HTTP sin necesidad de armar controladores enteros."
+        }
+      ],
+      "whyItMatters": "Te ayuda a escribir tests unitarios de tu lógica de negocio que corren al instante, dejando los tests de integración pesados solo para revisar el pipeline completo.",
+      "action": {
+        "type": "try",
+        "text": "Probá tipar los retornos de tus Minimal APIs con Results\u003C\u003E y testeá tus casos de NotFound o ValidationProblem de forma directa."
+      },
+      "tags": [
+        "aspnet-core",
+        "testing",
+        "csharp"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/my-handler-test-ran-200x-faster-without-a-server-4dml",
+      "related": [],
+      "publishedAt": "2026-12-12T08:14:09+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "9be93d94f19d",
+      "section": "dotnet",
+      "contentType": "tutorial",
+      "level": "important",
+      "score": 70,
+      "ratings": {
+        "relevance": 5,
+        "impact": 2,
+        "actionability": 5
+      },
+      "title": "Usar Stopwatch dentro de un bucle pesado puede costarte cientos de megabytes en memoria",
+      "originalTitle": "A Stopwatch Per Item Allocated 381 MB to Measure Nothing",
+      "whatHappened": "Para medir la latencia de cada vuelta de un bucle con 10 millones de operaciones, el autor instanció Stopwatch en cada iteración y terminó consumiendo 381 MB de memoria. Esto pasa porque Stopwatch es una clase y reserva memoria en el heap cada vez. Cambió la llamada por el método estático Stopwatch.GetTimestamp() y Stopwatch.GetElapsedTime, logrando exactamente cero allocations de memoria.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "Heap",
+          "meaning": "Zona de memoria administrada donde se guardan los objetos de las clases y que luego limpia el Garbage Collector."
+        },
+        {
+          "term": "Gen0 (Generación 0)",
+          "meaning": "La sección del recolector de basura donde van los objetos recién creados y de corta vida."
+        }
+      ],
+      "whyItMatters": "En tareas backend de alto rendimiento o procesamiento de lotes, instanciar clases dentro de bucles gigantes sobrecarga al recolector de basura y degrada el rendimiento de tu API.",
+      "action": {
+        "type": "learn",
+        "text": "Acordate de usar Stopwatch.GetTimestamp() y Stopwatch.GetElapsedTime para medir tiempo dentro de bucles sin reservar memoria."
+      },
+      "tags": [
+        "csharp",
+        "performance"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/a-stopwatch-per-item-allocated-381-mb-to-measure-nothing-1jnn",
+      "related": [],
+      "publishedAt": "2026-12-12T07:15:40+00:00",
+      "readingMinutes": 4,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "03d527a35611",
+      "section": "ai",
+      "contentType": "tutorial",
+      "level": "important",
+      "score": 70,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 3
+      },
+      "title": "Las cuatro categorías clave para conectar servidores MCP a tus agentes de IA",
+      "originalTitle": "EP236: 9 Popular MCP Servers Every Engineer Should Know",
+      "whatHappened": "ByteByteGo repasó cómo el protocolo MCP permite que los agentes de IA accedan a herramientas externas agrupadas en cuatro áreas: navegador web, archivos y repositorios, documentación y sistemas de producción o bases de datos. Además, anunciaron un taller en vivo gratuito para el 15 de diciembre sobre cómo evaluar agentes de IA de forma confiable.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "MCP",
+          "meaning": "Protocolo estándar para conectar modelos o agentes de inteligencia artificial con herramientas, archivos y bases de datos."
+        },
+        {
+          "term": "Evals",
+          "meaning": "Pruebas estructuradas para medir objetivamente si un modelo de IA cumple bien sus tareas."
+        }
+      ],
+      "whyItMatters": "Aprender a conectar agentes a bases de datos y repositorios te ayuda a sumar automatizaciones e integraciones de IA en proyectos reales de software.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Tené presente el protocolo MCP si vas a crear herramientas o agentes que interactúen con bases de datos o código."
+      },
+      "tags": [
+        "mcp",
+        "ai-agents",
+        "system-design",
+        "tools"
+      ],
+      "source": {
+        "id": "bytebytego",
+        "name": "ByteByteGo"
+      },
+      "author": "ByteByteGo",
+      "url": "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every",
+      "related": [],
+      "publishedAt": "2026-12-12T16:30:42+00:00",
+      "readingMinutes": 4,
+      "basis": "full",
+      "isUpdate": false
+    }
+  ]
+}
