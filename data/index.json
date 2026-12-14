@@ -1,7 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T05:22:19.2976586+00:00",
+  "updatedAt": "2026-12-14T04:31:33.7378157+00:00",
   "daily": [
+    {
+      "date": "2026-12-14",
+      "mode": "ai",
+      "published": 5,
+      "headline": "A veces tu código en .NET come memoria sin avisar y los agentes de IA se vuelven obligatorios para laburar.",
+      "generatedAt": "2026-12-14T04:31:33.6953652+00:00"
+    },
     {
       "date": "2026-12-13",
       "mode": "ai",
