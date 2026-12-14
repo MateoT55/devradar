@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "type": "weekly",
+  "week": "2026-W51",
+  "from": "2026-12-14",
+  "to": "2026-12-20",
+  "generatedAt": "2026-12-14T09:35:04.2671618+00:00",
+  "mode": "ai",
+  "model": "gemini-3.8-flash",
+  "partial": true,
+  "notice": "Semana parcial: solo hubo 1 ediciones diarias.",
+  "editions": [
+    "2026-12-14"
+  ],
+  "words": 714,
+  "summary": [
+    {
+      "text": "Llamar a ToLowerInvariant para buscar en diccionarios genera cientos de megas de basura que podés evitar con un comparador ordinal.",
+      "itemIds": [
+        "a3777ffd1ca0"
+      ]
+    },
+    {
+      "text": "Un LogDebug desactivado te puede consumir 640 MB por el empaquetado de argumentos si no usás LoggerMessage.",
+      "itemIds": [
+        "faefd1e5fe97"
+      ]
+    },
+    {
+      "text": "Integrar agentes de IA con WhatsApp desde .NET ahora exige validar webhooks y usar el identificador BSUID.",
+      "itemIds": [
+        "0e47ec1968df"
+      ]
+    },
+    {
+      "text": "Evaluar el comportamiento real de los agentes de IA se convirtió en un requisito formal para las entrevistas técnicas.",
+      "itemIds": [
+        "3a2e6c15a633"
+      ]
+    },
+    {
+      "text": "Tener los tests unitarios en verde no te asegura nada si las pruebas mockean de más o carecen de aserciones.",
+      "itemIds": [
+        "6a9958f57a03"
+      ]
+    }
+  ],
+  "topTopics": [
+    {
+      "title": "Asignaciones invisibles de memoria en C#",
+      "text": "A veces escribís código estándar que parece inofensivo pero ahoga al recolector de basura de .NET. Se comprobó que usar ToLowerInvariant en consultas de diccionarios acumuló 693 MB de basura en 20 millones de lecturas, solucionable con StringComparer.OrdinalIgnoreCase. En paralelo, un LogDebug con el log desactivado consumió 640 MB por empaquetar argumentos en params object, algo que se reduce a 40 bytes usando el generador LoggerMessage.",
+      "itemIds": [
+        "a3777ffd1ca0",
+        "faefd1e5fe97"
+      ]
+    },
+    {
+      "title": "Evaluación técnica de agentes de inteligencia artificial",
+      "text": "Saber si un agente de IA completó una tarea en vez de inventar fruta ya es parte del proceso de selección en grandes empresas. Según Mike Krieger, CPO de Anthropic, redactar evaluaciones para agentes se toma en entrevistas técnicas de Meta, Google y Anthropic. ByteByteGo organizó un taller enfocado en esta habilidad obligatoria para quienes construyen software con modelos de lenguaje.",
+      "itemIds": [
+        "3a2e6c15a633"
+      ]
+    },
+    {
+      "title": "Conexión directa de WhatsApp y .NET para agentes",
+      "text": "Para construir servicios comerciales o encarar desarrollos freelance, una guía detalló cómo conectar ASP.NET Core con la Cloud API de WhatsApp mediante HttpClient y validación criptográfica de webhooks. El nuevo esquema incluye reglas vigentes como el identificador BSUID en reemplazo del número telefónico, ventanas de atención de 24 horas y el cobro por mensajes.",
+      "itemIds": [
+        "0e47ec1968df"
+      ]
+    },
+    {
+      "title": "Falsos positivos en pruebas unitarias automatizadas",
+      "text": "Ver una suite de tests completamente en verde puede dar una falsa sensación de seguridad. Un caso práctico implementó un agente de control de calidad que cataloga como inválidos aquellos tests que no tienen aserciones, cubren rangos con un único valor o mockean el mismo componente que buscan verificar. Un conjunto de reglas explícitas evitó tests inútiles gastando 25 veces menos que modelos más pesados.",
+      "itemIds": [
+        "6a9958f57a03"
+      ]
+    }
+  ],
+  "trends": [],
+  "myArea": {
+    "key": "myArea",
+    "title": "Mi área",
+    "claims": [
+      {
+        "text": "Evitá crear strings al paso en tus diccionarios: pasarle StringComparer.OrdinalIgnoreCase al constructor baja las asignaciones a cero bytes frente a ToLowerInvariant.",
+        "itemIds": [
+          "a3777ffd1ca0"
+        ]
+      },
+      {
+        "text": "Si metés logs de depuración dentro de bucles en ASP.NET Core, usá el generador [LoggerMessage] para no reservar cientos de megabytes por empaquetado de objetos cuando el log esté apagado.",
+        "itemIds": [
+          "faefd1e5fe97"
+        ]
+      },
+      {
+        "text": "Podés montar un agente en .NET directo a la Cloud API de WhatsApp usando HttpClient y validando la firma del webhook, adaptándote al nuevo identificador BSUID.",
+        "itemIds": [
+          "0e47ec1968df"
+        ]
+      }
+    ]
+  },
+  "aiWorld": {
+    "key": "aiWorld",
+    "title": "La IA en el mundo",
+    "claims": [
+      {
+        "text": "Las entrevistas para roles vinculados a IA en gigantes tecnológicos ahora evalúan formalmente si sabés escribir tests que certifiquen el trabajo de los agentes.",
+        "itemIds": [
+          "3a2e6c15a633"
+        ]
+      },
+      {
+        "text": "El uso de agentes livianos con instrucciones bien puntuales para auditar código resultó 25 veces más económico que delegar la tarea en modelos grandes.",
+        "itemIds": [
+          "6a9958f57a03"
+        ]
+      }
+    ]
+  },
+  "jobMarket": null,
+  "others": [
+    {
+      "key": "architecture",
+      "title": "Arquitectura y buenas prácticas",
+      "claims": [
+        {
+          "text": "Un test que no afirma nada o que mockea lo que intenta probar es como un semáforo siempre en verde: no te fíes solo del resultado de la consola y auditá que existan aserciones reales.",
+          "itemIds": [
+            "6a9958f57a03"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "freelance",
+      "title": "Freelance y agencias",
+      "claims": [
+        {
+          "text": "Integrar agentes de IA con WhatsApp mediante ASP.NET Core y HttpClient sin SDKs pesados es una vía directa para vender soluciones comerciales a clientes.",
+          "itemIds": [
+            "0e47ec1968df"
+          ]
+        }
+      ]
+    }
+  ],
+  "conclusion": {
+    "learn": [
+      {
+        "what": "Evaluación de agentes de IA",
+        "why": "Es una destreza que ya están exigiendo en entrevistas de empresas líderes para validar que las respuestas de los agentes sean correctas.",
+        "itemIds": [
+          "3a2e6c15a633"
+        ]
+      },
+      {
+        "what": "Generación de logs de alto rendimiento con [LoggerMessage]",
+        "why": "Evita reservar cientos de megas de memoria oculta en llamadas de log desactivadas dentro de tu backend .NET.",
+        "itemIds": [
+          "faefd1e5fe97"
+        ]
+      }
+    ],
+    "try": {
+      "what": "Refactorizar un diccionario de strings con StringComparer.OrdinalIgnoreCase",
+      "why": "Te permite eliminar de cuajo la creación de basura en memoria causada por métodos como ToLowerInvariant en tus consultas.",
+      "itemIds": [
+        "a3777ffd1ca0"
+      ]
+    },
+    "ignore": [
+      {
+        "what": "Chatbots genéricos no regulados en WhatsApp",
+        "why": "Las normativas de la API oficial para 2026 los prohíben expresamente e imponen identificadores BSUID y ventanas estrictas de atención.",
+        "itemIds": [
+          "0e47ec1968df"
+        ]
+      }
+    ]
+  },
+  "jobMetrics": {
+    "analyzed": 23,
+    "dotNetPostings": 8,
+    "sources": [
+      "getonbrd-jobs",
+      "hn-whoishiring",
+      "remotive-jobs"
+    ],
+    "from": "2026-12-14",
+    "to": "2026-12-20",
+    "usesPercentages": true,
+    "topTechnologiesWithDotNet": [
+      {
+        "label": "JavaScript",
+        "count": 5,
+        "percent": null
+      },
+      {
+        "label": "TypeScript",
+        "count": 5,
+        "percent": null
+      },
+      {
+        "label": "Java",
+        "count": 4,
+        "percent": null
+      },
+      {
+        "label": "REST",
+        "count": 4,
+        "percent": null
+      },
+      {
+        "label": "Git",
+        "count": 3,
+        "percent": null
+      },
+      {
+        "label": "Kubernetes",
+        "count": 2,
+        "percent": null
+      },
+      {
+        "label": "Python",
+        "count": 2,
+        "percent": null
+      },
+      {
+        "label": "React",
+        "count": 2,
+        "percent": null
+      },
+      {
+        "label": "SQL Server",
+        "count": 2,
+        "percent": null
+      },
+      {
+        "label": "AWS",
+        "count": 1,
+        "percent": null
+      }
+    ],
+    "junior": {
+      "label": "junior",
+      "count": 1,
+      "percent": 4.3
+    },
+    "modality": [
+      {
+        "label": "remote",
+        "count": 12,
+        "percent": 52.2
+      },
+      {
+        "label": "hybrid",
+        "count": 7,
+        "percent": 30.4
+      },
+      {
+        "label": "onsite",
+        "count": 3,
+        "percent": 13
+      },
+      {
+        "label": "unknown",
+        "count": 1,
+        "percent": 4.3
+      }
+    ],
+    "englishRequired": {
+      "label": "inglés requerido",
+      "count": 2,
+      "percent": 8.7
+    },
+    "salaries": [
+      {
+        "currency": "USD",
+        "period": "month",
+        "count": 9,
+        "min": 250,
+        "median": 2500,
+        "max": 5250
+      },
+      {
+        "currency": "USD",
+        "period": "hour",
+        "count": 2,
+        "min": 17,
+        "median": 18.5,
+        "max": 20
+      },
+      {
+        "currency": "USD",
+        "period": "year",
+        "count": 1,
+        "min": 130000,
+        "median": 130000,
+        "max": 130000
+      }
+    ],
+    "disclaimer": "Es una muestra de los avisos de estas fuentes, no todo el mercado."
+  },
+  "items": [
+    {
+      "id": "3a2e6c15a633",
+      "date": "2026-12-14",
+      "title": "Taller gratis sobre cómo evaluar agentes de IA de forma profesional",
+      "url": "https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an",
+      "section": "ai",
+      "level": "must",
+      "score": 82,
+      "sourceName": "ByteByteGo"
+    },
+    {
+      "id": "a3777ffd1ca0",
+      "date": "2026-12-14",
+      "title": "Un ToLowerInvariant en tu diccionario puede costarte megabytes en memoria",
+      "url": "https://dev.to/ssukhpinder/693-mb-to-match-a-dozen-feature-flags-4ddd",
+      "section": "dotnet",
+      "level": "important",
+      "score": 78,
+      "sourceName": "DEV: csharp y dotnet"
+    },
+    {
+      "id": "0e47ec1968df",
+      "date": "2026-12-14",
+      "title": "Guía completa para integrar agentes de IA con WhatsApp usando .NET",
+      "url": "https://dev.to/hgmauri/agente-de-ia-no-whatsapp-com-net-o-guia-completo-do-webhook-a-producao-1mll",
+      "section": "dotnet",
+      "level": "important",
+      "score": 77,
+      "sourceName": "DEV: csharp y dotnet"
+    },
+    {
+      "id": "faefd1e5fe97",
+      "date": "2026-12-14",
+      "title": "LogDebug puede asignarte 640 MB de memoria aunque el log esté desactivado",
+      "url": "https://dev.to/ssukhpinder/640-mb-of-logs-i-never-printed-46m3",
+      "section": "dotnet",
+      "level": "important",
+      "score": 77,
+      "sourceName": "DEV: csharp y dotnet"
+    },
+    {
+      "id": "6a9958f57a03",
+      "date": "2026-12-14",
+      "title": "Por qué un agente de QA puede marcar inválidos los tests aunque pasen en verde",
+      "url": "https://dev.to/shubham399/why-my-qa-agent-says-invalid-when-the-tests-pass-and-what-it-caught-2p3f",
+      "section": "architecture",
+      "level": "important",
+      "score": 69,
+      "sourceName": "DEV: arquitectura y testing"
+    }
+  ]
+}
