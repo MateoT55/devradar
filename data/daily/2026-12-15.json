@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 1,
+  "type": "daily",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T06:59:51.2764057+00:00",
+  "mode": "ai",
+  "model": "gemini-3.5-flash-lite",
+  "notice": null,
+  "stats": {
+    "sourcesOk": 45,
+    "sourcesFailed": 0,
+    "collected": 149,
+    "candidates": 115,
+    "published": 7,
+    "aiCalls": 18,
+    "words": 927
+  },
+  "brief": {
+    "headline": "Los agentes de inteligencia artificial y los límites para no fundir presupuestos ni romper código dominan la jornada.",
+    "conclusion": "Arrancá por el marco de AWS para frenar el consumo desmedido de tokens en tus agentes y seguí con los consejos para refactorizar código viejo con IA sin romper todo. Después, dale una mirada a la vulnerabilidad en Dropbear SSH si manejás servidores livianos. El resto del día viene cargado de novedades sobre asistentes autónomos.",
+    "itemIds": [
+      "06a337d021c2",
+      "e4fc55c41a94",
+      "ef5dddef6885",
+      "176fe3fc9088",
+      "eb7ce69755b1",
+      "dace899a3a30",
+      "df21ed5373a1"
+    ]
+  },
+  "items": [
+    {
+      "id": "06a337d021c2",
+      "section": "ai",
+      "contentType": "tool",
+      "level": "important",
+      "score": 70,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 3
+      },
+      "title": "AWS libera un marco para controlar costos en agentes de IA",
+      "originalTitle": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
+      "whatHappened": "AWS abrió el código de Agent Tokenomics Framework, un sistema para ponerle freno al consumo desmedido de tokens en aplicaciones con múltiples agentes en Amazon Bedrock AgentCore. Separa la lógica de la aplicación de un plano de control que mide el gasto por usuario y agente, usando ganchos y cuotas estrictas antes de cada llamada al modelo.",
+      "plainAnalogy": "Es como ponerle un medidor de nafta al auto que te corta el motor apenas llegás al presupuesto diario, para no enterarte de la gastada cuando ya es tarde.",
+      "glossary": [
+        {
+          "term": "Token",
+          "meaning": "Fragmento de texto que usan los modelos de lenguaje para procesar y cobrar la información."
+        },
+        {
+          "term": "Framework",
+          "meaning": "Estructura base de código que ya viene armada para resolver problemas comunes."
+        }
+      ],
+      "whyItMatters": "Si empezás a armar sistemas con agentes de IA, controlar que no se te fundan los créditos en bucles infinitos es clave antes de salir a producción.",
+      "action": {
+        "type": "read",
+        "text": "Pegale una leída al artículo original para ver los patrones de optimización."
+      },
+      "tags": [
+        "aws",
+        "ai-agents",
+        "finops"
+      ],
+      "source": {
+        "id": "infoq",
+        "name": "InfoQ"
+      },
+      "author": "Daniel Dominguez",
+      "url": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/",
+      "related": [],
+      "publishedAt": "2026-12-14T17:20:00+00:00",
+      "readingMinutes": 3,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "176fe3fc9088",
+      "section": "architecture",
+      "contentType": "case-study",
+      "level": "important",
+      "score": 70,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 3
+      },
+      "title": "Cómo diseñó OpenAI el sistema de avisos dentro de ChatGPT",
+      "originalTitle": "How OpenAI Built ChatGPT’s Ad Stack: An Intro to Chat-Based Ad Systems",
+      "whatHappened": "OpenAI armó desde cero una plataforma publicitaria para ChatGPT que superó los mil millones de dólares en ingresos anualizados a menos de doscientos días de su lanzamiento. A diferencia de un buscador tradicional donde la publicidad salta por una palabra clave exacta, acá la intención de compra se arma de a poco a lo largo de varias charlas con el usuario.",
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": "Entender cómo procesan intenciones complejas y rankean resultados a gran escala te sirve para ver cómo se diseñan sistemas backend con alta concurrencia.",
+      "action": {
+        "type": "read",
+        "text": "Leé el artículo para repasar cómo funciona un pipeline de anuncios tradicional frente al de un chatbot."
+      },
+      "tags": [
+        "system-design",
+        "security",
+        "authentication"
+      ],
+      "source": {
+        "id": "bytebytego",
+        "name": "ByteByteGo"
+      },
+      "author": "ByteByteGo",
+      "url": "https://blog.bytebytego.com/p/how-openai-built-chatgpts-ad-stack",
+      "related": [],
+      "publishedAt": "2026-12-14T16:30:43+00:00",
+      "readingMinutes": 6,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "e4fc55c41a94",
+      "section": "architecture",
+      "contentType": "case-study",
+      "level": "important",
+      "score": 70,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 3
+      },
+      "title": "Cómo usar agentes de IA en modernización de código sin romper todo",
+      "originalTitle": "Article: Engineering Trust into AI-Led Modernization: Evidence-Based Analysis, Explicit Standards and Bounded Agent Loops",
+      "whatHappened": "Dominic Perry y Mohan Raj Murugesan compartieron cómo aplicar controles estrictos y límites a los agentes de IA cuando se encargan de modernizar código viejo. Exigen que cada hallazgo arquitectónico cite evidencia concreta del repositorio y ponen topes de reparaciones por archivo para que el sistema no invente soluciones a ciegas.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "AST",
+          "meaning": "Árbol de sintaxis abstracta que representa la estructura del código para que una herramienta pueda leerlo."
+        }
+      ],
+      "whyItMatters": "Delegar tareas de refactorización en IA sin barandas es peligroso; aprender a ponerles límites te salva de romper la arquitectura de tu aplicación.",
+      "action": {
+        "type": "learn",
+        "text": "Incorporá la regla de exigir evidencia en el repositorio antes de aceptar cambios automáticos."
+      },
+      "tags": [
+        "ai",
+        "legacy",
+        "testing"
+      ],
+      "source": {
+        "id": "infoq",
+        "name": "InfoQ"
+      },
+      "author": "Dominic Perry, Mohan Raj Murugesan",
+      "url": "https://www.infoq.com/articles/engineering-trust-ai-modernization/",
+      "related": [],
+      "publishedAt": "2026-12-14T09:30:00+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "ef5dddef6885",
+      "section": "general",
+      "contentType": "security",
+      "level": "important",
+      "score": 68,
+      "ratings": {
+        "relevance": 3,
+        "impact": 4,
+        "actionability": 3
+      },
+      "title": "Vulnerabilidad crítica por fuga de tiempos en Dropbear SSH",
+      "originalTitle": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "whatHappened": "Se descubrió una falla de tipo timing leak en Dropbear SSH registrada como CVE-2026-146431, la cual permite extraer claves privadas ECDSA midiendo el tiempo de respuesta. En los comentarios, varios mencionan que este tipo de software suele correr en dispositivos embebidos con actualizaciones limitadas, aunque en algunos sistemas ya viene desactivado por defecto.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "Timing leak",
+          "meaning": "Falla de seguridad donde el tiempo que tarda un sistema en responder revela datos secretos."
+        }
+      ],
+      "whyItMatters": "Si usás servidores livianos o dispositivos embebidos con Dropbear, es crucial revisar las versiones y las llaves criptográficas configuradas.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Verificá si tus entornos usan claves ECDSA en versiones afectadas y actualizá los paquetes."
+      },
+      "tags": [
+        "security",
+        "ssh",
+        "cve"
+      ],
+      "source": {
+        "id": "hn-front",
+        "name": "Hacker News: lo más votado"
+      },
+      "author": "cyphar",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "related": [],
+      "publishedAt": "2026-12-14T00:31:21+00:00",
+      "readingMinutes": 0,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "eb7ce69755b1",
+      "section": "ai",
+      "contentType": "agent-launch",
+      "level": "important",
+      "score": 68,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 3
+      },
+      "title": "OpenAI lanza Skydive para controlar el sistema operativo con lenguaje natural",
+      "originalTitle": "OpenAI presenta una IA que maneja tu Mac como si fuera una persona",
+      "whatHappened": "OpenAI presentó Skydive, una interfaz integrada en la aplicación de ChatGPT para macOS que permite controlar aplicaciones y realizar tareas a alta velocidad usando voz o texto. Sam Altman comparó este cambio con el salto del mouse a las pantallas táctiles, aclarando que la herramienta opera sobre la pantalla y el usuario puede frenarla en cualquier momento moviendo el cursor.",
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": "Muestra hacia dónde va la interacción con agentes capaces de ejecutar acciones reales en el sistema operativo.",
+      "action": {
+        "type": "nothing",
+        "text": "Por ahora está limitado a cuentas Pro y Business en macOS y no está disponible en Europa."
+      },
+      "tags": [
+        "ai-agents",
+        "openai",
+        "macos"
+      ],
+      "source": {
+        "id": "hipertextual",
+        "name": "Hipertextual"
+      },
+      "author": "Luis Miranda",
+      "url": "https://hipertextual.com/inteligencia-artificial/openai-skydive-que-es-como-funciona/",
+      "related": [],
+      "publishedAt": "2026-12-15T00:41:28+00:00",
+      "readingMinutes": 3,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "df21ed5373a1",
+      "section": "jobs",
+      "contentType": "regulation",
+      "level": "important",
+      "score": 68,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 3
+      },
+      "title": "La Justicia confirma que usar IA en el trabajo sin permiso es motivo de despido",
+      "originalTitle": "Confirmado: la Justicia determina que utilizar la IA en el trabajo sin permiso de la empresa puede ser motivo de despido disciplinario y se apoya en el Estatuto de los Trabajadores",
+      "whatHappened": "Un programador fue despedido tras usar herramientas de inteligencia artificial y hacer trabajos personales en horario laboral, incumpliendo la prohibición de la empresa. El empleado denunció que revisarle el historial invadió su intimidad, pero la Justicia determinó que la revisión fue justa debido a las restricciones previas. El Tribunal Superior de Justicia de Castilla y León confirmó el despido por quebrantar la buena fe contractual y el abuso de confianza.",
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": "Te recuerda que las políticas de uso de software y dispositivos en una empresa son leyes que hay que respetar, incluso si las herramientas están de moda.",
+      "action": {
+        "type": "read",
+        "text": "Leé el artículo original para conocer todos los detalles legales del caso."
+      },
+      "tags": [
+        "career",
+        "legal",
+        "workplace"
+      ],
+      "source": {
+        "id": "genbeta",
+        "name": "Genbeta"
+      },
+      "author": "Redacción de Genbeta",
+      "url": "https://www.genbeta.com/laboral/confirmado-justicia-determina-que-utilizar-ia-trabajo-permiso-empresa-puede-ser-motivo-despido-disciplinario-se-apoya-estatuto-trabajadores-1",
+      "related": [],
+      "publishedAt": "2026-12-14T19:01:23+00:00",
+      "readingMinutes": 2,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "dace899a3a30",
+      "section": "ai",
+      "contentType": "agent-launch",
+      "level": "important",
+      "score": 68,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 3
+      },
+      "title": "Google presenta Gemini Agent, un asistente autónomo que trabaja en segundo plano",
+      "originalTitle": "Google presenta un Gemini mucho más ambicioso: así funciona su nuevo agente de IA",
+      "whatHappened": "Google anunció Gemini Agent, un asistente de IA capaz de ejecutar tareas en segundo plano a lo largo del día mediante una conversación persistente. El agente aprovecha los servicios de Google como Gmail, Calendario y Drive para gestionar prioridades o buscar información sin que tengas que saltar entre aplicaciones. En ciertos escenarios puede realizar compras con Google Pay usando máquinas virtuales seguras, y estará disponible en dispositivos Android, iPhone, Windows, macOS y la web.",
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": "Muestra hacia dónde va la automatización de tareas cotidianas y cómo las herramientas que usás todos los días se integran con agentes de IA.",
+      "action": {
+        "type": "learn",
+        "text": "Conocé más sobre las nuevas funciones de automatización de Google."
+      },
+      "tags": [
+        "ai-agents",
+        "gemini",
+        "google"
+      ],
+      "source": {
+        "id": "hipertextual",
+        "name": "Hipertextual"
+      },
+      "author": "Luis Miranda",
+      "url": "https://hipertextual.com/inteligencia-artificial/gemini-agent-nuevo-asistente-google/",
+      "related": [],
+      "publishedAt": "2026-12-14T18:56:34+00:00",
+      "readingMinutes": 3,
+      "basis": "full",
+      "isUpdate": false
+    }
+  ]
+}

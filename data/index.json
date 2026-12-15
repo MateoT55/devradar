@@ -1,7 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T09:36:43.3482315+00:00",
+  "updatedAt": "2026-12-15T06:59:51.3317256+00:00",
   "daily": [
+    {
+      "date": "2026-12-15",
+      "mode": "ai",
+      "published": 7,
+      "headline": "Los agentes de inteligencia artificial y los límites para no fundir presupuestos ni romper código dominan la jornada.",
+      "generatedAt": "2026-12-15T06:59:51.2764057+00:00"
+    },
     {
       "date": "2026-12-14",
       "mode": "ai",
