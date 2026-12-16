@@ -2,18 +2,18 @@
   "schemaVersion": 1,
   "type": "daily",
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T04:34:24.1145122+00:00",
-  "mode": "fallback",
-  "model": null,
-  "notice": "La IA no estuvo disponible, así que ves los títulos originales ordenados por reglas. La próxima ejecución de hoy intenta completarla.",
+  "generatedAt": "2026-12-16T05:06:03.9360486+00:00",
+  "mode": "ai",
+  "model": "gemini-3.5-flash-lite",
+  "notice": null,
   "stats": {
     "sourcesOk": 45,
     "sourcesFailed": 0,
-    "collected": 203,
+    "collected": 200,
     "candidates": 120,
-    "published": 10,
-    "aiCalls": 12,
-    "words": 82
+    "published": 5,
+    "aiCalls": 20,
+    "words": 710
   },
   "brief": {
     "headline": null,
@@ -22,192 +22,39 @@
   },
   "items": [
     {
-      "id": "03122867725e",
-      "section": "ai",
-      "contentType": "news",
-      "level": "must",
-      "score": 81,
-      "ratings": null,
-      "title": "CI/CD for prompt agents in Microsoft Foundry",
-      "originalTitle": "CI/CD for prompt agents in Microsoft Foundry",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "agents",
-        "foundry-agent-service",
-        "microsoft-foundry",
-        "agent-versioning",
-        "cicd"
-      ],
-      "source": {
-        "id": "ms-foundry",
-        "name": "Microsoft Foundry Blog"
-      },
-      "author": "Bala Venkataraman",
-      "url": "https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/",
-      "related": [],
-      "publishedAt": "2026-12-15T17:00:08+00:00",
-      "readingMinutes": 5,
-      "basis": "full",
-      "isUpdate": false
-    },
-    {
-      "id": "2f40ee4fb983",
-      "section": "dotnet",
-      "contentType": "news",
-      "level": "important",
-      "score": 74,
-      "ratings": null,
-      "title": "Keep Razor Page handlers working after obfuscation",
-      "originalTitle": "Keep Razor Page handlers working after obfuscation",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "nebula",
-        "obfuscation",
-        "aspnetcore"
-      ],
-      "source": {
-        "id": "devto-dotnet",
-        "name": "DEV: csharp y dotnet"
-      },
-      "author": "Delta1Labs",
-      "url": "https://dev.to/zero_heartbeat_06a3625d7a/keep-razor-page-handlers-working-after-obfuscation-ih6",
-      "related": [],
-      "publishedAt": "2026-12-15T04:13:53+00:00",
-      "readingMinutes": 8,
-      "basis": "excerpt",
-      "isUpdate": false
-    },
-    {
-      "id": "0dc1a394a77e",
-      "section": "dotnet",
-      "contentType": "news",
-      "level": "important",
-      "score": 74,
-      "ratings": null,
-      "title": "ASP.NET Core: trate erros com ProblemDetails",
-      "originalTitle": "ASP.NET Core: trate erros com ProblemDetails",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "portuguese",
-        "aspnetcore",
-        "dotnet",
-        "csharp"
-      ],
-      "source": {
-        "id": "devto-dotnet",
-        "name": "DEV: csharp y dotnet"
-      },
-      "author": "Lincoln Zocateli",
-      "url": "https://dev.to/lzocate-li/aspnet-core-trate-erros-com-problemdetails-1mke",
-      "related": [],
-      "publishedAt": "2026-12-14T16:31:28+00:00",
-      "readingMinutes": 14,
-      "basis": "excerpt",
-      "isUpdate": false
-    },
-    {
-      "id": "8ebac720af30",
-      "section": "ai",
-      "contentType": "news",
-      "level": "important",
-      "score": 72,
-      "ratings": null,
-      "title": "Ask HN: How do I stop getting dumber",
-      "originalTitle": "Ask HN: How do I stop getting dumber",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "joel-spolsky",
-        "brad-fitzpatrick",
-        "ai",
-        "hacker-news",
-        "careers"
-      ],
-      "source": {
-        "id": "simon-willison",
-        "name": "Simon Willison"
-      },
-      "author": null,
-      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
-      "related": [
-        {
-          "sourceId": "hn-front",
-          "sourceName": "Hacker News: lo más votado",
-          "url": "https://news.ycombinator.com/item?id=50906074"
-        }
-      ],
-      "publishedAt": "2026-12-15T15:58:40+00:00",
-      "readingMinutes": 1,
-      "basis": "full",
-      "isUpdate": false
-    },
-    {
-      "id": "18168dfad8f0",
-      "section": "dotnet",
-      "contentType": "news",
-      "level": "important",
-      "score": 70,
-      "ratings": null,
-      "title": "Reinventing the Wheel: Building a Vector Database from Scratch in C#",
-      "originalTitle": "Reinventing the Wheel: Building a Vector Database from Scratch in C#",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "ai",
-        "llm",
-        "machinelearning",
-        "dotnet"
-      ],
-      "source": {
-        "id": "devto-dotnet",
-        "name": "DEV: csharp y dotnet"
-      },
-      "author": "Angelo Belchior",
-      "url": "https://dev.to/angelobelchior/reinventing-the-wheel-building-a-vector-database-from-scratch-in-c-49dg",
-      "related": [],
-      "publishedAt": "2026-12-14T22:42:29+00:00",
-      "readingMinutes": 20,
-      "basis": "excerpt",
-      "isUpdate": false
-    },
-    {
       "id": "ddc6c22e5f4b",
       "section": "dotnet",
-      "contentType": "news",
-      "level": "important",
-      "score": 68,
-      "ratings": null,
-      "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
+      "contentType": "tool",
+      "level": "must",
+      "score": 84,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 4
+      },
+      "title": "IDecisionClient en .NET para tomar decisiones con IA",
       "originalTitle": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
+      "whatHappened": "Microsoft sumó IDecisionClient a Microsoft.Extensions.AI para que las aplicaciones de .NET le pidan decisiones estructuradas a los modelos de inteligencia artificial en lugar de solo texto libre. La interfaz devuelve una probabilidad para cada opción planteada de antemano, facilitando saber cuándo la app puede avanzar sola y cuándo necesita supervisión humana. Las APIs se encuentran disponibles en la versión 11.1.0 de los paquetes y están catalogadas como experimentales.",
+      "plainAnalogy": "Es como un multiple choice donde el modelo no solo elige una opción, sino que te dice qué tanta confianza tiene en su respuesta.",
+      "glossary": [
+        {
+          "term": "IDecisionClient",
+          "meaning": "Una interfaz en .NET para interactuar con modelos de IA especializados en tomar decisiones basadas en opciones cerradas."
+        },
+        {
+          "term": "Microsoft.Extensions.AI",
+          "meaning": "Una capa de abstracción unificada en .NET para integrar diferentes proveedores y modelos de inteligencia artificial."
+        }
+      ],
+      "whyItMatters": "Te da una forma estándar en C# para manejar flujos donde la IA debe clasificar datos con probabilidades reales, algo clave para armar sistemas más robustos.",
+      "action": {
+        "type": "learn",
+        "text": "Revisá los ejemplos de código en C# para implementar IDecisionClient."
+      },
       "tags": [
-        ".net",
-        "ai",
-        "azure-openai",
-        "classification",
-        "decision-models"
+        "csharp",
+        "microsoft-extensions-ai",
+        "structured-output"
       ],
       "source": {
         "id": "dotnet-blog",
@@ -222,127 +69,178 @@
       "isUpdate": false
     },
     {
-      "id": "846835537df5",
+      "id": "db0dc8bb8f48",
       "section": "ai",
-      "contentType": "news",
+      "contentType": "agent-launch",
       "level": "important",
-      "score": 66,
-      "ratings": null,
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "originalTitle": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "whatHappened": null,
+      "score": 78,
+      "ratings": {
+        "relevance": 4,
+        "impact": 4,
+        "actionability": 3
+      },
+      "title": "Llega Skydive, un agente de OpenAI para operar tu computadora",
+      "originalTitle": "Meet Skydive",
+      "whatHappened": "OpenAI lanzó Skydive, una interfaz en la aplicación de escritorio de ChatGPT para macOS que permite controlar las aplicaciones del sistema operativo mediante voz o texto. La herramienta procesa una transmisión de video en tiempo real de la pantalla y audio directo, logrando una velocidad de respuesta significativamente mayor que las funciones anteriores. Está disponible para usuarios Pro en determinadas regiones y para clientes Business Premium.",
       "plainAnalogy": null,
       "glossary": [],
-      "whyItMatters": null,
-      "action": null,
+      "whyItMatters": "Muestra el avance de los agentes hacia interfaces en tiempo real, aunque por ahora solo corre en macOS y en regiones fuera de Europa, Reino Unido y Suiza.",
+      "action": {
+        "type": "read",
+        "text": "Actualizá la aplicación de escritorio de ChatGPT para Mac si cumplís con los requisitos."
+      },
       "tags": [
-        "sandboxing",
-        "datasette",
-        "fly",
-        "datasette-agent"
+        "ai",
+        "agents",
+        "chatgpt"
       ],
       "source": {
-        "id": "simon-willison",
-        "name": "Simon Willison"
+        "id": "openai-news",
+        "name": "OpenAI News"
       },
       "author": null,
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-      "related": [],
-      "publishedAt": "2026-12-15T23:54:07+00:00",
-      "readingMinutes": 1,
-      "basis": "full",
-      "isUpdate": false
-    },
-    {
-      "id": "a7a8d60a7c5c",
-      "section": "ai",
-      "contentType": "news",
-      "level": "important",
-      "score": 66,
-      "ratings": null,
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "originalTitle": "datasette-agent-sandbox-sprites 0.1a0",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "datasette-agent",
-        "datasette",
-        "fly",
-        "sandboxing"
+      "url": "https://openai.com/index/meet-skydive",
+      "related": [
+        {
+          "sourceId": "hn-front",
+          "sourceName": "Hacker News: lo más votado",
+          "url": "https://news.ycombinator.com/item?id=50895017"
+        }
       ],
-      "source": {
-        "id": "simon-willison",
-        "name": "Simon Willison"
-      },
-      "author": null,
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "related": [],
-      "publishedAt": "2026-12-15T22:58:14+00:00",
-      "readingMinutes": 0,
-      "basis": "excerpt",
-      "isUpdate": false
-    },
-    {
-      "id": "26dc7dc5ed6d",
-      "section": "architecture",
-      "contentType": "news",
-      "level": "important",
-      "score": 64,
-      "ratings": null,
-      "title": "Inside Microsoft’s AI Agent Platform",
-      "originalTitle": "Inside Microsoft’s AI Agent Platform",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [],
-      "source": {
-        "id": "bytebytego",
-        "name": "ByteByteGo"
-      },
-      "author": "ByteByteGo",
-      "url": "https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform",
-      "related": [],
-      "publishedAt": "2026-12-15T16:30:50+00:00",
+      "publishedAt": "2026-12-14T18:00:00+00:00",
       "readingMinutes": 6,
       "basis": "full",
       "isUpdate": false
     },
     {
-      "id": "7393629e8e05",
-      "section": "general",
-      "contentType": "news",
+      "id": "89385e58c5e9",
+      "section": "dotnet",
+      "contentType": "tutorial",
       "level": "important",
-      "score": 64,
-      "ratings": null,
-      "title": "Article: Building a Mobile Testing Automation Framework with Maestro and MCP",
-      "originalTitle": "Article: Building a Mobile Testing Automation Framework with Maestro and MCP",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
+      "score": 78,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Optimización en .NET: cómo ahorrar memoria usando ValueTask en vez de Task",
+      "originalTitle": "I Allocated 682 MB of Tasks on a Path That Never Went Async",
+      "whatHappened": "Un método asincrónico que casi siempre resolvía su cache de forma síncrona estaba generando seiscientos ochenta y dos megabytes de basura en diez millones de llamadas. Devolver Task implicaba crear objetos innecesarios en la memoria heap cada vez que el valor no entraba en la caché interna de .NET. Cambiar el tipo de retorno a ValueTask evitó por completo esas asignaciones de memoria cuando hay un acierto en la caché.",
+      "plainAnalogy": "Es como pedir un café para llevar y que te den una taza nueva de cerámica en cada sorbo en lugar de usar una sola taza reutilizable.",
+      "glossary": [
+        {
+          "term": "Task",
+          "meaning": "Un tipo de referencia en .NET que representa una operación asincrónica y vive en el heap."
+        },
+        {
+          "term": "ValueTask",
+          "meaning": "Una estructura (struct) que puede envolver un resultado sincrónico sin gastar memoria en el heap."
+        }
+      ],
+      "whyItMatters": "Te muestra una forma concreta de cuidar la memoria en métodos ultra usados de tu backend cuando la respuesta ya está lista.",
+      "action": {
+        "type": "learn",
+        "text": "Revisá tus métodos asincrónicos que devuelven caché para ver si te conviene pasar a ValueTask."
+      },
       "tags": [
-        "unit-testing",
-        "mobile",
-        "android",
-        "android-studio",
-        "xcode"
+        "csharp",
+        "performance",
+        "async",
+        "memory-management"
       ],
       "source": {
-        "id": "infoq",
-        "name": "InfoQ"
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
       },
-      "author": "Shoumik Chakravarty",
-      "url": "https://www.infoq.com/articles/building-mobile-test-automation-maestro/",
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/i-allocated-682-mb-of-tasks-on-a-path-that-never-went-async-lj0",
       "related": [],
-      "publishedAt": "2026-12-15T09:00:00+00:00",
-      "readingMinutes": 1,
-      "basis": "excerpt",
+      "publishedAt": "2026-12-15T07:14:50+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "fc0fe39475fb",
+      "section": "dotnet",
+      "contentType": "tutorial",
+      "level": "important",
+      "score": 76,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Cómo construir un servidor MCP listo para producción en .NET",
+      "originalTitle": "Building a production-ready MCP server in .NET",
+      "whatHappened": "Publicaron una guía para crear un servidor de Model Context Protocol en .NET 10 usando la versión 2.4.1 del SDK oficial en C#. El diseño prioriza la seguridad exigiendo aislamiento de inquilinos desde el token de acceso, separación de permisos de lectura y escritura, y una confirmación explícita del usuario para acciones destructivas.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "MCP",
+          "meaning": "Un protocolo estándar para exponer capacidades y datos de aplicaciones a los asistentes de IA de forma segura."
+        }
+      ],
+      "whyItMatters": "Es una base sólida si querés conectar agentes de IA a bases de datos o APIs multiinquilino en ASP.NET Core sin descuidar la seguridad.",
+      "action": {
+        "type": "read",
+        "text": "Examiná el repositorio de código complementario para ver la implementación completa en ASP.NET Core."
+      },
+      "tags": [
+        "ai-agents",
+        "mcp",
+        "aspnet-core",
+        "security"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Velkumar Santhanaraj",
+      "url": "https://dev.to/velkumar_santhanaraj_9f8e/building-a-production-ready-mcp-server-in-net-23mb",
+      "related": [],
+      "publishedAt": "2026-12-15T11:34:42+00:00",
+      "readingMinutes": 14,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "503990c1e6a7",
+      "section": "dotnet",
+      "contentType": "tutorial",
+      "level": "important",
+      "score": 76,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Corrección de tipos genéricos y sobrecargas en Entity Framework Core",
+      "originalTitle": "When Contains() Gets Complicated: Fixing Generic Type Resolution and Overload Matching in EF Core",
+      "whatHappened": "Un desarrollador descubrió y solucionó un error en Entity Framework Core relacionado con la forma en que se identificaban y normalizaban las expresiones Contains en colecciones personalizadas. El problema ocurría porque asumir que el primer argumento genérico de una colección es siempre el tipo de elemento provocaba fallas, al igual que no validar correctamente las sobrecargas de métodos con el mismo nombre. El cambio fue incorporado oficialmente en el repositorio de EF Core.",
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": "Ilustra cómo los internos de EF Core analizan los árboles de expresiones cuando usás LINQ en tus consultas contra SQL Server.",
+      "action": {
+        "type": "learn",
+        "text": "Mirá el PR 39359 en el repositorio oficial de EF Core para entender el análisis de expresiones."
+      },
+      "tags": [
+        "efcore",
+        "csharp",
+        "linq",
+        "sql-server"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "surya pratap singh",
+      "url": "https://dev.to/skydevlab/when-contains-gets-complicated-fixing-generic-type-resolution-and-overload-matching-in-ef-core-4p87",
+      "related": [],
+      "publishedAt": "2026-12-15T10:11:55+00:00",
+      "readingMinutes": 3,
+      "basis": "full",
       "isUpdate": false
     }
   ]
