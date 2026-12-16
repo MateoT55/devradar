@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "type": "daily",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T04:34:24.1145122+00:00",
+  "mode": "fallback",
+  "model": null,
+  "notice": "La IA no estuvo disponible, así que ves los títulos originales ordenados por reglas. La próxima ejecución de hoy intenta completarla.",
+  "stats": {
+    "sourcesOk": 45,
+    "sourcesFailed": 0,
+    "collected": 203,
+    "candidates": 120,
+    "published": 10,
+    "aiCalls": 12,
+    "words": 82
+  },
+  "brief": {
+    "headline": null,
+    "conclusion": null,
+    "itemIds": []
+  },
+  "items": [
+    {
+      "id": "03122867725e",
+      "section": "ai",
+      "contentType": "news",
+      "level": "must",
+      "score": 81,
+      "ratings": null,
+      "title": "CI/CD for prompt agents in Microsoft Foundry",
+      "originalTitle": "CI/CD for prompt agents in Microsoft Foundry",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "agents",
+        "foundry-agent-service",
+        "microsoft-foundry",
+        "agent-versioning",
+        "cicd"
+      ],
+      "source": {
+        "id": "ms-foundry",
+        "name": "Microsoft Foundry Blog"
+      },
+      "author": "Bala Venkataraman",
+      "url": "https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/",
+      "related": [],
+      "publishedAt": "2026-12-15T17:00:08+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "2f40ee4fb983",
+      "section": "dotnet",
+      "contentType": "news",
+      "level": "important",
+      "score": 74,
+      "ratings": null,
+      "title": "Keep Razor Page handlers working after obfuscation",
+      "originalTitle": "Keep Razor Page handlers working after obfuscation",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "nebula",
+        "obfuscation",
+        "aspnetcore"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Delta1Labs",
+      "url": "https://dev.to/zero_heartbeat_06a3625d7a/keep-razor-page-handlers-working-after-obfuscation-ih6",
+      "related": [],
+      "publishedAt": "2026-12-15T04:13:53+00:00",
+      "readingMinutes": 8,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "0dc1a394a77e",
+      "section": "dotnet",
+      "contentType": "news",
+      "level": "important",
+      "score": 74,
+      "ratings": null,
+      "title": "ASP.NET Core: trate erros com ProblemDetails",
+      "originalTitle": "ASP.NET Core: trate erros com ProblemDetails",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "portuguese",
+        "aspnetcore",
+        "dotnet",
+        "csharp"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Lincoln Zocateli",
+      "url": "https://dev.to/lzocate-li/aspnet-core-trate-erros-com-problemdetails-1mke",
+      "related": [],
+      "publishedAt": "2026-12-14T16:31:28+00:00",
+      "readingMinutes": 14,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "8ebac720af30",
+      "section": "ai",
+      "contentType": "news",
+      "level": "important",
+      "score": 72,
+      "ratings": null,
+      "title": "Ask HN: How do I stop getting dumber",
+      "originalTitle": "Ask HN: How do I stop getting dumber",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "joel-spolsky",
+        "brad-fitzpatrick",
+        "ai",
+        "hacker-news",
+        "careers"
+      ],
+      "source": {
+        "id": "simon-willison",
+        "name": "Simon Willison"
+      },
+      "author": null,
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "related": [
+        {
+          "sourceId": "hn-front",
+          "sourceName": "Hacker News: lo más votado",
+          "url": "https://news.ycombinator.com/item?id=50906074"
+        }
+      ],
+      "publishedAt": "2026-12-15T15:58:40+00:00",
+      "readingMinutes": 1,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "18168dfad8f0",
+      "section": "dotnet",
+      "contentType": "news",
+      "level": "important",
+      "score": 70,
+      "ratings": null,
+      "title": "Reinventing the Wheel: Building a Vector Database from Scratch in C#",
+      "originalTitle": "Reinventing the Wheel: Building a Vector Database from Scratch in C#",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "ai",
+        "llm",
+        "machinelearning",
+        "dotnet"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Angelo Belchior",
+      "url": "https://dev.to/angelobelchior/reinventing-the-wheel-building-a-vector-database-from-scratch-in-c-49dg",
+      "related": [],
+      "publishedAt": "2026-12-14T22:42:29+00:00",
+      "readingMinutes": 20,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "ddc6c22e5f4b",
+      "section": "dotnet",
+      "contentType": "news",
+      "level": "important",
+      "score": 68,
+      "ratings": null,
+      "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
+      "originalTitle": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        ".net",
+        "ai",
+        "azure-openai",
+        "classification",
+        "decision-models"
+      ],
+      "source": {
+        "id": "dotnet-blog",
+        "name": ".NET Blog"
+      },
+      "author": "Luis Quintanilla",
+      "url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/",
+      "related": [],
+      "publishedAt": "2026-12-15T18:05:00+00:00",
+      "readingMinutes": 6,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "846835537df5",
+      "section": "ai",
+      "contentType": "news",
+      "level": "important",
+      "score": 66,
+      "ratings": null,
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "originalTitle": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "sandboxing",
+        "datasette",
+        "fly",
+        "datasette-agent"
+      ],
+      "source": {
+        "id": "simon-willison",
+        "name": "Simon Willison"
+      },
+      "author": null,
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "related": [],
+      "publishedAt": "2026-12-15T23:54:07+00:00",
+      "readingMinutes": 1,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "a7a8d60a7c5c",
+      "section": "ai",
+      "contentType": "news",
+      "level": "important",
+      "score": 66,
+      "ratings": null,
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "originalTitle": "datasette-agent-sandbox-sprites 0.1a0",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "datasette-agent",
+        "datasette",
+        "fly",
+        "sandboxing"
+      ],
+      "source": {
+        "id": "simon-willison",
+        "name": "Simon Willison"
+      },
+      "author": null,
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "related": [],
+      "publishedAt": "2026-12-15T22:58:14+00:00",
+      "readingMinutes": 0,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "26dc7dc5ed6d",
+      "section": "architecture",
+      "contentType": "news",
+      "level": "important",
+      "score": 64,
+      "ratings": null,
+      "title": "Inside Microsoft’s AI Agent Platform",
+      "originalTitle": "Inside Microsoft’s AI Agent Platform",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [],
+      "source": {
+        "id": "bytebytego",
+        "name": "ByteByteGo"
+      },
+      "author": "ByteByteGo",
+      "url": "https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform",
+      "related": [],
+      "publishedAt": "2026-12-15T16:30:50+00:00",
+      "readingMinutes": 6,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "7393629e8e05",
+      "section": "general",
+      "contentType": "news",
+      "level": "important",
+      "score": 64,
+      "ratings": null,
+      "title": "Article: Building a Mobile Testing Automation Framework with Maestro and MCP",
+      "originalTitle": "Article: Building a Mobile Testing Automation Framework with Maestro and MCP",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "unit-testing",
+        "mobile",
+        "android",
+        "android-studio",
+        "xcode"
+      ],
+      "source": {
+        "id": "infoq",
+        "name": "InfoQ"
+      },
+      "author": "Shoumik Chakravarty",
+      "url": "https://www.infoq.com/articles/building-mobile-test-automation-maestro/",
+      "related": [],
+      "publishedAt": "2026-12-15T09:00:00+00:00",
+      "readingMinutes": 1,
+      "basis": "excerpt",
+      "isUpdate": false
+    }
+  ]
+}
