@@ -2,18 +2,18 @@
   "schemaVersion": 1,
   "type": "daily",
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T16:04:00.4023516+00:00",
-  "mode": "fallback",
-  "model": null,
-  "notice": "La IA no estuvo disponible, así que ves los títulos originales ordenados por reglas. La próxima ejecución de hoy intenta completarla.",
+  "generatedAt": "2026-12-17T17:09:30.7150432+00:00",
+  "mode": "ai",
+  "model": "gemini-3.5-flash-lite",
+  "notice": null,
   "stats": {
     "sourcesOk": 45,
     "sourcesFailed": 0,
-    "collected": 184,
+    "collected": 190,
     "candidates": 120,
-    "published": 10,
-    "aiCalls": 17,
-    "words": 74
+    "published": 6,
+    "aiCalls": 20,
+    "words": 836
   },
   "brief": {
     "headline": null,
@@ -22,24 +22,88 @@
   },
   "items": [
     {
+      "id": "e231211aaea8",
+      "section": "ai",
+      "contentType": "tutorial",
+      "level": "must",
+      "score": 81,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Armá tu propio coach de carrera con C#, ASP.NET Core y Gemini",
+      "originalTitle": "Building a Multi-Agent AI Career Coach with .NET and Google Gemini",
+      "whatHappened": "Armaron un sistema con C#, ASP.NET Core y la SDK de Google Gemini para hacer una simulación de entrevistas técnicas. El sistema procesa currículums en PDF o imágenes usando las capacidades multimodales de Gemini, analiza qué habilidades faltan y arma preguntas a medida. Al final, usa function calling para guardar los resultados en una base de datos SQLite.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "Function calling",
+          "meaning": "Una funcionalidad de la inteligencia artificial para decidir cuándo llamar a una función de tu código backend y recibir los datos."
+        },
+        {
+          "term": "SDK",
+          "meaning": "Un conjunto de herramientas y librerías que te da una empresa para integrar sus servicios en tu aplicación."
+        }
+      ],
+      "whyItMatters": "Te muestra cómo conectar una inteligencia artificial con una base de datos y lógica real en .NET mediante llamadas a funciones y procesamiento multimodal.",
+      "action": {
+        "type": "learn",
+        "text": "Mirá cómo estructurar agentes de IA múltiples conectados a tu backend."
+      },
+      "tags": [
+        "dotnet",
+        "csharp",
+        "gemini",
+        "ai-agents"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Beril Tezcan",
+      "url": "https://dev.to/beril_tezcan/building-a-multi-agent-ai-career-coach-with-net-and-google-gemini-2f9j",
+      "related": [],
+      "publishedAt": "2026-12-16T20:23:38+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
       "id": "f14daefc54a1",
       "section": "dotnet",
-      "contentType": "news",
+      "contentType": "analysis",
       "level": "important",
-      "score": 67,
-      "ratings": null,
-      "title": "One Author Row, Five Thousand Objects",
+      "score": 79,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Por qué tus consultas sin seguimiento en Entity Framework Core pueden duplicar memoria",
       "originalTitle": "One Author Row, Five Thousand Objects",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
+      "whatHappened": "Usar AsNoTracking() en Entity Framework Core para consultas de solo lectura puede terminar duplicando objetos en memoria si varias filas apuntan a la misma entidad relacionada. Al no guardar un mapa de identidad, EF Core crea una instancia nueva por cada registro leído en lugar de reutilizar la existente. La solución es cambiar a AsNoTrackingWithIdentityResolution() o proyectar directamente a un DTO.",
+      "plainAnalogy": "Es como ir al súper y comprar cinco veces el mismo libro idéntico porque en la caja no revisaron si ya lo tenías en el changuito.",
+      "glossary": [
+        {
+          "term": "Change tracker",
+          "meaning": "El mecanismo interno de Entity Framework Core que rastrea los cambios en las entidades para poder guardarlas después."
+        },
+        {
+          "term": "DTO",
+          "meaning": "Un objeto simple diseñado exclusivamente para transportar datos entre distintas capas de la aplicación sin lógica de negocio."
+        }
+      ],
+      "whyItMatters": "Evitá bugs silenciosos de referencia y consumos raros de memoria cuando leéss datos relacionados sin seguimiento en tus backends con EF Core.",
+      "action": {
+        "type": "try",
+        "text": "Probá cambiar tus consultas pesadas de solo lectura evaluando si necesitás resolución de identidad."
+      },
       "tags": [
+        "efcore",
         "csharp",
-        "dotnet",
-        "programming",
-        "webdev"
+        "database",
+        "orm"
       ],
       "source": {
         "id": "devto-dotnet",
@@ -50,97 +114,95 @@
       "related": [],
       "publishedAt": "2026-12-17T08:16:04+00:00",
       "readingMinutes": 5,
-      "basis": "excerpt",
-      "isUpdate": false
-    },
-    {
-      "id": "1986f8ffe774",
-      "section": "ai",
-      "contentType": "news",
-      "level": "important",
-      "score": 66,
-      "ratings": null,
-      "title": "datasette-enrichments 0.7a0",
-      "originalTitle": "datasette-enrichments 0.7a0",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "datasette",
-        "enrichments",
-        "youtube",
-        "datasette-agent"
-      ],
-      "source": {
-        "id": "simon-willison",
-        "name": "Simon Willison"
-      },
-      "author": null,
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "related": [],
-      "publishedAt": "2026-12-16T22:37:40+00:00",
-      "readingMinutes": 1,
       "basis": "full",
       "isUpdate": false
     },
     {
-      "id": "0c113c906900",
-      "section": "ai",
-      "contentType": "news",
+      "id": "714014c8ffff",
+      "section": "architecture",
+      "contentType": "tutorial",
       "level": "important",
-      "score": 66,
-      "ratings": null,
-      "title": "xkcd 3338: Internet Friends",
-      "originalTitle": "xkcd 3338: Internet Friends",
-      "whatHappened": null,
+      "score": 77,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Dónde ubicar la validación de licencias en el pipeline de ASP.NET Core",
+      "originalTitle": "Where the license check belongs in the ASP.NET pipeline",
+      "whatHappened": "Explicaron que la posición de un middleware de validación de licencias en Program.cs cambia por completo el comportamiento de tu app en ASP.NET Core. Debe ubicarse después de UseExceptionHandler para devolver códigos de error limpios y después de UseRouting si necesita leer atributos específicos del endpoint.",
       "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
+      "glossary": [
+        {
+          "term": "Middleware",
+          "meaning": "Componentes que se encadenan en ASP.NET Core para armar el pipeline que procesa cada request y response."
+        },
+        {
+          "term": "Pipeline",
+          "meaning": "La secuencia ordenada de pasos por donde pasa una petición HTTP en tu servidor antes de llegar al endpoint."
+        }
+      ],
+      "whyItMatters": "Te ayuda a diseñar una arquitectura web robusta en ASP.NET Core ordenando correctamente las validaciones de seguridad y control de acceso.",
+      "action": {
+        "type": "read",
+        "text": "Revisá el orden de tus middlewares actuales para evitar fallas en la captura de errores."
+      },
       "tags": [
-        "internet-history",
-        "xkcd",
-        "ai",
-        "generative-ai",
-        "llms"
+        "aspnet-core",
+        "middleware",
+        "security",
+        "architecture"
       ],
       "source": {
-        "id": "simon-willison",
-        "name": "Simon Willison"
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
       },
-      "author": null,
-      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "author": "Delta1Labs",
+      "url": "https://dev.to/zero_heartbeat_06a3625d7a/where-the-license-check-belongs-in-the-aspnet-pipeline-211",
       "related": [],
-      "publishedAt": "2026-12-16T22:17:40+00:00",
-      "readingMinutes": 0,
-      "basis": "excerpt",
+      "publishedAt": "2026-12-17T04:12:14+00:00",
+      "readingMinutes": 9,
+      "basis": "full",
       "isUpdate": false
     },
     {
       "id": "59bc889e8b95",
       "section": "ai",
-      "contentType": "news",
+      "contentType": "tutorial",
       "level": "important",
-      "score": 66,
-      "ratings": null,
-      "title": "How to use evals to make GitHub Copilot more effective",
+      "score": 75,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 4
+      },
+      "title": "Cómo usar evaluaciones para medir y mejorar tus asistentes de código",
       "originalTitle": "How to use evals to make GitHub Copilot more effective",
-      "whatHappened": null,
+      "whatHappened": "Explicaron cómo crear evaluaciones para validar si las tareas automatizadas con asistentes de código funcionan bien con distintas entradas y modelos. El proceso consiste en definir el objetivo de la tarea, establecer criterios de éxito claros, armar casos de prueba y ejecutar las evaluaciones directamente desde el entorno de desarrollo.",
       "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
+      "glossary": [
+        {
+          "term": "Eval",
+          "meaning": "Una prueba automatizada que verifica si un modelo o asistente de inteligencia artificial responde según lo esperado."
+        },
+        {
+          "term": "Canvas",
+          "meaning": "Una interfaz visual para redactar, guardar y leer los resultados de las pruebas y borradores."
+        }
+      ],
+      "whyItMatters": "Te da herramientas prácticas para validar el código o las tareas repetitivas que automatizás usando IA en tu día a día.",
+      "action": {
+        "type": "learn",
+        "text": "Aprendé a definir criterios de éxito para tus prompts y tareas repetitivas."
+      },
       "tags": [
-        "ai--ml",
-        "github-copilot",
-        "vs-code",
-        "ai-agents"
+        "ai-agents",
+        "copilot",
+        "testing"
       ],
       "source": {
-        "id": "github-blog-ai",
-        "name": "GitHub Blog: IA y ML"
+        "id": "github-blog",
+        "name": "GitHub Blog"
       },
       "author": "Ronnie Geraghty",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
@@ -151,181 +213,97 @@
       "isUpdate": false
     },
     {
-      "id": "feec7e60f78d",
-      "section": "ai",
-      "contentType": "news",
+      "id": "0a572194eb25",
+      "section": "architecture",
+      "contentType": "security",
       "level": "important",
-      "score": 66,
-      "ratings": null,
-      "title": "California Brown Pelican",
-      "originalTitle": "California Brown Pelican",
-      "whatHappened": null,
+      "score": 74,
+      "ratings": {
+        "relevance": 3,
+        "impact": 5,
+        "actionability": 3
+      },
+      "title": "Vulnerabilidad CVE-2026-145930 en Linux: escalación de privilegios en el módulo TLS",
+      "originalTitle": "CVE-2026-145930 \u0022Dirty Wrap\u0022: Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
+      "whatHappened": "Se descubrió una vulnerabilidad de escalación de privilegios en el módulo kTLS de Linux presente desde la versión 4.20 hasta la 7.4-rc6. Permite que usuarios sin privilegios sobrescriban la caché de páginas de archivos de solo lectura para obtener acceso root. Ya se publicaron correcciones para las ramas estables y se detallaron mitigaciones temporales desactivando el módulo.",
       "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "wildlife"
+      "glossary": [
+        {
+          "term": "Escalación de privilegios",
+          "meaning": "Un fallo de seguridad que permite a un usuario común obtener permisos de administrador en el sistema operativo."
+        },
+        {
+          "term": "Módulo kTLS",
+          "meaning": "Una implementación en el kernel de Linux para manejar el cifrado del protocolo de red TLS a nivel del núcleo."
+        }
       ],
-      "source": {
-        "id": "simon-willison",
-        "name": "Simon Willison"
+      "whyItMatters": "Es fundamental para mantener segura la infraestructura y los contenedores donde desplegás tus backends basados en Linux.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Verificá las versiones del kernel y aplicá los parches o mitigaciones recomendadas para el módulo tls."
       },
-      "author": null,
-      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
-      "related": [],
-      "publishedAt": "2026-12-16T16:35:00+00:00",
-      "readingMinutes": 1,
-      "basis": "full",
-      "isUpdate": false
-    },
-    {
-      "id": "9b8d6cf5e1a7",
-      "section": "dotnet",
-      "contentType": "news",
-      "level": "important",
-      "score": 64,
-      "ratings": null,
-      "title": "My IsEmpty Helper Finally Dropped Its Parentheses",
-      "originalTitle": "My IsEmpty Helper Finally Dropped Its Parentheses",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
       "tags": [
-        "csharp",
-        "dotnet",
-        "programming",
-        "webdev"
-      ],
-      "source": {
-        "id": "devto-dotnet",
-        "name": "DEV: csharp y dotnet"
-      },
-      "author": "Sukhpinder Singh",
-      "url": "https://dev.to/ssukhpinder/my-isempty-helper-finally-dropped-its-parentheses-165h",
-      "related": [],
-      "publishedAt": "2026-12-17T07:16:19+00:00",
-      "readingMinutes": 4,
-      "basis": "excerpt",
-      "isUpdate": false
-    },
-    {
-      "id": "ad755e833d60",
-      "section": "dotnet",
-      "contentType": "news",
-      "level": "important",
-      "score": 64,
-      "ratings": null,
-      "title": "A Trim That Ran Everywhere Except the Constructor",
-      "originalTitle": "A Trim That Ran Everywhere Except the Constructor",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "csharp",
-        "dotnet",
-        "programming",
-        "webdev"
-      ],
-      "source": {
-        "id": "devto-dotnet",
-        "name": "DEV: csharp y dotnet"
-      },
-      "author": "Sukhpinder Singh",
-      "url": "https://dev.to/ssukhpinder/a-trim-that-ran-everywhere-except-the-constructor-19po",
-      "related": [],
-      "publishedAt": "2026-12-16T08:13:57+00:00",
-      "readingMinutes": 4,
-      "basis": "excerpt",
-      "isUpdate": false
-    },
-    {
-      "id": "c0edce071873",
-      "section": "ai-world",
-      "contentType": "news",
-      "level": "important",
-      "score": 62,
-      "ratings": null,
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "originalTitle": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "ai"
-      ],
-      "source": {
-        "id": "techcrunch-ai",
-        "name": "TechCrunch: IA"
-      },
-      "author": "Tim Fernholz",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "related": [],
-      "publishedAt": "2026-12-17T15:21:16+00:00",
-      "readingMinutes": 0,
-      "basis": "excerpt",
-      "isUpdate": false
-    },
-    {
-      "id": "86b689513bb5",
-      "section": "ai-world",
-      "contentType": "news",
-      "level": "important",
-      "score": 61,
-      "ratings": null,
-      "title": "La UE advierte de más ciberataques con IA en Navidad: \u0022Los agentes de IA no se toman vacaciones\u0022",
-      "originalTitle": "La UE advierte de más ciberataques con IA en Navidad: \u0022Los agentes de IA no se toman vacaciones\u0022",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [],
-      "source": {
-        "id": "xataka-ia",
-        "name": "Xataka: inteligencia artificial"
-      },
-      "author": "Eva R. de Luis",
-      "url": "https://www.xataka.com/seguridad/ue-advierte-ciberataques-ia-navidad-agentes-ia-no-se-toman-vacaciones",
-      "related": [],
-      "publishedAt": "2026-12-17T06:39:38+00:00",
-      "readingMinutes": 2,
-      "basis": "full",
-      "isUpdate": false
-    },
-    {
-      "id": "6d3926e828d7",
-      "section": "general",
-      "contentType": "news",
-      "level": "important",
-      "score": 61,
-      "ratings": null,
-      "title": "Post-quantum JWT and HTTP headers",
-      "originalTitle": "Post-quantum JWT and HTTP headers",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "cryptography"
+        "linux",
+        "security",
+        "cve",
+        "kernel",
+        "privilege-escalation"
       ],
       "source": {
         "id": "lobsters",
         "name": "Lobsters"
       },
-      "author": "00f.net via freddyb",
-      "url": "https://00f.net/2026/12/09/post-quantum-jwt/",
+      "author": "seclists.org via DeepLogin",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "related": [
+        {
+          "sourceId": "hn-front",
+          "sourceName": "Hacker News: lo más votado",
+          "url": "https://news.ycombinator.com/item?id=50928210"
+        }
+      ],
+      "publishedAt": "2026-12-16T22:54:22+00:00",
+      "readingMinutes": 2,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "183fa43b1706",
+      "section": "ai",
+      "contentType": "analysis",
+      "level": "important",
+      "score": 70,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 3
+      },
+      "title": "El dilema de los costos y los modelos de inteligencia artificial abiertos",
+      "originalTitle": "Open models had a moment this year: Here\u0027s what you need to know about them.",
+      "whatHappened": "Durante este año, muchas empresas usaron agentes de inteligencia artificial con modelos propietarios y caros de Anthropic y OpenAI. Hacia mitad de año, los costos de los tokens empezaron a cerrar mal. Por eso, las empresas empezaron a probar modelos de pesos abiertos, especialmente de laboratorios chinos, que rinden casi igual pero cuestan una fracción en inferencia.",
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": "Para tus desarrollos con agentes de IA, evaluar alternativas abiertas puede marcar la diferencia entre un proyecto viable y uno que funde por los costos de API.",
+      "action": {
+        "type": "read",
+        "text": "Analiza los costos de tokens en tus flujos actuales antes de escalar a producción."
+      },
+      "tags": [
+        "open-source",
+        "llm",
+        "ai-agents",
+        "cost-optimization"
+      ],
+      "source": {
+        "id": "ars-ai",
+        "name": "Ars Technica: IA"
+      },
+      "author": "Samuel Axon",
+      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
       "related": [],
-      "publishedAt": "2026-12-16T15:54:06+00:00",
-      "readingMinutes": 0,
-      "basis": "excerpt",
+      "publishedAt": "2026-12-17T12:00:05+00:00",
+      "readingMinutes": 1,
+      "basis": "full",
       "isUpdate": false
     }
   ]
