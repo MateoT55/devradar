@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "type": "daily",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T16:04:00.4023516+00:00",
+  "mode": "fallback",
+  "model": null,
+  "notice": "La IA no estuvo disponible, así que ves los títulos originales ordenados por reglas. La próxima ejecución de hoy intenta completarla.",
+  "stats": {
+    "sourcesOk": 45,
+    "sourcesFailed": 0,
+    "collected": 184,
+    "candidates": 120,
+    "published": 10,
+    "aiCalls": 17,
+    "words": 74
+  },
+  "brief": {
+    "headline": null,
+    "conclusion": null,
+    "itemIds": []
+  },
+  "items": [
+    {
+      "id": "f14daefc54a1",
+      "section": "dotnet",
+      "contentType": "news",
+      "level": "important",
+      "score": 67,
+      "ratings": null,
+      "title": "One Author Row, Five Thousand Objects",
+      "originalTitle": "One Author Row, Five Thousand Objects",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "csharp",
+        "dotnet",
+        "programming",
+        "webdev"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/one-author-row-five-thousand-objects-1fl7",
+      "related": [],
+      "publishedAt": "2026-12-17T08:16:04+00:00",
+      "readingMinutes": 5,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "1986f8ffe774",
+      "section": "ai",
+      "contentType": "news",
+      "level": "important",
+      "score": 66,
+      "ratings": null,
+      "title": "datasette-enrichments 0.7a0",
+      "originalTitle": "datasette-enrichments 0.7a0",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "datasette",
+        "enrichments",
+        "youtube",
+        "datasette-agent"
+      ],
+      "source": {
+        "id": "simon-willison",
+        "name": "Simon Willison"
+      },
+      "author": null,
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "related": [],
+      "publishedAt": "2026-12-16T22:37:40+00:00",
+      "readingMinutes": 1,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "0c113c906900",
+      "section": "ai",
+      "contentType": "news",
+      "level": "important",
+      "score": 66,
+      "ratings": null,
+      "title": "xkcd 3338: Internet Friends",
+      "originalTitle": "xkcd 3338: Internet Friends",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "internet-history",
+        "xkcd",
+        "ai",
+        "generative-ai",
+        "llms"
+      ],
+      "source": {
+        "id": "simon-willison",
+        "name": "Simon Willison"
+      },
+      "author": null,
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "related": [],
+      "publishedAt": "2026-12-16T22:17:40+00:00",
+      "readingMinutes": 0,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "59bc889e8b95",
+      "section": "ai",
+      "contentType": "news",
+      "level": "important",
+      "score": 66,
+      "ratings": null,
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "originalTitle": "How to use evals to make GitHub Copilot more effective",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "ai--ml",
+        "github-copilot",
+        "vs-code",
+        "ai-agents"
+      ],
+      "source": {
+        "id": "github-blog-ai",
+        "name": "GitHub Blog: IA y ML"
+      },
+      "author": "Ronnie Geraghty",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "related": [],
+      "publishedAt": "2026-12-16T17:31:44+00:00",
+      "readingMinutes": 7,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "feec7e60f78d",
+      "section": "ai",
+      "contentType": "news",
+      "level": "important",
+      "score": 66,
+      "ratings": null,
+      "title": "California Brown Pelican",
+      "originalTitle": "California Brown Pelican",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "wildlife"
+      ],
+      "source": {
+        "id": "simon-willison",
+        "name": "Simon Willison"
+      },
+      "author": null,
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "related": [],
+      "publishedAt": "2026-12-16T16:35:00+00:00",
+      "readingMinutes": 1,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "9b8d6cf5e1a7",
+      "section": "dotnet",
+      "contentType": "news",
+      "level": "important",
+      "score": 64,
+      "ratings": null,
+      "title": "My IsEmpty Helper Finally Dropped Its Parentheses",
+      "originalTitle": "My IsEmpty Helper Finally Dropped Its Parentheses",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "csharp",
+        "dotnet",
+        "programming",
+        "webdev"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/my-isempty-helper-finally-dropped-its-parentheses-165h",
+      "related": [],
+      "publishedAt": "2026-12-17T07:16:19+00:00",
+      "readingMinutes": 4,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "ad755e833d60",
+      "section": "dotnet",
+      "contentType": "news",
+      "level": "important",
+      "score": 64,
+      "ratings": null,
+      "title": "A Trim That Ran Everywhere Except the Constructor",
+      "originalTitle": "A Trim That Ran Everywhere Except the Constructor",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "csharp",
+        "dotnet",
+        "programming",
+        "webdev"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/a-trim-that-ran-everywhere-except-the-constructor-19po",
+      "related": [],
+      "publishedAt": "2026-12-16T08:13:57+00:00",
+      "readingMinutes": 4,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "c0edce071873",
+      "section": "ai-world",
+      "contentType": "news",
+      "level": "important",
+      "score": 62,
+      "ratings": null,
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "originalTitle": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "ai"
+      ],
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch: IA"
+      },
+      "author": "Tim Fernholz",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "related": [],
+      "publishedAt": "2026-12-17T15:21:16+00:00",
+      "readingMinutes": 0,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "86b689513bb5",
+      "section": "ai-world",
+      "contentType": "news",
+      "level": "important",
+      "score": 61,
+      "ratings": null,
+      "title": "La UE advierte de más ciberataques con IA en Navidad: \u0022Los agentes de IA no se toman vacaciones\u0022",
+      "originalTitle": "La UE advierte de más ciberataques con IA en Navidad: \u0022Los agentes de IA no se toman vacaciones\u0022",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [],
+      "source": {
+        "id": "xataka-ia",
+        "name": "Xataka: inteligencia artificial"
+      },
+      "author": "Eva R. de Luis",
+      "url": "https://www.xataka.com/seguridad/ue-advierte-ciberataques-ia-navidad-agentes-ia-no-se-toman-vacaciones",
+      "related": [],
+      "publishedAt": "2026-12-17T06:39:38+00:00",
+      "readingMinutes": 2,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "6d3926e828d7",
+      "section": "general",
+      "contentType": "news",
+      "level": "important",
+      "score": 61,
+      "ratings": null,
+      "title": "Post-quantum JWT and HTTP headers",
+      "originalTitle": "Post-quantum JWT and HTTP headers",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "cryptography"
+      ],
+      "source": {
+        "id": "lobsters",
+        "name": "Lobsters"
+      },
+      "author": "00f.net via freddyb",
+      "url": "https://00f.net/2026/12/09/post-quantum-jwt/",
+      "related": [],
+      "publishedAt": "2026-12-16T15:54:06+00:00",
+      "readingMinutes": 0,
+      "basis": "excerpt",
+      "isUpdate": false
+    }
+  ]
+}
