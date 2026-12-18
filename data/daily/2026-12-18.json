@@ -1,0 +1,345 @@
+{
+  "schemaVersion": 1,
+  "type": "daily",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T15:58:11.0381218+00:00",
+  "mode": "fallback",
+  "model": null,
+  "notice": "La IA no estuvo disponible, así que ves los títulos originales ordenados por reglas. La próxima ejecución de hoy intenta completarla.",
+  "stats": {
+    "sourcesOk": 45,
+    "sourcesFailed": 0,
+    "collected": 194,
+    "candidates": 120,
+    "published": 10,
+    "aiCalls": 12,
+    "words": 84
+  },
+  "brief": {
+    "headline": null,
+    "conclusion": null,
+    "itemIds": []
+  },
+  "items": [
+    {
+      "id": "6a0111db274d",
+      "section": "dotnet",
+      "contentType": "news",
+      "level": "important",
+      "score": 77,
+      "ratings": null,
+      "title": "My Output Cache Served the Wrong Price for an Afternoon",
+      "originalTitle": "My Output Cache Served the Wrong Price for an Afternoon",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "aspnetcore",
+        "dotnet",
+        "csharp",
+        "webdev"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/my-output-cache-served-the-wrong-price-for-an-afternoon-4ge8",
+      "related": [],
+      "publishedAt": "2026-12-18T07:14:14+00:00",
+      "readingMinutes": 5,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "8ce494f250db",
+      "section": "dotnet",
+      "contentType": "news",
+      "level": "important",
+      "score": 74,
+      "ratings": null,
+      "title": "Polling ή SignalR για ένα report στο ASP.NET Core",
+      "originalTitle": "Polling ή SignalR για ένα report στο ASP.NET Core",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "dotnet",
+        "aspnetcore",
+        "architecture",
+        "signalr"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "nikosst",
+      "url": "https://dev.to/__b63657/polling-e-signalr-sto-aspnet-core-gia-ena-asugkhrono-excel-report-50lg",
+      "related": [],
+      "publishedAt": "2026-12-18T13:09:31+00:00",
+      "readingMinutes": 1,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "0a47a8499f4a",
+      "section": "ai",
+      "contentType": "news",
+      "level": "important",
+      "score": 66,
+      "ratings": null,
+      "title": "Quoting Hang Xu",
+      "originalTitle": "Quoting Hang Xu",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "coding-agents",
+        "llms",
+        "ai",
+        "generative-ai"
+      ],
+      "source": {
+        "id": "simon-willison",
+        "name": "Simon Willison"
+      },
+      "author": null,
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "related": [],
+      "publishedAt": "2026-12-18T08:03:51+00:00",
+      "readingMinutes": 1,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "8b3ab1cf5945",
+      "section": "ai",
+      "contentType": "news",
+      "level": "important",
+      "score": 66,
+      "ratings": null,
+      "title": "llm-openai-via-codex 0.1a1",
+      "originalTitle": "llm-openai-via-codex 0.1a1",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "openai",
+        "llm"
+      ],
+      "source": {
+        "id": "simon-willison",
+        "name": "Simon Willison"
+      },
+      "author": null,
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "related": [],
+      "publishedAt": "2026-12-18T07:10:13+00:00",
+      "readingMinutes": 0,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "3ca93efdfa3c",
+      "section": "ai",
+      "contentType": "news",
+      "level": "important",
+      "score": 66,
+      "ratings": null,
+      "title": "Quoting Gilad Edelman",
+      "originalTitle": "Quoting Gilad Edelman",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "ai-ethics",
+        "ai",
+        "llms",
+        "writing",
+        "ai-misuse"
+      ],
+      "source": {
+        "id": "simon-willison",
+        "name": "Simon Willison"
+      },
+      "author": null,
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "related": [],
+      "publishedAt": "2026-12-18T00:27:27+00:00",
+      "readingMinutes": 1,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "9cbec51ba202",
+      "section": "general",
+      "contentType": "news",
+      "level": "important",
+      "score": 66,
+      "ratings": null,
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "originalTitle": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "ai--ml",
+        "github-copilot",
+        "ai",
+        "ai-models",
+        "code-review"
+      ],
+      "source": {
+        "id": "github-blog",
+        "name": "GitHub Blog"
+      },
+      "author": "Cami Williams",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "related": [],
+      "publishedAt": "2026-12-17T23:34:10+00:00",
+      "readingMinutes": 6,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "f1da3908b412",
+      "section": "ai",
+      "contentType": "news",
+      "level": "important",
+      "score": 65,
+      "ratings": null,
+      "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+      "originalTitle": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [],
+      "source": {
+        "id": "hn-ai-dev",
+        "name": "Hacker News: IA para programar"
+      },
+      "author": "petecooper",
+      "url": "https://news.ycombinator.com/item?id=50936068",
+      "related": [
+        {
+          "sourceId": "hn-ai-dev",
+          "sourceName": "Hacker News: IA para programar (discusión)",
+          "url": "https://news.ycombinator.com/item?id=50936068"
+        }
+      ],
+      "publishedAt": "2026-12-17T14:18:13+00:00",
+      "readingMinutes": 1,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "ed692ccf5779",
+      "section": "general",
+      "contentType": "news",
+      "level": "important",
+      "score": 64,
+      "ratings": null,
+      "title": "Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing",
+      "originalTitle": "Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "concurrency",
+        "performance",
+        "jvm",
+        "java",
+        "garbagecollection"
+      ],
+      "source": {
+        "id": "infoq",
+        "name": "InfoQ"
+      },
+      "author": "Raju Challagundla, Dharma Gorja",
+      "url": "https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/",
+      "related": [],
+      "publishedAt": "2026-12-18T09:00:00+00:00",
+      "readingMinutes": 1,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "9b8d6cf5e1a7",
+      "section": "dotnet",
+      "contentType": "news",
+      "level": "important",
+      "score": 64,
+      "ratings": null,
+      "title": "My IsEmpty Helper Finally Dropped Its Parentheses",
+      "originalTitle": "My IsEmpty Helper Finally Dropped Its Parentheses",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "csharp",
+        "dotnet",
+        "programming",
+        "webdev"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/my-isempty-helper-finally-dropped-its-parentheses-165h",
+      "related": [],
+      "publishedAt": "2026-12-17T07:16:19+00:00",
+      "readingMinutes": 4,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "c0edce071873",
+      "section": "ai-world",
+      "contentType": "news",
+      "level": "important",
+      "score": 62,
+      "ratings": null,
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "originalTitle": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "ai",
+        "ai-chatbots"
+      ],
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch: IA"
+      },
+      "author": "Tim Fernholz",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "related": [],
+      "publishedAt": "2026-12-17T15:21:16+00:00",
+      "readingMinutes": 0,
+      "basis": "excerpt",
+      "isUpdate": false
+    }
+  ]
+}

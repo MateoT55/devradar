@@ -1,7 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T17:09:30.768732+00:00",
+  "updatedAt": "2026-12-18T15:58:11.0809711+00:00",
   "daily": [
+    {
+      "date": "2026-12-18",
+      "mode": "fallback",
+      "published": 10,
+      "headline": null,
+      "generatedAt": "2026-12-18T15:58:11.0381218+00:00"
+    },
     {
       "date": "2026-12-17",
       "mode": "ai",
