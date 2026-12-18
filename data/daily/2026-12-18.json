@@ -2,204 +2,65 @@
   "schemaVersion": 1,
   "type": "daily",
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T16:41:52.7890059+00:00",
-  "mode": "fallback",
-  "model": null,
-  "notice": "La IA no estuvo disponible, así que ves los títulos originales ordenados por reglas. La próxima ejecución de hoy intenta completarla.",
+  "generatedAt": "2026-12-18T18:25:34.6989236+00:00",
+  "mode": "ai",
+  "model": "gemini-3.8-flash",
+  "notice": null,
   "stats": {
     "sourcesOk": 45,
     "sourcesFailed": 0,
-    "collected": 200,
+    "collected": 208,
     "candidates": 120,
-    "published": 10,
-    "aiCalls": 8,
-    "words": 85
+    "published": 5,
+    "aiCalls": 19,
+    "words": 935
   },
   "brief": {
-    "headline": null,
-    "conclusion": null,
-    "itemIds": []
+    "headline": "Ahorrá recursos con Copilot Fusion y limpiá el flujo de tus APIs en .NET con el patrón Result.",
+    "conclusion": "Arrancá mirando el patrón Result en C#, porque tirar excepciones para validar datos es como llamar a los bomberos para apagar una vela: sobrecarga tu API al cuete. En el frente de IA, GitHub presentó Copilot Fusion prometiendo gastar 58% menos que Claude Code al elegir modelos según la tarea. Además, OpenAI sumó video y voz en tiempo real con GPT-Live-1.2. Para cerrar, si usás Output Cache en ASP.NET Core, acordate de invalidar con tags antes de clavarle a un cliente un precio viejo por horas.",
+    "itemIds": [
+      "2d8d680fa722",
+      "9cbec51ba202",
+      "6a0111db274d",
+      "59a3bc9939b0"
+    ]
   },
   "items": [
     {
-      "id": "6a0111db274d",
-      "section": "dotnet",
-      "contentType": "news",
-      "level": "important",
-      "score": 77,
-      "ratings": null,
-      "title": "My Output Cache Served the Wrong Price for an Afternoon",
-      "originalTitle": "My Output Cache Served the Wrong Price for an Afternoon",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "aspnetcore",
-        "dotnet",
-        "csharp",
-        "webdev"
-      ],
-      "source": {
-        "id": "devto-dotnet",
-        "name": "DEV: csharp y dotnet"
-      },
-      "author": "Sukhpinder Singh",
-      "url": "https://dev.to/ssukhpinder/my-output-cache-served-the-wrong-price-for-an-afternoon-4ge8",
-      "related": [],
-      "publishedAt": "2026-12-18T07:14:14+00:00",
-      "readingMinutes": 5,
-      "basis": "excerpt",
-      "isUpdate": false
-    },
-    {
-      "id": "8ce494f250db",
-      "section": "dotnet",
-      "contentType": "news",
-      "level": "important",
-      "score": 74,
-      "ratings": null,
-      "title": "Polling ή SignalR για ένα report στο ASP.NET Core",
-      "originalTitle": "Polling ή SignalR για ένα report στο ASP.NET Core",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "dotnet",
-        "aspnetcore",
-        "architecture",
-        "signalr"
-      ],
-      "source": {
-        "id": "devto-dotnet",
-        "name": "DEV: csharp y dotnet"
-      },
-      "author": "nikosst",
-      "url": "https://dev.to/__b63657/polling-e-signalr-sto-aspnet-core-gia-ena-asugkhrono-excel-report-50lg",
-      "related": [],
-      "publishedAt": "2026-12-18T13:09:31+00:00",
-      "readingMinutes": 1,
-      "basis": "excerpt",
-      "isUpdate": false
-    },
-    {
-      "id": "0a47a8499f4a",
-      "section": "ai",
-      "contentType": "news",
-      "level": "important",
-      "score": 66,
-      "ratings": null,
-      "title": "Quoting Hang Xu",
-      "originalTitle": "Quoting Hang Xu",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "coding-agents",
-        "llms",
-        "ai",
-        "generative-ai"
-      ],
-      "source": {
-        "id": "simon-willison",
-        "name": "Simon Willison"
-      },
-      "author": null,
-      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-      "related": [],
-      "publishedAt": "2026-12-18T08:03:51+00:00",
-      "readingMinutes": 1,
-      "basis": "full",
-      "isUpdate": false
-    },
-    {
-      "id": "8b3ab1cf5945",
-      "section": "ai",
-      "contentType": "news",
-      "level": "important",
-      "score": 66,
-      "ratings": null,
-      "title": "llm-openai-via-codex 0.1a1",
-      "originalTitle": "llm-openai-via-codex 0.1a1",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "openai",
-        "llm"
-      ],
-      "source": {
-        "id": "simon-willison",
-        "name": "Simon Willison"
-      },
-      "author": null,
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "related": [],
-      "publishedAt": "2026-12-18T07:10:13+00:00",
-      "readingMinutes": 0,
-      "basis": "excerpt",
-      "isUpdate": false
-    },
-    {
-      "id": "3ca93efdfa3c",
-      "section": "ai",
-      "contentType": "news",
-      "level": "important",
-      "score": 66,
-      "ratings": null,
-      "title": "Quoting Gilad Edelman",
-      "originalTitle": "Quoting Gilad Edelman",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "ai-ethics",
-        "ai",
-        "llms",
-        "writing",
-        "ai-misuse"
-      ],
-      "source": {
-        "id": "simon-willison",
-        "name": "Simon Willison"
-      },
-      "author": null,
-      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-      "related": [],
-      "publishedAt": "2026-12-18T00:27:27+00:00",
-      "readingMinutes": 1,
-      "basis": "full",
-      "isUpdate": false
-    },
-    {
       "id": "9cbec51ba202",
-      "section": "general",
+      "section": "ai",
       "contentType": "news",
-      "level": "important",
-      "score": 66,
-      "ratings": null,
-      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "level": "must",
+      "score": 84,
+      "ratings": {
+        "relevance": 5,
+        "impact": 4,
+        "actionability": 3
+      },
+      "title": "GitHub Copilot Fusion: cómo elige modelos y reduce costos frente a Claude Code",
       "originalTitle": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
+      "whatHappened": "GitHub presentó novedades de su Copilot Day, destacando Copilot Fusion. Esta función elige automáticamente el modelo o la combinación de modelos según la tarea y el nivel de esfuerzo fijado. Además, GitHub afirma que consume 58% menos costo y 41% menos energía que Opus 5.5 Max con Claude Code.",
+      "plainAnalogy": "Funciona como un jefe de taller que mira el auto averiado y decide si lo arregla un mecánico aprendiz o si llama al especialista más caro para no gastar de más.",
+      "glossary": [
+        {
+          "term": "Tailscale",
+          "meaning": "Herramienta de red que crea conexiones privadas y seguras entre máquinas usando protocolos tipo VPN."
+        },
+        {
+          "term": "Artifact",
+          "meaning": "Archivo o resultado concreto generado durante una ejecución automatizada, como un reporte de pruebas o un binario."
+        }
+      ],
+      "whyItMatters": "Te permite entender cómo las herramientas modernas integran modelos locales y remotos para abaratar costos en flujos de desarrollo reales sin atarte a un único proveedor.",
+      "action": {
+        "type": "read",
+        "text": "Leé el resumen de GitHub Copilot Day para conocer las opciones de modelos locales y los niveles de esfuerzo de revisión."
+      },
       "tags": [
-        "ai--ml",
         "github-copilot",
-        "ai",
-        "ai-models",
-        "code-review"
+        "claude-code",
+        "ai-agents",
+        "developer-tools"
       ],
       "source": {
         "id": "github-blog",
@@ -214,123 +75,186 @@
       "isUpdate": false
     },
     {
-      "id": "ed692ccf5779",
-      "section": "general",
-      "contentType": "news",
+      "id": "59a3bc9939b0",
+      "section": "ai",
+      "contentType": "model-launch",
       "level": "important",
-      "score": 64,
-      "ratings": null,
-      "title": "Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing",
-      "originalTitle": "Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
+      "score": 76,
+      "ratings": {
+        "relevance": 4,
+        "impact": 4,
+        "actionability": 3
+      },
+      "title": "OpenAI lanza GPT-Live-1.2: soporte de video en vivo y voz simultánea en ChatGPT y su API",
+      "originalTitle": "Introducing GPT-Live-1.2 with full-duplex video",
+      "whatHappened": "OpenAI presentó GPT-Live-1.2, su nuevo modelo de voz que escucha, habla y procesa video al mismo tiempo. La función full-duplex permite interactuar con la cámara del teléfono o la pantalla compartida en tiempo real, respondiendo de inmediato. Ya está disponible en ChatGPT para planes pagos y en la API para desarrolladores.",
+      "plainAnalogy": "Es como hacer una videollamada con alguien que te va diciendo en el acto si estás ajustando el tornillo correcto mientras miran juntos el manual.",
+      "glossary": [
+        {
+          "term": "Full-duplex",
+          "meaning": "Capacidad de un sistema para enviar y recibir datos en ambas direcciones de forma simultánea, sin tener que esperar turnos."
+        }
+      ],
+      "whyItMatters": "Como desarrollador backend, la API te abre la puerta a construir agentes capaces de monitorear pantallas o dar asistencia técnica guiada en tiempo real.",
+      "action": {
+        "type": "try",
+        "text": "Probá la API de OpenAI con los nuevos parámetros de voz y video si tenés acceso a los modelos en tiempo real."
+      },
       "tags": [
-        "performance",
-        "java",
-        "jvm",
-        "garbagecollection",
-        "concurrency"
+        "openai",
+        "api",
+        "llm"
       ],
       "source": {
-        "id": "infoq",
-        "name": "InfoQ"
-      },
-      "author": "Raju Challagundla, Dharma Gorja",
-      "url": "https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/",
-      "related": [],
-      "publishedAt": "2026-12-18T09:00:00+00:00",
-      "readingMinutes": 1,
-      "basis": "excerpt",
-      "isUpdate": false
-    },
-    {
-      "id": "bfb1dfb3f52a",
-      "section": "ai",
-      "contentType": "news",
-      "level": "important",
-      "score": 64,
-      "ratings": null,
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "originalTitle": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [],
-      "source": {
-        "id": "huggingface-blog",
-        "name": "Hugging Face Blog"
+        "id": "openai-news",
+        "name": "OpenAI News"
       },
       "author": null,
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "related": [],
-      "publishedAt": "2026-12-18T05:00:13+00:00",
-      "readingMinutes": 0,
-      "basis": "excerpt",
+      "publishedAt": "2026-12-18T08:00:00+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
       "isUpdate": false
     },
     {
-      "id": "9b8d6cf5e1a7",
+      "id": "2d8d680fa722",
       "section": "dotnet",
-      "contentType": "news",
+      "contentType": "tutorial",
       "level": "important",
-      "score": 64,
-      "ratings": null,
-      "title": "My IsEmpty Helper Finally Dropped Its Parentheses",
-      "originalTitle": "My IsEmpty Helper Finally Dropped Its Parentheses",
-      "whatHappened": null,
+      "score": 76,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "El patrón Result en C#: dejá de usar excepciones para errores previsibles en tu API",
+      "originalTitle": "Stop throwing exceptions for errors you expect: the Result pattern in .NET, from domain to HTTP",
+      "whatHappened": "Tirar excepciones para casos comunes como un registro no encontrado o una validación fallida sobrecarga la aplicación y oscurece las firmas de los métodos. El artículo enseña a devolver objetos Result que encapsulan el error y su tipo. Así, la capa web traduce esos datos a códigos HTTP y ProblemDetails sin ensuciar el dominio.",
       "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
+      "glossary": [
+        {
+          "term": "RFC 7807",
+          "meaning": "Estándar web que define un formato JSON consistente (ProblemDetails) para devolver detalles de errores HTTP."
+        },
+        {
+          "term": "Railway oriented programming",
+          "meaning": "Enfoque funcional donde el flujo sigue dos vías paralelas (éxito o fallo) y salta de carril sin usar sentencias if tradicionales."
+        }
+      ],
+      "whyItMatters": "Aplica directo a tus proyectos con ASP.NET Core y Entity Framework: mejora la legibilidad, evita costos de rendimiento por atrapar excepciones y estandariza tus respuestas HTTP.",
+      "action": {
+        "type": "learn",
+        "text": "Revisá tus endpoints en ASP.NET Core y reemplazá los try/catch de validación por un tipo Result para simplificar la lógica."
+      },
       "tags": [
+        "aspnet-core",
         "csharp",
-        "dotnet",
-        "programming",
-        "webdev"
+        "architecture",
+        "rest"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Vulthil",
+      "url": "https://dev.to/vulthil/stop-throwing-exceptions-for-errors-you-expect-the-result-pattern-in-net-from-domain-to-http-la4",
+      "related": [],
+      "publishedAt": "2026-12-18T15:15:31+00:00",
+      "readingMinutes": 11,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "6a0111db274d",
+      "section": "dotnet",
+      "contentType": "case-study",
+      "level": "important",
+      "score": 73,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 4
+      },
+      "title": "Output Cache en ASP.NET Core: el peligro de servir datos viejos y cómo solucionarlo con tags",
+      "originalTitle": "My Output Cache Served the Wrong Price for an Afternoon",
+      "whatHappened": "Alguien cuenta que su aplicación mostró un precio desactualizado durante horas porque el Output Cache seguía sirviendo la respuesta en memoria tras un cambio en la base de datos. La solución que propone no es bajar el tiempo de expiración, sino usar etiquetas con EvictByTagAsync para invalidar el caché justo en el momento en que se escribe un cambio.",
+      "plainAnalogy": "Es como pegar una lista de precios en la vidriera de un negocio: si cambiaste los valores adentro pero no arrancaste el cartel de la ventana, le cobrás mal a la gente.",
+      "glossary": [
+        {
+          "term": "Output Cache",
+          "meaning": "Mecanismo de ASP.NET Core que guarda la respuesta HTTP completa en memoria para no volver a ejecutar el endpoint."
+        },
+        {
+          "term": "Eviction",
+          "meaning": "Acción de expulsar o borrar elementos guardados en la memoria caché para forzar una consulta fresca."
+        }
+      ],
+      "whyItMatters": "Output Cache es una gran herramienta de rendimiento en ASP.NET Core, pero si no planificás la invalidación en los endpoints de escritura, vas a mostrar datos incorrectos en producción.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Al configurar CacheOutput en tus Minimal APIs, inyectá IOutputCacheStore y llamá a EvictByTagAsync en las operaciones que modifiquen datos."
+      },
+      "tags": [
+        "aspnet-core",
+        "caching",
+        "performance",
+        "csharp"
       ],
       "source": {
         "id": "devto-dotnet",
         "name": "DEV: csharp y dotnet"
       },
       "author": "Sukhpinder Singh",
-      "url": "https://dev.to/ssukhpinder/my-isempty-helper-finally-dropped-its-parentheses-165h",
+      "url": "https://dev.to/ssukhpinder/my-output-cache-served-the-wrong-price-for-an-afternoon-4ge8",
       "related": [],
-      "publishedAt": "2026-12-17T07:16:19+00:00",
-      "readingMinutes": 4,
-      "basis": "excerpt",
+      "publishedAt": "2026-12-18T07:14:14+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
       "isUpdate": false
     },
     {
-      "id": "c0edce071873",
-      "section": "ai-world",
-      "contentType": "news",
+      "id": "2ea3de41600a",
+      "section": "architecture",
+      "contentType": "security",
       "level": "important",
-      "score": 62,
-      "ratings": null,
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "originalTitle": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "whatHappened": null,
+      "score": 72,
+      "ratings": {
+        "relevance": 3,
+        "impact": 4,
+        "actionability": 4
+      },
+      "title": "Vulnerabilidad en Keycloak permite evadir la autenticación y tomar el control de cuentas",
+      "originalTitle": "Keycloak authentication bypass/account takeover vulnerability",
+      "whatHappened": "Se detectó una vulnerabilidad crítica que permite esquivar la autenticación y tomar el control de cuentas en Keycloak. El fallo afecta a entornos configurados con identity brokering al iniciar sesión con terceros, como Google o Entra ID. Según comentarios de usuarios en la comunidad, la versión 26.8.3 lanzada el 15 de diciembre incluye el parche que soluciona el problema.",
       "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
+      "glossary": [
+        {
+          "term": "Identity brokering",
+          "meaning": "Mecanismo que permite a un sistema delegar la autenticación a proveedores externos de identidad."
+        },
+        {
+          "term": "Account takeover",
+          "meaning": "Ataque en el que un tercero malicioso logra acceder y controlar una cuenta de usuario sin autorización."
+        }
+      ],
+      "whyItMatters": "Si usás Keycloak para gestionar la seguridad y tokens en tus arquitecturas backend, debés revisar urgentemente la versión desplegada para evitar accesos no autorizados.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Si tenés instancias de Keycloak con inicio de sesión federado, actualizá inmediatamente a la versión 26.8.3 o superior."
+      },
       "tags": [
-        "ai",
-        "ai-chatbots"
+        "security",
+        "authentication"
       ],
       "source": {
-        "id": "techcrunch-ai",
-        "name": "TechCrunch: IA"
+        "id": "hn-front",
+        "name": "Hacker News: lo más votado"
       },
-      "author": "Tim Fernholz",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "author": "mahmoudimus",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
       "related": [],
-      "publishedAt": "2026-12-17T15:21:16+00:00",
+      "publishedAt": "2026-12-17T20:44:55+00:00",
       "readingMinutes": 0,
       "basis": "excerpt",
       "isUpdate": false

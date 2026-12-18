@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T16:41:52.8499097+00:00",
+  "updatedAt": "2026-12-18T18:25:34.7358086+00:00",
   "daily": [
     {
       "date": "2026-12-18",
-      "mode": "fallback",
-      "published": 10,
-      "headline": null,
-      "generatedAt": "2026-12-18T16:41:52.7890059+00:00"
+      "mode": "ai",
+      "published": 5,
+      "headline": "Ahorrá recursos con Copilot Fusion y limpiá el flujo de tus APIs en .NET con el patrón Result.",
+      "generatedAt": "2026-12-18T18:25:34.6989236+00:00"
     },
     {
       "date": "2026-12-17",
