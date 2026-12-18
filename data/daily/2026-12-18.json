@@ -2,18 +2,18 @@
   "schemaVersion": 1,
   "type": "daily",
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T15:58:11.0381218+00:00",
+  "generatedAt": "2026-12-18T16:41:52.7890059+00:00",
   "mode": "fallback",
   "model": null,
   "notice": "La IA no estuvo disponible, así que ves los títulos originales ordenados por reglas. La próxima ejecución de hoy intenta completarla.",
   "stats": {
     "sourcesOk": 45,
     "sourcesFailed": 0,
-    "collected": 194,
+    "collected": 200,
     "candidates": 120,
     "published": 10,
-    "aiCalls": 12,
-    "words": 84
+    "aiCalls": 8,
+    "words": 85
   },
   "brief": {
     "headline": null,
@@ -214,39 +214,6 @@
       "isUpdate": false
     },
     {
-      "id": "f1da3908b412",
-      "section": "ai",
-      "contentType": "news",
-      "level": "important",
-      "score": 65,
-      "ratings": null,
-      "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
-      "originalTitle": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [],
-      "source": {
-        "id": "hn-ai-dev",
-        "name": "Hacker News: IA para programar"
-      },
-      "author": "petecooper",
-      "url": "https://news.ycombinator.com/item?id=50936068",
-      "related": [
-        {
-          "sourceId": "hn-ai-dev",
-          "sourceName": "Hacker News: IA para programar (discusión)",
-          "url": "https://news.ycombinator.com/item?id=50936068"
-        }
-      ],
-      "publishedAt": "2026-12-17T14:18:13+00:00",
-      "readingMinutes": 1,
-      "basis": "full",
-      "isUpdate": false
-    },
-    {
       "id": "ed692ccf5779",
       "section": "general",
       "contentType": "news",
@@ -261,11 +228,11 @@
       "whyItMatters": null,
       "action": null,
       "tags": [
-        "concurrency",
         "performance",
-        "jvm",
         "java",
-        "garbagecollection"
+        "jvm",
+        "garbagecollection",
+        "concurrency"
       ],
       "source": {
         "id": "infoq",
@@ -276,6 +243,33 @@
       "related": [],
       "publishedAt": "2026-12-18T09:00:00+00:00",
       "readingMinutes": 1,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "bfb1dfb3f52a",
+      "section": "ai",
+      "contentType": "news",
+      "level": "important",
+      "score": 64,
+      "ratings": null,
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "originalTitle": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [],
+      "source": {
+        "id": "huggingface-blog",
+        "name": "Hugging Face Blog"
+      },
+      "author": null,
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "related": [],
+      "publishedAt": "2026-12-18T05:00:13+00:00",
+      "readingMinutes": 0,
       "basis": "excerpt",
       "isUpdate": false
     },
