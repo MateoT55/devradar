@@ -1,7 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T18:25:34.7358086+00:00",
+  "updatedAt": "2026-12-19T15:13:31.0926012+00:00",
   "daily": [
+    {
+      "date": "2026-12-19",
+      "mode": "ai",
+      "published": 5,
+      "headline": "Ojo con el rendimiento oculto en C#: pequeños descuidos con colecciones y consultas LINQ te comen la memoria sin avisar.",
+      "generatedAt": "2026-12-19T15:13:31.050198+00:00"
+    },
     {
       "date": "2026-12-18",
       "mode": "ai",

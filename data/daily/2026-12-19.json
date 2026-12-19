@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "type": "daily",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T15:13:31.050198+00:00",
+  "mode": "ai",
+  "model": "gemini-3.8-flash",
+  "notice": null,
+  "stats": {
+    "sourcesOk": 45,
+    "sourcesFailed": 0,
+    "collected": 167,
+    "candidates": 117,
+    "published": 5,
+    "aiCalls": 15,
+    "words": 971
+  },
+  "brief": {
+    "headline": "Ojo con el rendimiento oculto en C#: pequeños descuidos con colecciones y consultas LINQ te comen la memoria sin avisar.",
+    "conclusion": "Hoy la mano viene con detalles de C# que te salvan las papas en el backend. Si metés records con listas en un HashSet o llamás a Count() sobre un LINQ diferido, estás duplicando laburo y comiendo memoria en silencio. Mirá primero el caso de Count() y el tamaño inicial del Dictionary, porque un simple ToList() a tiempo o definir la capacidad de entrada te evitan dolores de cabeza graves en tus endpoints. Para cerrar, Claude sumó dictado por voz directo en el escritorio para redactar texto sin cambiar de ventana.",
+    "itemIds": [
+      "7b2a6db5bf29",
+      "ff8ed05d7555",
+      "9b2d77543c5a",
+      "5da0ec91ac72",
+      "916442ca0e79"
+    ]
+  },
+  "items": [
+    {
+      "id": "ff8ed05d7555",
+      "section": "dotnet",
+      "contentType": "analysis",
+      "level": "important",
+      "score": 77,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Por qué tus records en C# con listas adentro fallan al meterlos en un HashSet",
+      "originalTitle": "1,000 Identical Records and My HashSet Kept Every One",
+      "whatHappened": "Los records en C# te prometen igualdad por valor de taquito, pero cuando una propiedad es una colección como una lista, esa magia se rompe en silencio. Como el compilador usa igualdad por referencia para las colecciones, dos records con los mismos elementos dan como distintos y el HashSet no borra los duplicados. La única salida es escribir a mano los métodos Equals y GetHashCode.",
+      "plainAnalogy": "Es como comprar un combo de ropa que dice \u0022talle único para todos\u0022, pero cuando te lo probás te das cuenta de que el pantalón viene en una sola medida y la campera depende de quién te la venda.",
+      "glossary": [
+        {
+          "term": "Record",
+          "meaning": "Un tipo de referencia en C# pensado para guardar datos, que genera automáticamente métodos para comparar valores y copiar objetos."
+        },
+        {
+          "term": "HashSet",
+          "meaning": "Una colección en C# que solo guarda elementos únicos y no permite duplicados."
+        }
+      ],
+      "whyItMatters": "Si usás records como claves o para limpiar duplicados antes de procesar lotes, este detalle invisible te puede dejar datos repetidos sin tirar ningún error de compilación.",
+      "action": {
+        "type": "try",
+        "text": "Probá armar un record con una lista dentro, metelo en un HashSet y fijate si te duplica los elementos como le pasó al autor."
+      },
+      "tags": [
+        "csharp",
+        "performance",
+        "collections"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/1000-identical-records-and-my-hashset-kept-every-one-3fec",
+      "related": [],
+      "publishedAt": "2026-12-19T08:15:04+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "7b2a6db5bf29",
+      "section": "dotnet",
+      "contentType": "analysis",
+      "level": "important",
+      "score": 77,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Cuidado con llamar a Count en consultas LINQ diferidas porque duplicás el trabajo",
+      "originalTitle": "I Logged the Row Count and Paid for the Query Twice",
+      "whatHappened": "Agregar un log para ver la cantidad de filas usando Count() en una consulta LINQ diferida hace que la base o la secuencia se recorra entera dos veces sin que te des cuenta. El motor ejecuta todo para contar y después vuelve a correr exactamente lo mismo para procesar los datos, duplicando el consumo de memoria. La solución es materializar la consulta una sola vez con ToList() si vas a usar los datos más de una vez.",
+      "plainAnalogy": "Es como ir al súper a buscar un ingrediente solo para contar cuántos hay en la góndola, volver a tu casa, y después tener que ir de nuevo al súper a hacer las compras.",
+      "glossary": [
+        {
+          "term": "Ejecución diferida",
+          "meaning": "Una característica de LINQ donde la consulta no se ejecuta cuando la armás, sino recién cuando recorrés los datos."
+        }
+      ],
+      "whyItMatters": "Evita que un simple log en un endpoint de ASP.NET Core dispare consumos de memoria innecesarios y tire abajo el rendimiento de tus consultas en memoria.",
+      "action": {
+        "type": "learn",
+        "text": "Revisá tus servicios actuales para detectar dónde llamás a Count() antes de un foreach sobre colecciones en memoria."
+      },
+      "tags": [
+        "linq",
+        "performance",
+        "csharp"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/i-logged-the-row-count-and-paid-for-the-query-twice-31k6",
+      "related": [],
+      "publishedAt": "2026-12-19T07:15:43+00:00",
+      "readingMinutes": 6,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "9b2d77543c5a",
+      "section": "dotnet",
+      "contentType": "analysis",
+      "level": "important",
+      "score": 77,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Por qué olvidarte de pasarle la capacidad inicial a un Dictionary te quema memoria",
+      "originalTitle": "The Dictionary That Resized Itself 18 Times",
+      "whatHappened": "Al rellenar un Dictionary sin avisarle cuántos elementos va a guardar, la estructura se ve obligada a redimensionarse y rehasearse sola dieciocho veces a medida que crece. Eso genera una montaña de basura en memoria y multiplica por tres el tiempo de ejecución en comparación con uno que ya nace con el tamaño justo. Pasarle la cantidad estimada en el constructor frena ese comportamiento.",
+      "plainAnalogy": "Es como armar una mudanza metiendo las cosas de a una en cajitas de fósforos y tener que cambiarlas de caja cada vez que se te quedan chicas, en vez de arrancar con una caja grande de entrada.",
+      "glossary": [
+        {
+          "term": "Rehaseo",
+          "meaning": "El proceso interno donde una tabla hash recalcula la posición de sus elementos y los mueve a una nueva estructura más grande."
+        }
+      ],
+      "whyItMatters": "Si armás diccionarios grandes en procesos por lotes o mapeos pesados, inicializarlos con su tamaño real evita presiones innecesarias sobre el recolector de basura.",
+      "action": {
+        "type": "try",
+        "text": "Pasale la capacidad inicial a tus próximos diccionarios y medí la diferencia en allocaciones con BenchmarkDotNet."
+      },
+      "tags": [
+        "csharp",
+        "performance",
+        "memory"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/the-dictionary-that-resized-itself-18-times-3aon",
+      "related": [],
+      "publishedAt": "2026-12-18T08:14:18+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "5da0ec91ac72",
+      "section": "ai",
+      "contentType": "tool",
+      "level": "important",
+      "score": 73,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 4
+      },
+      "title": "Claude ya te deja dictar y redactar manteniendo apretada una tecla en cualquier app",
+      "originalTitle": "Claude ya puede escribir por ti en casi cualquier app o web: basta con mantener pulsada una tecla y hablar",
+      "whatHappened": "Anthropic presentó quick write, una función en beta para su aplicación de escritorio que transcribe tu voz y redacta textos directamente en cualquier programa o página web del sistema. La herramienta funciona manteniendo presionado un atajo de teclado, y permite dictar, pedir borradores o cambiar el tono de un texto ya escrito. La compañía afirma que solo escucha mientras el atajo está apretado y que no usa los dictados para entrenar sus modelos salvo que haya revisiones de seguridad.",
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": "Te permite integrar la asistencia de IA directamente en tu entorno de desarrollo o cliente de correo sin andar copiando y pegando fragmentos de texto todo el tiempo.",
+      "action": {
+        "type": "try",
+        "text": "Activá la función en los ajustes de la aplicación de escritorio de Claude y probala en tu editor de código o notas."
+      },
+      "tags": [
+        "anthropic",
+        "claude",
+        "voice-to-text",
+        "tool"
+      ],
+      "source": {
+        "id": "xataka-ia",
+        "name": "Xataka: inteligencia artificial"
+      },
+      "author": "Antonio Vallejo",
+      "url": "https://www.xataka.com/robotica-e-ia/claude-puede-escribir-ti-casi-cualquier-app-web-basta-mantener-pulsada-tecla-hablar",
+      "related": [],
+      "publishedAt": "2026-12-18T10:18:00+00:00",
+      "readingMinutes": 3,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "916442ca0e79",
+      "section": "ai",
+      "contentType": "tool",
+      "level": "important",
+      "score": 72,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 4
+      },
+      "title": "La nueva función de Claude te permite usar la voz para escribir en casi cualquier programa",
+      "originalTitle": "Lo nuevo de Claude convierte tu voz en texto y funciona en casi cualquier aplicación",
+      "whatHappened": "Anthropic lanzó la escritura rápida, una herramienta para la app de escritorio que convierte voz a texto y edita contenidos dentro de casi cualquier programa o navegador. Se activa configurando un atajo de teclado, permitiendo dictar de forma natural mientras la IA interpreta correcciones sobre la marcha o redacta mensajes desde cero. La empresa asegura que no almacena el audio ni usa los textos corregidos para entrenar sus modelos, y la función ya se encuentra disponible en las aplicaciones para Windows, macOS y Linux.",
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": "Agiliza la redacción de documentación y correos cotidianos permitiéndote delegar la escritura mediante comandos de voz sin salir de tus herramientas habituales.",
+      "action": {
+        "type": "read",
+        "text": "Leé los detalles sobre los atajos de teclado y la compatibilidad de idiomas en la última versión de la app de escritorio."
+      },
+      "tags": [
+        "anthropic",
+        "claude",
+        "voice-to-text",
+        "tool"
+      ],
+      "source": {
+        "id": "hipertextual",
+        "name": "Hipertextual"
+      },
+      "author": "Luis Miranda",
+      "url": "https://hipertextual.com/inteligencia-artificial/claude-dictado-voz-escribir-cualquier-aplicacion/",
+      "related": [],
+      "publishedAt": "2026-12-18T19:55:00+00:00",
+      "readingMinutes": 2,
+      "basis": "full",
+      "isUpdate": false
+    }
+  ]
+}
