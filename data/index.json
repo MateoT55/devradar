@@ -1,7 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T15:13:31.0926012+00:00",
+  "updatedAt": "2026-12-20T15:30:19.9962062+00:00",
   "daily": [
+    {
+      "date": "2026-12-20",
+      "mode": "ai",
+      "published": 5,
+      "headline": "Aprender a recortar gastos y no complicarse la vida salva proyectos tanto en EF Core como con agentes de IA.",
+      "generatedAt": "2026-12-20T15:30:19.9457555+00:00"
+    },
     {
       "date": "2026-12-19",
       "mode": "ai",

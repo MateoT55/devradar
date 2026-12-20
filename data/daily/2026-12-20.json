@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "type": "daily",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T15:30:19.9457555+00:00",
+  "mode": "ai",
+  "model": "gemini-3.8-flash",
+  "notice": null,
+  "stats": {
+    "sourcesOk": 45,
+    "sourcesFailed": 0,
+    "collected": 131,
+    "candidates": 79,
+    "published": 5,
+    "aiCalls": 12,
+    "words": 903
+  },
+  "brief": {
+    "headline": "Aprender a recortar gastos y no complicarse la vida salva proyectos tanto en EF Core como con agentes de IA.",
+    "conclusion": "Hoy la mano viene de resolver problemas reales sin enroscarse de más. Arrancá mirando el truco de EF Core para usar SQL Server y Postgres con un solo DbContext, ideal para abaratar infraestructura o laburar en Linux. Si estás jugando con agentes como Claude Code, Google promete bajar el gasto de tokens armando grafos de código, aunque la comunidad duda de atarse a Spanner. Acordate también de que pagar el chat de IA no cubre su API y que un proyecto básico publicado vale más que diez arquitecturas perfectas varadas en tu máquina.",
+    "itemIds": [
+      "490828517d66",
+      "54c0130a1171",
+      "5e3ac4b76ab1",
+      "139b5d12600b",
+      "1365d5cba118"
+    ]
+  },
+  "items": [
+    {
+      "id": "490828517d66",
+      "section": "dotnet",
+      "contentType": "tutorial",
+      "level": "important",
+      "score": 73,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 4
+      },
+      "title": "Un solo DbContext para SQL Server y Postgres en .NET 8 sin duplicar código",
+      "originalTitle": "One DbContext, two databases: running the same .NET 8 API on SQL Server and PostgreSQL",
+      "whatHappened": "Naheel Muhammed armó una API con .NET 8 que funciona tanto en SQL Server como en PostgreSQL usando un único DbContext y cambiando solo la configuración. Para lograrlo, separó las migraciones en distintos proyectos y ensamblados, reemplazó los stored procedures por consultas LINQ y limpió tipos de datos específicos de cada motor.",
+      "plainAnalogy": "Es como armar un control remoto universal: cambiás el aparato desde las opciones y no tenés que comprar un control nuevo para cada televisor.",
+      "glossary": [
+        {
+          "term": "Stored procedure",
+          "meaning": "Código SQL guardado y ejecutado directamente adentro de la base de datos."
+        },
+        {
+          "term": "Keyless entity",
+          "meaning": "Entidad en EF Core sin clave primaria, muy usada para mapear resultados de consultas complejas."
+        }
+      ],
+      "whyItMatters": "Te enseña a estructurar tus proyectos en .NET para abaratar costos en la nube y facilitar que otros desarrollen en Mac o Linux con Docker, sin romper tu base de datos existente.",
+      "action": {
+        "type": "learn",
+        "text": "Revisá cómo separar las migraciones de EF Core en assemblies independientes al trabajar con más de un motor de datos."
+      },
+      "tags": [
+        "efcore",
+        "sql-server",
+        "postgresql",
+        "aspnet-core",
+        "testing"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Naheel Muhammed",
+      "url": "https://dev.to/naheel0/one-dbcontext-two-databases-running-the-same-net-8-api-on-sql-server-and-postgresql-cla",
+      "related": [],
+      "publishedAt": "2026-12-19T14:00:02+00:00",
+      "readingMinutes": 10,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "54c0130a1171",
+      "section": "ai",
+      "contentType": "tool",
+      "level": "important",
+      "score": 73,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 4
+      },
+      "title": "Google lanzó SpannerCG: grafos de código para gastar menos tokens en agentes",
+      "originalTitle": "Google releases an open-source tool that reduces coding agent token usage",
+      "whatHappened": "Google presentó Spanner code graph (SpannerCG), una herramienta de código abierto que indexa repositorios y crea grafos en bases de datos Spanner. La empresa promete reducir hasta un 50% de tokens y 65% de llamadas a herramientas en agentes como Claude Code al reemplazar búsquedas de texto plano por consultas estructuradas. En la comunidad señalaron que la idea de navegar código con grafos no es nueva y cuestionaron la dependencia de Spanner.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "MCP (Model Context Protocol)",
+          "meaning": "Protocolo estándar para conectar modelos de inteligencia artificial con herramientas y datos locales."
+        },
+        {
+          "term": "Token",
+          "meaning": "Unidad básica de texto (palabras o caracteres) que procesa y cobra un modelo de lenguaje."
+        }
+      ],
+      "whyItMatters": "Si usás Claude Code o agentes similares en repositorios grandes, entender de dónde viene el consumo excesivo de tokens te ayuda a organizar mejor tu código y tus presupuestos.",
+      "action": {
+        "type": "read",
+        "text": "Leé el anuncio para ver cómo los grafos de dependencias evitan que los agentes escaneen archivos innecesarios."
+      },
+      "tags": [
+        "ai-agents",
+        "llm",
+        "tools"
+      ],
+      "source": {
+        "id": "hn-ai-world",
+        "name": "Hacker News: modelos y agentes"
+      },
+      "author": "preethamrangu",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "related": [
+        {
+          "sourceId": "hn-ai-dev",
+          "sourceName": "Hacker News: IA para programar",
+          "url": "https://news.ycombinator.com/item?id=50967147"
+        }
+      ],
+      "publishedAt": "2026-12-19T16:58:16+00:00",
+      "readingMinutes": 4,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "5e3ac4b76ab1",
+      "section": "experiences",
+      "contentType": "experience",
+      "level": "important",
+      "score": 65,
+      "ratings": {
+        "relevance": 4,
+        "impact": 2,
+        "actionability": 3
+      },
+      "title": "Por qué la mayoría de los proyectos quedan abandonados en localhost",
+      "originalTitle": "Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)",
+      "whatHappened": "Pratyush Ranjan Roul cuenta que los programadores suelen abandonar sus proyectos no por falta de habilidad, sino por buscar la perfección antes de tiempo. Señala trampas comunes como perder días programando autenticación o modo oscuro, elegir arquitecturas gigantescas innecesarias y no publicar nada en internet por vergüenza a mostrar una versión básica.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "MVP",
+          "meaning": "Producto mínimo viable: la versión más simple que resuelve el problema principal."
+        }
+      ],
+      "whyItMatters": "Si querés conseguir tu primer trabajo o armar proyectos freelance, tener algo publicado y funcionando vale mucho más que diez repositorios complejos a medio terminar en tu máquina.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Construí primero la función principal en una interfaz básica y ponete un límite corto antes de desplegarlo online."
+      },
+      "tags": [
+        "career",
+        "projects"
+      ],
+      "source": {
+        "id": "devto-career",
+        "name": "DEV: carrera y primeros pasos"
+      },
+      "author": "Pratyush Ranjan Roul",
+      "url": "https://dev.to/necoz/why-90-of-side-projects-die-in-localhost3000-and-how-to-actually-ship-5b4h",
+      "related": [],
+      "publishedAt": "2026-12-20T07:36:25+00:00",
+      "readingMinutes": 2,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "139b5d12600b",
+      "section": "ai",
+      "contentType": "research",
+      "level": "important",
+      "score": 64,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 4
+      },
+      "title": "Relevamiento de APIs de IA: cuáles cobran aparte y cuáles dan saldo gratis",
+      "originalTitle": "¿Qué IA publican una API? (dic 2026)",
+      "whatHappened": "Una recopilación analizó la documentación y precios de 12 herramientas de IA al 19 de diciembre de 2026 para ver su acceso vía API. Confirmaron que OpenAI, Claude y Gemini cobran el consumo de su API por separado de sus suscripciones de chat estándar. Varias plataformas no aclaran en sus sitios públicos si ofrecen saldo gratis o si se incluye en sus planes.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "API (Interfaz de Programación)",
+          "meaning": "Punto de contacto que permite a tu aplicación comunicarse con otro sistema mediante código."
+        },
+        {
+          "term": "Token",
+          "meaning": "Unidad básica de texto (como palabras o sílabas) que procesa y cobra un modelo de lenguaje."
+        }
+      ],
+      "whyItMatters": "Si querés armar proyectos con IA en .NET, tenés que saber que pagar el chat mensual casi nunca te cubre el consumo de las peticiones vía API.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Revisá las páginas de precios de cada API antes de programar integraciones para evitar costos imprevistos."
+      },
+      "tags": [
+        "api",
+        "llm"
+      ],
+      "source": {
+        "id": "devto-spanish",
+        "name": "DEV: en español"
+      },
+      "author": "Ranked By Task",
+      "url": "https://dev.to/rankedbytask/que-ia-publican-una-api-dic-2026-1ed4",
+      "related": [
+        {
+          "sourceId": "devto-spanish",
+          "sourceName": "DEV: en español",
+          "url": "https://dev.to/rankedbytask/que-ia-publican-un-dpa-dic-2026-3pj1"
+        }
+      ],
+      "publishedAt": "2026-12-19T13:41:16+00:00",
+      "readingMinutes": 10,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "1365d5cba118",
+      "section": "architecture",
+      "contentType": "experience",
+      "level": "important",
+      "score": 64,
+      "ratings": {
+        "relevance": 4,
+        "impact": 2,
+        "actionability": 3
+      },
+      "title": "Un log inalterable falló pese a tener tests en verde durante seis semanas",
+      "originalTitle": "My Tamper-Evident Log Wasn\u0027t. Release Day Caught It.",
+      "whatHappened": "Alguien cuenta que desarrolló un registro de auditoría a prueba de manipulaciones para agentes y pasó seis semanas con pruebas unitarias exitosas. Sin embargo, el día del lanzamiento descubrió manualmente que el sistema permitía alterar datos sin dejar rastro. La falla radicaba en que los tests automáticos verificaban la ejecución de las funciones, pero no la resistencia real contra ediciones manuales.",
+      "plainAnalogy": "Es como probar que la cerradura gire suavemente con la llave, pero olvidarse de empujar la puerta para ver si abre sin llave.",
+      "glossary": [
+        {
+          "term": "Tamper-evident log",
+          "meaning": "Registro diseñado para dejar evidencia detectable si alguien intenta modificar o borrar datos antiguos."
+        },
+        {
+          "term": "CI (Integración Continua)",
+          "meaning": "Sistema automatizado que compila y corre tests cada vez que subís cambios al repositorio."
+        }
+      ],
+      "whyItMatters": "Te enseña que tener los tests en verde solo garantiza lo que imaginaste probar, no que las reglas de seguridad o auditoría se cumplan en la realidad.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Revisá a mano el archivo o resultado final antes de lanzar a producción, en vez de confiar ciegamente en los tests."
+      },
+      "tags": [
+        "testing",
+        "logging",
+        "security"
+      ],
+      "source": {
+        "id": "devto-architecture",
+        "name": "DEV: arquitectura y testing"
+      },
+      "author": "Debashish Ghosal",
+      "url": "https://dev.to/debashish_ghosal/my-tamper-evident-log-wasnt-release-day-caught-it-109f",
+      "related": [],
+      "publishedAt": "2026-12-19T16:00:00+00:00",
+      "readingMinutes": 4,
+      "basis": "full",
+      "isUpdate": false
+    }
+  ]
+}
