@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "type": "weekly",
+  "week": "2026-W52",
+  "from": "2026-12-21",
+  "to": "2026-12-27",
+  "generatedAt": "2026-12-21T07:23:08.0441355+00:00",
+  "mode": "fallback",
+  "model": null,
+  "partial": true,
+  "notice": "Semana parcial: solo hubo 0 ediciones diarias. Informe básico: la IA no estuvo disponible, así que ves las noticias mejor puntuadas de la semana, sin conclusiones.",
+  "editions": [],
+  "words": 0,
+  "summary": [],
+  "topTopics": [],
+  "trends": [],
+  "myArea": null,
+  "aiWorld": null,
+  "jobMarket": null,
+  "others": [],
+  "conclusion": null,
+  "jobMetrics": {
+    "analyzed": 0,
+    "dotNetPostings": 0,
+    "sources": [],
+    "from": "2026-12-21",
+    "to": "2026-12-27",
+    "usesPercentages": false,
+    "topTechnologiesWithDotNet": [],
+    "junior": {
+      "label": "junior",
+      "count": 0,
+      "percent": null
+    },
+    "modality": [],
+    "englishRequired": {
+      "label": "inglés requerido",
+      "count": 0,
+      "percent": null
+    },
+    "salaries": [],
+    "disclaimer": "Es una muestra de los avisos de estas fuentes, no todo el mercado."
+  },
+  "items": []
+}
