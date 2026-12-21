@@ -1,7 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T07:23:08.1012146+00:00",
+  "updatedAt": "2026-12-21T19:21:25.1303637+00:00",
   "daily": [
+    {
+      "date": "2026-12-21",
+      "mode": "ai",
+      "published": 6,
+      "headline": "Aprender a buscar clientes con IA, blindar webhooks en ASP.NET Core y optimizar código en .NET",
+      "generatedAt": "2026-12-21T19:21:25.0936449+00:00"
+    },
     {
       "date": "2026-12-20",
       "mode": "ai",

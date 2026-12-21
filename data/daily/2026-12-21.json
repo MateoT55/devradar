@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "type": "daily",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T19:21:25.0936449+00:00",
+  "mode": "ai",
+  "model": "gemini-3.5-flash-lite",
+  "notice": null,
+  "stats": {
+    "sourcesOk": 45,
+    "sourcesFailed": 0,
+    "collected": 171,
+    "candidates": 120,
+    "published": 6,
+    "aiCalls": 19,
+    "words": 895
+  },
+  "brief": {
+    "headline": "Aprender a buscar clientes con IA, blindar webhooks en ASP.NET Core y optimizar código en .NET",
+    "conclusion": "Hoy tenemos un menú variado para dejar finas tus APIs y tu día a día. Arrancá revisando el paquete para validar webhooks y evitarte dolores de cabeza con servicios externos. Después, pegale una ojeada a cómo cuidar la memoria al armar listas y por qué conviene usar UtcNow para no quemar CPU de gusto. Ideal para meterle mano al código y seguir aceitando tu lado freelance.",
+    "itemIds": [
+      "d20e18acd841",
+      "ba90ee168919",
+      "60fbd9c6b411",
+      "f10360c8e6e7",
+      "72c47037205f",
+      "bedd7bfb6bca"
+    ]
+  },
+  "items": [
+    {
+      "id": "f10360c8e6e7",
+      "section": "freelance",
+      "contentType": "tutorial",
+      "level": "important",
+      "score": 71,
+      "ratings": {
+        "relevance": 5,
+        "impact": 2,
+        "actionability": 4
+      },
+      "title": "Encontrá clientes freelance usando Claude Code y listados inteligentes",
+      "originalTitle": "How to find freelance clients with Claude Code: 5 lists to build",
+      "whatHappened": "Escribir posts en LinkedIn y esperar a que lluevan los clientes es una opción, pero hay otra más directa con Claude Code. Armás listas enfocadas en empresas que tienen razones reales para contratar ayuda externa ahora mismo, como haber levantado plata o tener un equipo chico. Cada lista se arma en unos minutos usando un token de Apify y sale unos 75 centavos en total.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "Claude Code",
+          "meaning": "Una herramienta de asistencia de IA para trabajar directamente desde la terminal."
+        },
+        {
+          "term": "Apify",
+          "meaning": "Una plataforma cloud para extraer datos y hacer web scraping con APIs listas para usar."
+        }
+      ],
+      "whyItMatters": "Te sirve para armar una cartera de clientes sin depender de la suerte, algo clave si querés arrancar como freelance o armar tu propia agencia de software.",
+      "action": {
+        "type": "try",
+        "text": "Probá armar tu primera lista usando las herramientas de búsqueda de Apify conectadas a Claude Code."
+      },
+      "tags": [
+        "freelance",
+        "claude-code",
+        "sales",
+        "ai-agents"
+      ],
+      "source": {
+        "id": "devto-freelance",
+        "name": "DEV: freelance y negocios"
+      },
+      "author": "Kevin Hall",
+      "url": "https://dev.to/kevinhall/how-to-find-freelance-clients-with-claude-code-5-lists-to-build-4k2b",
+      "related": [],
+      "publishedAt": "2026-12-21T06:12:07+00:00",
+      "readingMinutes": 15,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "d20e18acd841",
+      "section": "dotnet",
+      "contentType": "security",
+      "level": "important",
+      "score": 68,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Frená eventos truchos en tus webhooks de ASP.NET Core con un paquete",
+      "originalTitle": "Your webhook endpoint is probably accepting forged events. Here\u0027s the fix for ASP.NET Core",
+      "whatHappened": "Si tu app recibe webhooks de Stripe o GitHub y no verificás la firma, cualquiera te puede mandar un evento falso y llevarse mercadería gratis. Para evitar esto sin escribir todo el código de cero, apareció el paquete Joist.AspNetCore.Webhooks. La librería valida firmas de varios proveedores, rechaza peticiones repetidas y se encarga de que cada evento se procese una sola vez.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "Webhook",
+          "meaning": "Una notificación automática que un sistema le manda a otro mediante HTTP cuando pasa algo."
+        }
+      ],
+      "whyItMatters": "Mejora la seguridad de tus APIs en ASP.NET Core y te ahorra implementar la validación de firmas criptográficas para cada servicio externo.",
+      "action": {
+        "type": "learn",
+        "text": "Instalá el paquete Joist.AspNetCore.Webhooks en tu proyecto y configurá las validaciones de tus proveedores."
+      },
+      "tags": [
+        "aspnet-core",
+        "security",
+        "webhooks",
+        "csharp"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "AK",
+      "url": "https://dev.to/ak409/your-webhook-endpoint-is-probably-accepting-forged-events-heres-the-fix-for-aspnet-core-41lp",
+      "related": [],
+      "publishedAt": "2026-12-20T15:00:00+00:00",
+      "readingMinutes": 2,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "bedd7bfb6bca",
+      "section": "architecture",
+      "contentType": "release",
+      "level": "important",
+      "score": 68,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 3
+      },
+      "title": "yubikey-agent v0.2.0 ya soporta claves SSH poscuánticas",
+      "originalTitle": "yubikey-agent, Now with Post-Quantum SSH Keys",
+      "whatHappened": "La nueva versión de yubikey-agent trae soporte para claves SSH poscuánticas en llaves YubiKey actuales y futuras. Como las curvas elípticas tradicionales van quedando atrás frente al avance tecnológico, esta actualización ayuda a elegir la mejor clave combinando seguridad de hardware y algoritmos resistentes a futuros ataques.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "YubiKey",
+          "meaning": "Un dispositivo físico de hardware que se usa para autenticación segura de dos factores y llaves SSH."
+        }
+      ],
+      "whyItMatters": "Te permite mantener tus accesos seguros frente al cambio tecnológico que se viene en criptografía y hardware.",
+      "action": {
+        "type": "read",
+        "text": "Leé la documentación de yubikey-agent v0.2.0 para actualizar la gestión de tus claves SSH."
+      },
+      "tags": [
+        "security",
+        "ssh",
+        "cryptography",
+        "yubikey"
+      ],
+      "source": {
+        "id": "lobsters",
+        "name": "Lobsters"
+      },
+      "author": "words.filippo.io via winter",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "related": [],
+      "publishedAt": "2026-12-21T01:56:05+00:00",
+      "readingMinutes": 6,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "ba90ee168919",
+      "section": "dotnet",
+      "contentType": "analysis",
+      "level": "important",
+      "score": 68,
+      "ratings": {
+        "relevance": 4,
+        "impact": 2,
+        "actionability": 5
+      },
+      "title": "Por qué llamar a DateTime.Now te gasta CPU de más en tus logs",
+      "originalTitle": "Every Log Line Paid for a Time Zone I Threw Away",
+      "whatHappened": "Un programador notó que llamar a DateTime.Now en cada línea de log consumía más ciclos de CPU de lo esperado bajo carga. Resulta que Now calcula la hora local consultando las reglas de zona horaria y el horario de verano, mientras que UtcNow solo lee el reloj del sistema sin hacer conversiones. Como los servidores suelen guardar todo en UTC, esa conversión de más termina siendo plata tirada en rendimiento.",
+      "plainAnalogy": "Es como ir al negocio a cambiar los pesos a moneda local cada vez que comprás un alfajor, cuando el kiosquero ya aceptaba pesos directamente.",
+      "glossary": [
+        {
+          "term": "UTC",
+          "meaning": "Tiempo Universal Coordinado, el estándar de hora global que se usa en servidores para evitar líos de zonas horarias."
+        }
+      ],
+      "whyItMatters": "Optimiza los caminos críticos de código y logging en tus aplicaciones backend en .NET evitando conversiones de fechas innecesarias.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Usá DateTime.UtcNow por defecto en tus servicios y dejá DateTime.Now solo para cuando realmente necesites mostrarle la hora local a un usuario."
+      },
+      "tags": [
+        "csharp",
+        "dotnet",
+        "performance",
+        "datetime"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/every-log-line-paid-for-a-time-zone-i-threw-away-mj5",
+      "related": [],
+      "publishedAt": "2026-12-20T08:15:02+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "60fbd9c6b411",
+      "section": "dotnet",
+      "contentType": "analysis",
+      "level": "important",
+      "score": 65,
+      "ratings": {
+        "relevance": 4,
+        "impact": 2,
+        "actionability": 5
+      },
+      "title": "Cómo evitar asignaciones innecesarias de memoria al crear listas en C#",
+      "originalTitle": "I Threw Away 8 MB Growing a List From Zero",
+      "whatHappened": "Al crear una lista nueva con new List\u003C\u003E() y llenarla en un bucle, la estructura va duplicando su tamaño interno cada vez que se queda sin espacio, generando arrays descartados que el recolector de basura tiene que limpiar. Si ya sabés de antemano cuántos elementos vas a traer, pasarle la capacidad inicial al constructor o usar AddRange evita recreaciones inútiles de memoria.",
+      "plainAnalogy": "Es como armar una valija: si ya sabés que llevás diez remeras, agarrás una valija grande de entrada en vez de arrancar con una cartuchera e ir comprando una valija el doble de grande cada vez que metés otra remera.",
+      "glossary": [
+        {
+          "term": "Recolector de basura",
+          "meaning": "El mecanismo automático de .NET que libera la memoria que los objetos ya no usan."
+        }
+      ],
+      "whyItMatters": "Mejora el rendimiento en endpoints con mucho tráfico en ASP.NET Core reduciendo la presión sobre el recolector de basura.",
+      "action": {
+        "type": "try",
+        "text": "Revisá tus consultas a base de datos donde crees listas grandes y pasales la capacidad inicial o usá AddRange."
+      },
+      "tags": [
+        "dotnet",
+        "csharp",
+        "performance",
+        "memory"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/i-threw-away-8-mb-growing-a-list-from-zero-djk",
+      "related": [],
+      "publishedAt": "2026-12-20T07:13:03+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "72c47037205f",
+      "section": "ai",
+      "contentType": "experience",
+      "level": "important",
+      "score": 65,
+      "ratings": {
+        "relevance": 4,
+        "impact": 2,
+        "actionability": 3
+      },
+      "title": "Automatizá tareas repetitivas armando tus propias habilidades de Copilot",
+      "originalTitle": "These are the Copilot skills GitHub employees use every day",
+      "whatHappened": "En el blog de GitHub, alguien cuenta cómo armar una habilidad personalizada para que Copilot ordene carpetas de documentación antes de una revisión. Con solo una carpeta y un archivo de instrucciones, le enseñás a clasificar rutas sin tocar el código fuente principal. También muestran otros usos prácticos, como verificar resúmenes legales o alinear subtítulos en videos.",
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": "Te sirve para automatizar esas tareas repetitivas que hacés todos los días en tus proyectos sin depender de herramientas externas.",
+      "action": {
+        "type": "try",
+        "text": "Descargá la aplicación de GitHub Copilot y probá armar tu primera habilidad de ordenamiento."
+      },
+      "tags": [
+        "github-copilot",
+        "ai-agents",
+        "developer-tools"
+      ],
+      "source": {
+        "id": "github-blog",
+        "name": "GitHub Blog"
+      },
+      "author": "Ashley Wolf",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "related": [],
+      "publishedAt": "2026-12-21T16:00:00+00:00",
+      "readingMinutes": 6,
+      "basis": "full",
+      "isUpdate": false
+    }
+  ]
+}
