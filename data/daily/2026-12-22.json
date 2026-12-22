@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "type": "daily",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T17:55:27.7581691+00:00",
+  "mode": "ai",
+  "model": "gemini-3.8-flash",
+  "notice": null,
+  "stats": {
+    "sourcesOk": 45,
+    "sourcesFailed": 0,
+    "collected": 190,
+    "candidates": 120,
+    "published": 4,
+    "aiCalls": 18,
+    "words": 821
+  },
+  "brief": {
+    "headline": "Día para blindar el entorno: parches obligatorios en .NET y riesgos graves al abrir proyectos en editores con IA.",
+    "conclusion": "Hoy la seguridad manda y no podés colgarte. Primero revisá tus dependencias NuGet en .NET 10 y 11: actualizar la imagen de Docker no basta para tapar las 26 vulnerabilidades reportadas. También tené mucho cuidado al abrir carpetas desconocidas en editores como Cursor, porque traen fallas de ejecución remota de código. Por el lado de la arquitectura, ASP.NET Core 11 te simplifica las validaciones asíncronas contra la base, y .NET 10 demostró que instanciar JsonSerializerOptions ya no funde el rendimiento.",
+    "itemIds": [
+      "0fe5d8f10452",
+      "070995fc09b2",
+      "de12f2b6b8b0",
+      "9a0d048730f3"
+    ]
+  },
+  "items": [
+    {
+      "id": "0fe5d8f10452",
+      "section": "dotnet",
+      "contentType": "security",
+      "level": "must",
+      "score": 86,
+      "ratings": {
+        "relevance": 5,
+        "impact": 5,
+        "actionability": 5
+      },
+      "title": "Actualización de seguridad de .NET: por qué el parche del runtime no alcanza",
+      "originalTitle": "The December .NET Patch: 3 Fixes Your Runtime Update Didn\u0027t Apply",
+      "whatHappened": "Microsoft lanzó parches de servicio mensuales para .NET 10 y .NET 11 que corrigen 26 vulnerabilidades, incluyendo cuatro de ejecución remota de código. Actualizar solo el runtime o la imagen base de Docker no alcanza porque tres de los arreglos están en paquetes NuGet externos que usa tu aplicación. Tienes que actualizar esos paquetes, recompilar y volver a desplegar. Las versiones .NET 8 y .NET 9 llegaron al fin de su soporte, por lo que no recibieron estas correcciones.",
+      "plainAnalogy": "Actualizar solo el motor de un auto no sirve si el problema está en las cubiertas que compraste aparte; tenés que cambiar las dos cosas para salir seguro a la ruta.",
+      "glossary": [
+        {
+          "term": "Runtime",
+          "meaning": "El entorno de ejecución necesario para que una aplicación desarrollada en .NET pueda funcionar en un servidor o computadora."
+        },
+        {
+          "term": "NuGet",
+          "meaning": "El administrador de paquetes oficial para .NET que permite descargar e integrar librerías de terceros en tus proyectos."
+        }
+      ],
+      "whyItMatters": "Como desarrollador backend, tenés que revisar tus dependencias en NuGet y no confiar ciegamente en que actualizar el contenedor Docker soluciona todos los problemas de seguridad.",
+      "action": {
+        "type": "learn",
+        "text": "Ejecutá dotnet list package --vulnerable --include-transitive en tus soluciones para detectar paquetes desactualizados."
+      },
+      "tags": [
+        "security",
+        "dotnet-10",
+        "dotnet-11"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Ijaz Hussain",
+      "url": "https://dev.to/winlogictech/the-december-net-patch-3-fixes-your-runtime-update-didnt-apply-553i",
+      "related": [],
+      "publishedAt": "2026-12-21T14:00:00+00:00",
+      "readingMinutes": 3,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "070995fc09b2",
+      "section": "ai",
+      "contentType": "security",
+      "level": "must",
+      "score": 81,
+      "ratings": {
+        "relevance": 4,
+        "impact": 4,
+        "actionability": 5
+      },
+      "title": "Vulnerabilidades críticas de ejecución de código en editores asistidos por IA",
+      "originalTitle": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+      "whatHappened": "Se reportaron vulnerabilidades de ejecución remota de código sin clics en editores de código asistidos por IA como Cursor, Antigravity y Positron al abrir una carpeta. La comunidad de desarrolladores debatió sobre la ironía de que herramientas modernas de desarrollo presenten fallas de seguridad tan básicas, discutiendo también detalles técnicos sobre cómo Visual Studio Code maneja archivos de configuración y opciones de terminal.",
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": "Te afecta directamente si usás estas herramientas en tu día a día, recordándote que abrir repositorios desconocidos en editores modernos puede representar un riesgo de seguridad.",
+      "action": {
+        "type": "read",
+        "text": "Leé los reportes de seguridad y mantené actualizados tus entornos de desarrollo."
+      },
+      "tags": [
+        "security",
+        "editor",
+        "vulnerability"
+      ],
+      "source": {
+        "id": "hn-ai-dev",
+        "name": "Hacker News: IA para programar"
+      },
+      "author": "acossta",
+      "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+      "related": [],
+      "publishedAt": "2026-12-21T21:46:34+00:00",
+      "readingMinutes": 1,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "9a0d048730f3",
+      "section": "dotnet",
+      "contentType": "analysis",
+      "level": "important",
+      "score": 77,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Instanciar JsonSerializerOptions en cada llamada: ¿cuánto afecta el rendimiento en .NET 10?",
+      "originalTitle": "I Rebuilt JsonSerializerOptions on Every Call to See If It Still Hurt",
+      "whatHappened": "Un análisis en .NET 10 puso a prueba el mito de que crear una nueva instancia de JsonSerializerOptions por cada serialización destruye el rendimiento. Tras medir 200.000 llamadas, se comprobó que crear opciones frescas es apenas 1.4 veces más lento y gasta unos 200 bytes extra por llamada gracias a la caché global que introdujo el framework. El verdadero costo oculto es el inicio en frío, donde la primera serialización tarda unos 41 milisegundos mientras el runtime compila los metadatos.",
+      "plainAnalogy": "Es como armar una receta desde cero cada vez que cocinás: al principio tardás un montón buscando los ingredientes, pero después ya sabés dónde está todo.",
+      "glossary": [
+        {
+          "term": "Serialización",
+          "meaning": "El proceso de convertir un objeto de C# en una cadena de texto JSON para enviarlo por una API."
+        },
+        {
+          "term": "JIT",
+          "meaning": "El compilador Just-In-Time que traduce el código intermedio de .NET a código de máquina a medida que la aplicación lo necesita."
+        }
+      ],
+      "whyItMatters": "Aunque crear el objeto por cada llamada ya no es la catástrofe que era antes, reutilizarlo sigue siendo la forma correcta y natural de usar la API de JSON en ASP.NET Core.",
+      "action": {
+        "type": "try",
+        "text": "Probá el código de prueba provisto en un proyecto de consola en .NET 10 para medir los tiempos en tu propia PC."
+      },
+      "tags": [
+        "csharp",
+        "performance",
+        "dotnet-10"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/i-rebuilt-jsonserializeroptions-on-every-call-to-see-if-it-still-hurt-706",
+      "related": [],
+      "publishedAt": "2026-12-21T07:16:21+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "de12f2b6b8b0",
+      "section": "dotnet",
+      "contentType": "tutorial",
+      "level": "important",
+      "score": 76,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Validaciones asíncronas contra la base de datos en ASP.NET Core",
+      "originalTitle": "Async Validation in ASP.NET Core 11: Checking the Database Before Your Endpoint Runs",
+      "whatHappened": "ASP.NET Core 11 suma soporte nativo para validaciones asíncronas de DataAnnotations de punta a punta en Minimal APIs. Esto permite chequear reglas contra la base de datos, como verificar si un SKU ya existe o si un proveedor está activo, directamente desde los atributos de validación o mediante interfaces asíncronas en el modelo. Las fallas de validación devuelven automáticamente una respuesta HTTP 400 con los errores estructurados.",
+      "plainAnalogy": "Es como tener un patovica en la puerta que consulta por cucarda a la base de datos antes de dejar pasar a nadie, en vez de dejar entrar a todos y que explote adentro.",
+      "glossary": [
+        {
+          "term": "Minimal API",
+          "meaning": "Un enfoque ligero para crear endpoints en ASP.NET Core con poca cantidad de código boilerplate."
+        },
+        {
+          "term": "CancellationToken",
+          "meaning": "Un objeto que se propaga para avisar a las operaciones asíncronas que el usuario canceló la solicitud y deben detenerse."
+        }
+      ],
+      "whyItMatters": "Te evita escribir lógica repetitiva dentro de tus endpoints para validar datos contra la base de datos, integrándolo de forma limpia en el ciclo de vida de ASP.NET Core.",
+      "action": {
+        "type": "try",
+        "text": "Implementá AddValidation() en un proyecto con .NET 11 y probá crear tus propios atributos con validación asíncrona."
+      },
+      "tags": [
+        "aspnet-core",
+        "csharp",
+        "database"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Deep Chaturvedi",
+      "url": "https://dev.to/deepctech/async-validation-in-aspnet-core-11-checking-the-database-before-your-endpoint-runs-2cj3",
+      "related": [],
+      "publishedAt": "2026-12-21T18:17:24+00:00",
+      "readingMinutes": 6,
+      "basis": "full",
+      "isUpdate": false
+    }
+  ]
+}
