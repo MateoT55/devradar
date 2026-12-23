@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "type": "daily",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T16:53:42.5405763+00:00",
+  "mode": "ai",
+  "model": "gemini-3.5-flash-lite",
+  "notice": null,
+  "stats": {
+    "sourcesOk": 45,
+    "sourcesFailed": 0,
+    "collected": 174,
+    "candidates": 120,
+    "published": 5,
+    "aiCalls": 20,
+    "words": 748
+  },
+  "brief": {
+    "headline": null,
+    "conclusion": null,
+    "itemIds": []
+  },
+  "items": [
+    {
+      "id": "d0f76bc7553a",
+      "section": "dotnet",
+      "contentType": "security",
+      "level": "must",
+      "score": 86,
+      "ratings": {
+        "relevance": 4,
+        "impact": 4,
+        "actionability": 5
+      },
+      "title": "Cuidado con los drivers de Snowflake: vulnerabilidad de alta severidad",
+      "originalTitle": "[high] Snowflake drivers: Workload identity attestation generated before login host validation (snowflake-sdk, snowflake-connector-python, net.snowflake:snowflake-jdbc)",
+      "whatHappened": "Los drivers de Snowflake tienen un problema de seguridad donde las solicitudes de autenticación mandan un token de identidad a cualquier host sin verificar que sea un endpoint real. Un atacante que modifique la configuración de conexión puede capturar ese token y reutilizarlo. En Azure, esto puede llevar a pedir un token de acceso para recursos ajenos a Snowflake. Para solucionarlo, hay que actualizar los drivers manualmente a versiones que restringen esta autenticación a hosts reconocidos.",
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": "Si usás estos conectores en tus servicios, te toca actualizar los paquetes manualmente para evitar que filtrén tokens de identidad en entornos cloud.",
+      "action": {
+        "type": "read",
+        "text": "Actualizá los drivers afectados de Snowflake de forma manual cuanto antes."
+      },
+      "tags": [
+        "security",
+        "cve",
+        "dotnet",
+        "nuget"
+      ],
+      "source": {
+        "id": "nuget-advisories",
+        "name": "Alertas de seguridad NuGet (GitHub)"
+      },
+      "author": null,
+      "url": "https://github.com/advisories/GHSA-q57w-g8rw-8595",
+      "related": [],
+      "publishedAt": "2026-12-22T19:45:53+00:00",
+      "readingMinutes": 1,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "814baede979f",
+      "section": "architecture",
+      "contentType": "security",
+      "level": "must",
+      "score": 80,
+      "ratings": {
+        "relevance": 4,
+        "impact": 4,
+        "actionability": 4
+      },
+      "title": "HashiCorp suspende HCP Terraform tras robo de credenciales en CI",
+      "originalTitle": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
+      "whatHappened": "Cuentas de automatización de HashiCorp fueron comprometidas para ejecutar código que robó credenciales de CI, exponiendo claves de firma de versiones y secretos de cloud de herramientas como Terraform y Vault. Aunque no se encontró código malicioso en las publicaciones oficiales, la pérdida de estas llaves obliga a tomar recaudos. HashiCorp restringió nuevas publicaciones, rotó credenciales y suspendió temporalmente el servicio de HCP Terraform mientras investigaba el incidente.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "CI/CD",
+          "meaning": "Integración y entrega continua; automatiza la construcción, pruebas y despliegue del código."
+        },
+        {
+          "term": "Credenciales",
+          "meaning": "Datos como contraseñas o tokens que permiten autenticar a un usuario o sistema."
+        }
+      ],
+      "whyItMatters": "Te afecta para estar al tanto de la cadena de suministro de herramientas clave de infraestructura y tomar precauciones con tus versiones.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Fijá las versiones exactas de tus herramientas y revisá tus pipelines ante este incidente."
+      },
+      "tags": [
+        "security",
+        "credentials",
+        "devops"
+      ],
+      "source": {
+        "id": "infoq",
+        "name": "InfoQ"
+      },
+      "author": "Matt Saunders",
+      "url": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/",
+      "related": [],
+      "publishedAt": "2026-12-23T09:00:00+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "bbd4563c22ef",
+      "section": "dotnet",
+      "contentType": "tutorial",
+      "level": "important",
+      "score": 76,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Construí una billetera multi-moneda con ledger de doble entrada en .NET 10",
+      "originalTitle": "Building a multi-currency wallet with a double-entry ledger in .NET 10",
+      "whatHappened": "Guardar un saldo suelto en una tabla de base de datos se rompe apenas llegan dos pedidos juntos o falla una red. Este artículo muestra cómo armar una billetera con .NET 10, ASP.NET Core, EF Core y PostgreSQL usando un registro contable inmutable donde cada movimiento deja una huella exacta.",
+      "plainAnalogy": "Guardar plata actualizando una sola columna es como llevar las cuentas de tu casa tachando con Liquid Paper en vez de usar un cuaderno de anotaciones donde cada gasto queda grabado para siempre.",
+      "glossary": [
+        {
+          "term": "Ledger de doble entrada",
+          "meaning": "Sistema contable donde cada movimiento registra un débito en una cuenta y un crédito en otra."
+        },
+        {
+          "term": "Idempotencia",
+          "meaning": "Propiedad que asegura que una operación repetida varias veces produzca el mismo efecto que si se hiciera una sola vez."
+        }
+      ],
+      "whyItMatters": "Te sirve para aprender cómo manejar plata sin errores en .NET, aplicando arquitectura limpia, concurrencia optimista y manejo exacto de decimales.",
+      "action": {
+        "type": "read",
+        "text": "Leé el artículo original para ver los fragmentos de código del manejo de transacciones y tipos decimales."
+      },
+      "tags": [
+        "dotnet-10",
+        "csharp",
+        "architecture",
+        "database"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "(Harry) Ishola Hassan",
+      "url": "https://dev.to/sholabash/building-a-multi-currency-wallet-with-a-double-entry-ledger-in-net-10-15h2",
+      "related": [],
+      "publishedAt": "2026-12-23T08:33:23+00:00",
+      "readingMinutes": 8,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "4d27c23e7c9f",
+      "section": "dotnet",
+      "contentType": "tutorial",
+      "level": "important",
+      "score": 76,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Por qué usar ToLower para comparar textos en C# te destruye el rendimiento",
+      "originalTitle": "I Allocated 343 MB to Ignore Case",
+      "whatHappened": "Hacer comparaciones de texto usando ToLower en ambos lados crea strings nuevos en memoria que la recolección de basura tiene que limpiar todo el tiempo. En un bucle pesado de búsqueda, esto genera cientos de megabytes de basura innecesaria. La solución óptima en .NET es usar string.Equals con StringComparison.OrdinalIgnoreCase para comparar sin duplicar texto en memoria.",
+      "plainAnalogy": "Es como fotocopiar un libro entero cada vez que querés buscar una sola palabra en vez de leer las páginas directamente.",
+      "glossary": [
+        {
+          "term": "Recolección de basura",
+          "meaning": "El mecanismo de .NET que libera automáticamente la memoria de los objetos que ya no se usan."
+        },
+        {
+          "term": "Ordinal",
+          "meaning": "Comparación a nivel de bytes directos, sin reglas de cultura o idioma que ralenticen el proceso."
+        }
+      ],
+      "whyItMatters": "Te muestra cómo un detalle menor en consultas de texto dentro de bucles calientes puede arruinar el rendimiento de tu API.",
+      "action": {
+        "type": "try",
+        "text": "Busca en tu código llamadas a ToLower dentro de búsquedas repetitivas y cambialas por OrdinalIgnoreCase."
+      },
+      "tags": [
+        "csharp",
+        "performance",
+        "string-manipulation",
+        "memory-management"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/i-allocated-343-mb-to-ignore-case-4ali",
+      "related": [],
+      "publishedAt": "2026-12-23T07:14:41+00:00",
+      "readingMinutes": 4,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "f3f15f93a948",
+      "section": "ai",
+      "contentType": "tool",
+      "level": "important",
+      "score": 74,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 4
+      },
+      "title": "Anthropic cambia las mejores prácticas de Claude Code hacia controles automatizados",
+      "originalTitle": "Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls",
+      "whatHappened": "Las guías de Anthropic para usar Claude Code pasaron de depender de instrucciones manuales en prompts a usar configuración automatizada del entorno y clasificación de permisos. Con modelos como Opus 5.5 corriendo por horas en sesiones paralelas, la supervisión humana constante ya no sirve. Ahora se delega la seguridad en capas que incluyen al modelo, el arnés de Claude Code y restricciones deterministas como reglas de denegación.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "Prompt",
+          "meaning": "La instrucción o texto que le das a un modelo de inteligencia artificial para que realice una tarea."
+        },
+        {
+          "term": "CLI",
+          "meaning": "Interfaz de línea de comandos para interactuar con programas mediante texto."
+        }
+      ],
+      "whyItMatters": "Si usás asistentes de programación autónomos en tus flujos de desarrollo, esto te ayuda a configurar barreras seguras para no romper nada en producción.",
+      "action": {
+        "type": "read",
+        "text": "Leé la guía actualizada de Anthropic para configurar los permisos y reglas de tus agentes de IA."
+      },
+      "tags": [
+        "claude-code",
+        "security",
+        "automation"
+      ],
+      "source": {
+        "id": "infoq",
+        "name": "InfoQ"
+      },
+      "author": "Olimpiu Pop",
+      "url": "https://www.infoq.com/news/2026/12/claude-code-playbook/",
+      "related": [],
+      "publishedAt": "2026-12-23T12:12:00+00:00",
+      "readingMinutes": 3,
+      "basis": "full",
+      "isUpdate": false
+    }
+  ]
+}
