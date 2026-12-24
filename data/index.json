@@ -1,7 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T16:53:42.5978792+00:00",
+  "updatedAt": "2026-12-24T16:41:44.7488428+00:00",
   "daily": [
+    {
+      "date": "2026-12-24",
+      "mode": "ai",
+      "published": 5,
+      "headline": "Hoy toca blindar tus APIs en ASP.NET Core con trucos de arquitectura y mirar de reojo cómo la IA gana terreno programando.",
+      "generatedAt": "2026-12-24T16:41:44.7106908+00:00"
+    },
     {
       "date": "2026-12-23",
       "mode": "ai",

@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "type": "daily",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T16:41:44.7106908+00:00",
+  "mode": "ai",
+  "model": "gemini-3.8-flash",
+  "notice": null,
+  "stats": {
+    "sourcesOk": 45,
+    "sourcesFailed": 0,
+    "collected": 167,
+    "candidates": 114,
+    "published": 5,
+    "aiCalls": 10,
+    "words": 956
+  },
+  "brief": {
+    "headline": "Hoy toca blindar tus APIs en ASP.NET Core con trucos de arquitectura y mirar de reojo cómo la IA gana terreno programando.",
+    "conclusion": "Arrancá mirando cómo meter claves de idempotencia en tus endpoints críticos; si cobrás dos veces un depósito por un timeout de red, el usuario no te lo perdona. Después, pegale una leída a los middlewares de descompresión gzip y al uso de [AsParameters] para emprolijar las firmas de tus Minimal APIs sin perder el sueño por diez microsegundos. De postre, lo de Anthropic usando Claude Code para casi todo su código te avisa hacia dónde va la industria.",
+    "itemIds": [
+      "23214ad25e18",
+      "d8f745b702f7",
+      "27865b5dbf80",
+      "fde318c80e4b",
+      "325ca308b5ad"
+    ]
+  },
+  "items": [
+    {
+      "id": "27865b5dbf80",
+      "section": "dotnet",
+      "contentType": "opinion",
+      "level": "important",
+      "score": 79,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Limpiá la firma de tus Minimal APIs con [AsParameters]",
+      "originalTitle": "Nine Query Params, One Record, and the Slowdown I Kept Anyway",
+      "whatHappened": "Si tus Minimal APIs en ASP.NET Core se llenaron de parámetros en la firma, podés agruparlos todos en un \u0060record struct\u0060 usando el atributo \u0060[AsParameters]\u0060. En una prueba con cincuenta mil peticiones, la versión con el \u0060record\u0060 rindió un veinte por ciento más lenta, lo que equivale a unos diez microsegundos extra por llamada. El autor opina que esa diferencia es imperceptible en endpoints reales que consultan bases de datos y que vale la pena por tener un código mucho más limpio.",
+      "plainAnalogy": "Es como llevar los ingredientes sueltos en las manos o meterlos todos adentro de una bolsa de compras para andar más cómodo.",
+      "glossary": [
+        {
+          "term": "Minimal API",
+          "meaning": "Un enfoque más ligero en ASP.NET Core para crear endpoints web sin necesidad de controladores pesados."
+        },
+        {
+          "term": "Record struct",
+          "meaning": "Un tipo de valor en C# optimizado para almacenar datos inmutables con una sintaxis muy concisa."
+        }
+      ],
+      "whyItMatters": "Te ayuda a ordenar firmas kilométricas en tus APIs sin romper contratos ni complicar el código que recibe las peticiones.",
+      "action": {
+        "type": "try",
+        "text": "Probá refactorizar los parámetros de algún endpoint largo usando [AsParameters]."
+      },
+      "tags": [
+        "aspnet-core",
+        "csharp",
+        "minimal-apis"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/nine-query-params-one-record-and-the-slowdown-i-kept-anyway-1ca3",
+      "related": [],
+      "publishedAt": "2026-12-24T07:15:02+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "d8f745b702f7",
+      "section": "dotnet",
+      "contentType": "tutorial",
+      "level": "important",
+      "score": 78,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Cuidado con el gzip: cómo hacer que tu API lea peticiones comprimidas",
+      "originalTitle": "The Gzipped Request Body My API Refused to Read",
+      "whatHappened": "Una app móvil mandaba datos comprimidos en gzip para ahorrar datos y chocaba contra un error cuatrocientos porque ASP.NET Core no descomprime los cuerpos por su cuenta. La solución es registrar y activar el middleware con \u0060AddRequestDecompression()\u0060 y \u0060UseRequestDecompression()\u0060. Además, el autor destaca que el límite \u0060MaxRequestBodySize\u0060 se aplica sobre los bytes ya descomprimidos, lo que frena ataques donde un archivo diminuto se infla de golpe en memoria.",
+      "plainAnalogy": "Es como recibir un paquete recontra apretado por correo y tener que abrirlo antes de poder leer la carta que trae adentro.",
+      "glossary": [
+        {
+          "term": "Middleware",
+          "meaning": "Componentes que se encadenan en ASP.NET Core para procesar las peticiones y respuestas HTTP."
+        }
+      ],
+      "whyItMatters": "Evita que te rompan los endpoints cuando los clientes móviles manden payloads comprimidos para ahorrar ancho de banda.",
+      "action": {
+        "type": "try",
+        "text": "Agregá el middleware de descompresión en tus endpoints que reciben JSON pesado."
+      },
+      "tags": [
+        "aspnet-core",
+        "csharp",
+        "rest"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/the-gzipped-request-body-my-api-refused-to-read-12k",
+      "related": [],
+      "publishedAt": "2026-12-24T08:14:52+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "23214ad25e18",
+      "section": "dotnet",
+      "contentType": "tutorial",
+      "level": "important",
+      "score": 76,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Evitá cobros duplicados en tus endpoints usando claves de idempotencia",
+      "originalTitle": "Idempotency Keys for Deposit Endpoints in ASP.NET Core",
+      "whatHappened": "Cuando un cliente reintenta una petición de depósito por culpa de un timeout de red, el dinero puede moverse dos veces. Para evitarlo, se exige una cabecera \u0060Idempotency-Key\u0060 en formato GUID y se guarda un registro en la base de datos con un índice único compuesto por el usuario y la clave. Si llega una petición repetida con la misma clave y el mismo cuerpo, el sistema devuelve el resultado anterior o un código cuatrocientos nueve si todavía se está procesando.",
+      "plainAnalogy": "Es como ponerle un número de ticket único a cada trámite en el banco para que nunca te paguen dos veces el mismo cheque si la fila se reinicia.",
+      "glossary": [
+        {
+          "term": "Idempotencia",
+          "meaning": "La propiedad de realizar una acción varias veces obteniendo siempre el mismo resultado que si se hiciera una sola vez."
+        },
+        {
+          "term": "GUID",
+          "meaning": "Un identificador único global de ciento veintiocho bits que sirve como clave irrepetible."
+        }
+      ],
+      "whyItMatters": "Es un patrón fundamental en backend para blindar operaciones críticas como pagos o depósitos ante fallos de red.",
+      "action": {
+        "type": "learn",
+        "text": "Estudiá cómo implementar índices únicos en EF Core para manejar reintentos de red de forma segura."
+      },
+      "tags": [
+        "aspnet-core",
+        "csharp",
+        "architecture"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Fady Ibrahim",
+      "url": "https://dev.to/fadyfaresibrahim2004/idempotency-keys-for-deposit-endpoints-in-aspnet-core-27c9",
+      "related": [],
+      "publishedAt": "2026-12-23T16:56:22+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "fde318c80e4b",
+      "section": "ai-world",
+      "contentType": "analysis",
+      "level": "important",
+      "score": 73,
+      "ratings": {
+        "relevance": 4,
+        "impact": 5,
+        "actionability": 1
+      },
+      "title": "Boris Cherny cuenta que Claude Code ya escribe casi todo el código en Anthropic",
+      "originalTitle": "Quoting Boris Cherny",
+      "whatHappened": "Boris Cherny relata que cuando se lanzó Claude Code en febrero de dos mil veinticinco, Claude escribía un porcentaje muy bajo del código fusionado en Anthropic. Quince meses más tarde, esa cifra subió a más del ochenta por ciento y hoy en día llega casi al cien por ciento, al punto de que él no escribe una sola línea a mano desde hace más de un año. También menciona que tuvieron que abandonar sus hojas de ruta a seis meses debido a lo rápido que evoluciona el proceso de desarrollo.",
+      "plainAnalogy": "Es como pasar de armar un mueble con destornillador y llave Allen a dictarle los planos a un robot que ensambla todo solo en segundos.",
+      "glossary": [],
+      "whyItMatters": "Muestra el cambio brutal en las herramientas de desarrollo y cómo los agentes de IA están tomando protagonismo en equipos punteros.",
+      "action": {
+        "type": "read",
+        "text": "Leé el artículo original para enterarte de cómo cambiaron los ciclos de desarrollo con agentes de IA."
+      },
+      "tags": [
+        "coding-agents",
+        "anthropic",
+        "claude"
+      ],
+      "source": {
+        "id": "simon-willison",
+        "name": "Simon Willison"
+      },
+      "author": null,
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "related": [],
+      "publishedAt": "2026-12-23T10:29:47+00:00",
+      "readingMinutes": 1,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "325ca308b5ad",
+      "section": "architecture",
+      "contentType": "tutorial",
+      "level": "important",
+      "score": 70,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 3
+      },
+      "title": "Por qué existen distintas bases de datos y cómo elegir la forma correcta",
+      "originalTitle": "The Different Database Shapes and Why They Exist",
+      "whatHappened": "El artículo repite conceptos clave sobre cómo las distintas bases de datos organizan los datos según las consultas que deban resolver. Explica que recorrer millones de listas para encontrar qué listas contienen cierta canción es lento, y que para eso sirven los índices invertidos, aunque gasten espacio extra en cada escritura. También repasa cuándo conviene usar bases relacionales con transacciones, documentos anidados o almacenes de clave-valor.",
+      "plainAnalogy": "Es como tener los libros sueltos en una pila o armar un índice al final del libro para encontrar una palabra en un segundo.",
+      "glossary": [
+        {
+          "term": "Índice invertido",
+          "meaning": "Una estructura de datos que mapea contenidos hacia sus ubicaciones para acelerar las búsquedas."
+        },
+        {
+          "term": "Atómico",
+          "meaning": "Una operación que se completa entera o no se aplica en absoluto, evitando estados intermedios corruptos."
+        }
+      ],
+      "whyItMatters": "Te da las bases teóricas para entender qué base de datos elegir según el problema de lectura o escritura que tengas que resolver.",
+      "action": {
+        "type": "learn",
+        "text": "Repasá cómo funcionan los índices en tus bases de datos relacionales para mejorar tus consultas."
+      },
+      "tags": [
+        "databases",
+        "indexing",
+        "architecture",
+        "system-design"
+      ],
+      "source": {
+        "id": "bytebytego",
+        "name": "ByteByteGo"
+      },
+      "author": "ByteByteGo",
+      "url": "https://blog.bytebytego.com/p/the-different-database-shapes-and",
+      "related": [],
+      "publishedAt": "2026-12-24T16:30:54+00:00",
+      "readingMinutes": 6,
+      "basis": "full",
+      "isUpdate": false
+    }
+  ]
+}
