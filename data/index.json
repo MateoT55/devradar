@@ -1,7 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T16:41:44.7488428+00:00",
+  "updatedAt": "2026-12-25T16:53:03.8646748+00:00",
   "daily": [
+    {
+      "date": "2026-12-25",
+      "mode": "ai",
+      "published": 4,
+      "headline": "Ahorrá memoria en C# 13, cuidado con las IA que modifican código sin permiso y atención a la seguridad en Linux.",
+      "generatedAt": "2026-12-25T16:53:03.8279625+00:00"
+    },
     {
       "date": "2026-12-24",
       "mode": "ai",
