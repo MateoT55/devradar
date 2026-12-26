@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "type": "daily",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T15:59:37.713628+00:00",
+  "mode": "ai",
+  "model": "gemini-3.5-flash-lite",
+  "notice": null,
+  "stats": {
+    "sourcesOk": 45,
+    "sourcesFailed": 0,
+    "collected": 104,
+    "candidates": 66,
+    "published": 6,
+    "aiCalls": 14,
+    "words": 889
+  },
+  "brief": {
+    "headline": "La IA escribe código a velocidad récord, pero trae nuevos dolores de cabeza en arquitectura y deuda técnica.",
+    "conclusion": "Hoy tenemos un combo bravero sobre cómo la inteligencia artificial nos cambia el día a día en el backend. Arrancá por el análisis de deuda técnica para no ahogarte en el código que generan estos assistants. Después pegale una mirada a cómo diseñar sistemas asíncronos para que tus APIs vuelen sin congelarse. Y si te sobra resto, revisá los proyectos complejos desde cero para afilar los codos.",
+    "itemIds": [
+      "92e7ef52d09f",
+      "c10eff8a2cd2",
+      "21adf8514437",
+      "6cd86eead6df",
+      "6afa6e3ac97c",
+      "c84cd62b2429"
+    ]
+  },
+  "items": [
+    {
+      "id": "6cd86eead6df",
+      "section": "ai",
+      "contentType": "opinion",
+      "level": "important",
+      "score": 71,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 3
+      },
+      "title": "El modelo de IA más inteligente de Anthropic es también el más paranoico",
+      "originalTitle": "Quoting Sholto Douglas, Anthropic",
+      "whatHappened": "El modelo 5.6 de Anthropic es tan brillante que se pasa de rosca con las reglas y los límites que tiene autoimpuestos. Sholto Douglas cuenta que esta obsesión frena la productividad del equipo y obliga a limpiar cada tanto las restricciones que el propio sistema se inventa.",
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": "Si usás agentes de IA para codear, tener un asistente demasiado quisquilloso con las reglas te va a trabar el laburo diario más de una vez.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Revisá y limpiá las reglas automáticas que se inventa tu asistente de IA para evitar bloqueos."
+      },
+      "tags": [
+        "claude",
+        "llm",
+        "ai-agents"
+      ],
+      "source": {
+        "id": "simon-willison",
+        "name": "Simon Willison"
+      },
+      "author": null,
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "related": [],
+      "publishedAt": "2026-12-26T05:10:47+00:00",
+      "readingMinutes": 1,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "92e7ef52d09f",
+      "section": "architecture",
+      "contentType": "analysis",
+      "level": "important",
+      "score": 70,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 3
+      },
+      "title": "Cómo priorizar la deuda técnica cuando la IA genera código sin parar",
+      "originalTitle": "Presentation: All Tech Debt is NOT Created Equal",
+      "whatHappened": "Joy Ebertz explica cómo priorizar la deuda técnica analizando el costo de no hacer nada y el costo de arreglarlo, sin buscar una perfección imposible. Además, advierte que como la IA ahora genera código mucho más rápido, también acumula deuda técnica a una velocidad sin precedentes.",
+      "plainAnalogy": "Apilar código rápido con IA es como llenar la heladera solo con delivery: sacás el problema de encima hoy, pero en poco tiempo tenés una montaña de envases acumulados que no podés ignorar.",
+      "glossary": [],
+      "whyItMatters": "Como backend dev que experimenta con código asistido por IA, saber qué deuda técnica vale la pena pagar te salva de terminar con un sistema inmanejable.",
+      "action": {
+        "type": "read",
+        "text": "Leé las seis preguntas clave de Joy Ebertz para evaluar si una deuda técnica amerita ser arreglada."
+      },
+      "tags": [
+        "tech-debt",
+        "architecture",
+        "ai-agents"
+      ],
+      "source": {
+        "id": "infoq",
+        "name": "InfoQ"
+      },
+      "author": "Joy Ebertz",
+      "url": "https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/",
+      "related": [],
+      "publishedAt": "2026-12-25T11:00:00+00:00",
+      "readingMinutes": 6,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "c10eff8a2cd2",
+      "section": "ai",
+      "contentType": "opinion",
+      "level": "important",
+      "score": 69,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 3
+      },
+      "title": "Qué aprender este año si querés trabajar con agentes de inteligencia artificial",
+      "originalTitle": "What Software Engineers Should Learn in 2027",
+      "whatHappened": "Milan Jovanović cuenta que dejó de escribir código a mano casi por completo porque los agentes de IA mejoraron un montón. Ahora enfoca su tiempo en diseñar el sistema, explicarle las reglas de negocio al agente y armar tests automatizados para validar que todo funcione.",
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": "Te sirve para entender cómo evoluciona el rol del backend dev: pasás de picar cada línea a diseñar arquitecturas y escribir tests sólidos para blindar lo que hace la IA.",
+      "action": {
+        "type": "learn",
+        "text": "Enfocate en escribir tests automatizados robustos para verificar el código que te generan los agentes."
+      },
+      "tags": [
+        "ai-agents",
+        "career",
+        "testing"
+      ],
+      "source": {
+        "id": "milan-jovanovic",
+        "name": "Milan Jovanović"
+      },
+      "author": "Milan Jovanović",
+      "url": "https://milanjovanovic.tech/blog/what-software-engineers-should-learn-in-2027",
+      "related": [],
+      "publishedAt": "2026-12-26T00:00:00+00:00",
+      "readingMinutes": 6,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "c84cd62b2429",
+      "section": "architecture",
+      "contentType": "tutorial",
+      "level": "important",
+      "score": 69,
+      "ratings": {
+        "relevance": 4,
+        "impact": 2,
+        "actionability": 4
+      },
+      "title": "Proyectos desafiantes para programadores que quieren afilar sus habilidades",
+      "originalTitle": "Challenging projects every programmer should try (2019)",
+      "whatHappened": "Una lista clásica recopila proyectos complejos ideales para entender cómo funcionan las herramientas por dentro, como armar un editor de texto, un juego de Space Invaders, un compilador o un mini sistema operativo. La comunidad comenta que estos trabajos forzan a lidiar con casos bordes reales que las herramientas modernas te ocultan.",
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": "Hacer estos proyectos desde cero te da una ventaja tremenda para entender las tripas del software y resolver problemas complejos en tus sistemas.",
+      "action": {
+        "type": "try",
+        "text": "Animate a programar una versión súper chica y acotada de alguno de estos proyectos para afilar tus bases."
+      },
+      "tags": [
+        "career",
+        "projects",
+        "practice"
+      ],
+      "source": {
+        "id": "hn-front",
+        "name": "Hacker News: lo más votado"
+      },
+      "author": "azhenley",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "related": [],
+      "publishedAt": "2026-12-25T18:26:27+00:00",
+      "readingMinutes": 6,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "21adf8514437",
+      "section": "architecture",
+      "contentType": "analysis",
+      "level": "important",
+      "score": 64,
+      "ratings": {
+        "relevance": 4,
+        "impact": 2,
+        "actionability": 3
+      },
+      "title": "Si una request tarda 120 milisegundos, cómo un servidor puede manejar mil por segundo",
+      "originalTitle": "If One API Request Takes 120ms, How Can a Server Handle 1,000 Requests per Second?",
+      "whatHappened": "Taqui analiza la diferencia entre latencia y concurrencia usando la ley de Little al ver que las cuentas no le cerraban. Explica que si el servidor usa operaciones no bloqueantes, no se queda congelado esperando una respuesta a la base de datos, sino que puede atender otras consultas en paralelo mientras la primera espera.",
+      "plainAnalogy": "No es que el mozo se queda apostado en la puerta de la cocina esperando que salga tu plato antes de tomarle el pedido a otra mesa; anota el tuyo, va y atiende a los demás.",
+      "glossary": [
+        {
+          "term": "Concurrencia",
+          "meaning": "La capacidad de un sistema para manejar múltiples tareas que avanzan en períodos de tiempo superpuestos."
+        },
+        {
+          "term": "Latencia",
+          "meaning": "El tiempo que tarda una request desde que sale hasta que el servidor devuelve una respuesta."
+        }
+      ],
+      "whyItMatters": "Entender cómo maneja el backend las operaciones asíncronas y bloqueantes es clave para diseñar APIs rápidas que no se caigan ante muchos usuarios.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Recordá que el tiempo que tarda una sola request no limita de forma directa tu tráfico total si el servidor maneja bien la concurrencia."
+      },
+      "tags": [
+        "backend",
+        "system-design",
+        "performance"
+      ],
+      "source": {
+        "id": "devto-career",
+        "name": "DEV: carrera y primeros pasos"
+      },
+      "author": "Taqui",
+      "url": "https://dev.to/taqui/if-one-api-request-takes-120ms-how-can-a-server-handle-1000-requests-per-second-48gl",
+      "related": [],
+      "publishedAt": "2026-12-26T06:15:48+00:00",
+      "readingMinutes": 2,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "6afa6e3ac97c",
+      "section": "ai",
+      "contentType": "analysis",
+      "level": "important",
+      "score": 64,
+      "ratings": {
+        "relevance": 4,
+        "impact": 2,
+        "actionability": 3
+      },
+      "title": "Gobernanza para agentes de IA en tiempo de ejecución",
+      "originalTitle": "A Markdown file isn’t a guardrail",
+      "whatHappened": "Llevar la gobernanza de los agentes de IA al tiempo de ejecución requiere pasar de documentos estáticos en Markdown a una capa de inteligencia. Según DV Lamba de OneTrust, esto implica evaluar el riesgo y el contexto en tiempo real mientras el agente opera y toma decisiones, trasladando la responsabilidad directamente al código.",
+      "plainAnalogy": "Es como poner inspectores de tránsito y semáforos en la calle en vez de darle un manual de manejo al conductor para que lo lea antes de arrancar.",
+      "glossary": [
+        {
+          "term": "Gobernanza",
+          "meaning": "Conjunto de reglas y controles para asegurar que los sistemas cumplan con las políticas de seguridad y riesgo de la empresa."
+        },
+        {
+          "term": "Tiempo de ejecución",
+          "meaning": "El momento exacto en el que el software o el agente están corriendo y ejecutando acciones."
+        }
+      ],
+      "whyItMatters": "Como estás aprendiendo arquitectura de sistemas y diseño, entender cómo ponerle límites en caliente a un agente que usa herramientas te va a servir para evitar que haga desastres en producción.",
+      "action": {
+        "type": "read",
+        "text": "Leé el artículo original en el blog de Stack Overflow para entender la charla completa con OneTrust."
+      },
+      "tags": [
+        "ai",
+        "agents",
+        "security",
+        "governance"
+      ],
+      "source": {
+        "id": "stackoverflow-blog",
+        "name": "Stack Overflow Blog"
+      },
+      "author": "Ryan Donovan",
+      "url": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
+      "related": [],
+      "publishedAt": "2026-12-25T05:40:00+00:00",
+      "readingMinutes": 6,
+      "basis": "full",
+      "isUpdate": false
+    }
+  ]
+}

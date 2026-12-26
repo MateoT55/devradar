@@ -1,7 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T16:53:03.8646748+00:00",
+  "updatedAt": "2026-12-26T15:59:37.7491768+00:00",
   "daily": [
+    {
+      "date": "2026-12-26",
+      "mode": "ai",
+      "published": 6,
+      "headline": "La IA escribe código a velocidad récord, pero trae nuevos dolores de cabeza en arquitectura y deuda técnica.",
+      "generatedAt": "2026-12-26T15:59:37.713628+00:00"
+    },
     {
       "date": "2026-12-25",
       "mode": "ai",
