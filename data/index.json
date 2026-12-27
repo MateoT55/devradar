@@ -1,7 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T15:59:37.7491768+00:00",
+  "updatedAt": "2026-12-27T16:34:51.7326939+00:00",
   "daily": [
+    {
+      "date": "2026-12-27",
+      "mode": "ai",
+      "published": 5,
+      "headline": "Optimización de memoria en .NET, compresión de archivos estáticos y una falla crítica en Proxmox.",
+      "generatedAt": "2026-12-27T16:34:51.7005383+00:00"
+    },
     {
       "date": "2026-12-26",
       "mode": "ai",

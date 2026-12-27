@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "type": "daily",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T16:34:51.7005383+00:00",
+  "mode": "ai",
+  "model": "gemini-3.5-flash-lite",
+  "notice": null,
+  "stats": {
+    "sourcesOk": 44,
+    "sourcesFailed": 1,
+    "collected": 103,
+    "candidates": 69,
+    "published": 5,
+    "aiCalls": 20,
+    "words": 930
+  },
+  "brief": {
+    "headline": "Optimización de memoria en .NET, compresión de archivos estáticos y una falla crítica en Proxmox.",
+    "conclusion": "Hoy el día viene cargado de rendimiento para .NET y una advertencia de seguridad pesada. Conviene arrancar mirando el truco de MapStaticAssets para achicar tus archivos web de forma automática al compilar. Después, pegale una leída al uso de ArrayPool y a la concurrencia en diccionarios para afinar tus APIs. No te olvides de revisar tus servidores si usás Proxmox, ya que hay una vulnerabilidad crítica que requiere actualizar urgente.",
+    "itemIds": [
+      "18f1a407e392",
+      "d612edb8f198",
+      "6a2beca96a64",
+      "ac15c2ef8154",
+      "282fe506282f"
+    ]
+  },
+  "items": [
+    {
+      "id": "18f1a407e392",
+      "section": "dotnet",
+      "contentType": "analysis",
+      "level": "important",
+      "score": 78,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Alquilar buffers en .NET con ArrayPool para evitar basura en memoria",
+      "originalTitle": "4.6 GB of Scratch Buffers I Could Have Rented",
+      "whatHappened": "Cuando creas arreglos chicos todo el tiempo en un bucle pesado, le llenás la memoria de basura al recolector y hacés que trabaje de más. Alquilar los buffers desde ArrayPool\u003Cbyte\u003E.Shared evita gastar gigabytes innecesarios en memoria temporal. Tenés que usar siempre el método AsSpan para no leer de más, porque el pool te puede devolver un arreglo más grande del que pediste.",
+      "plainAnalogy": "Es como usar vajilla descartable en una fiesta grande y tirarla al segundo: gastás una fortuna en tachos. Con el pool, alquilás platos y los devolvés limpios para que los use el siguiente invitado.",
+      "glossary": [
+        {
+          "term": "ArrayPool",
+          "meaning": "Una clase que guarda arreglos reutilizables en memoria para evitar crear objetos nuevos todo el tiempo."
+        },
+        {
+          "term": "Gen 0",
+          "meaning": "La primera generación del recolector de basura de .NET, donde viven los objetos nuevos y efímeros."
+        }
+      ],
+      "whyItMatters": "Te ayuda a cuidar el rendimiento en las rutas críticas de tus APIs en C#, evitando que el recolector de basura frene tu aplicación.",
+      "action": {
+        "type": "try",
+        "text": "Probá medir con un generador de perfiles si tus arreglos temporales están generando presión innecesaria en la memoria."
+      },
+      "tags": [
+        "csharp",
+        "performance",
+        "memory"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/46-gb-of-scratch-buffers-i-could-have-rented-24ci",
+      "related": [],
+      "publishedAt": "2026-12-26T08:16:01+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "d612edb8f198",
+      "section": "dotnet",
+      "contentType": "analysis",
+      "level": "important",
+      "score": 77,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Cómo una sola línea en .NET comprime tus archivos estáticos automáticamente",
+      "originalTitle": "One Line Turned 140 KB of CSS Into 6 KB",
+      "whatHappened": "Usar MapStaticAssets en lugar de UseStaticFiles hace que, al compilar tu proyecto en modo Release, se generen versiones comprimidas en Brotli y Gzip de tus archivos estáticos. El navegador recibe un archivo CSS muchísimo más chico sin que el servidor gaste CPU comprimiendo en cada consulta. Además, la herramienta usa hashes en los nombres de archivo para que el navegador los guarde en caché por mucho tiempo sin romper nada.",
+      "plainAnalogy": "Es como mandar tus documentos comprimidos en un archivo .zip para que viajen rápido por correo, en vez de mandar una hoja suelta por cada palabra.",
+      "glossary": [
+        {
+          "term": "Brotli",
+          "meaning": "Un algoritmo de compresión de datos moderno que logra archivos más chicos que los tradicionales."
+        },
+        {
+          "term": "Middleware",
+          "meaning": "Piezas de código que se ejecutan en cadena para procesar las solicitudes HTTP y las respuestas en tu app."
+        }
+      ],
+      "whyItMatters": "Optimiza la carga de tus aplicaciones ASP.NET Core desde el momento de la publicación, ahorrando ancho de banda sin tocar código complejo.",
+      "action": {
+        "type": "try",
+        "text": "Revisá si tus proyectos web ya usan MapStaticAssets en lugar del viejo UseStaticFiles."
+      },
+      "tags": [
+        "aspnet-core",
+        "performance",
+        "caching"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/one-line-turned-140-kb-of-css-into-6-kb-29kp",
+      "related": [],
+      "publishedAt": "2026-12-27T07:15:30+00:00",
+      "readingMinutes": 4,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "6a2beca96a64",
+      "section": "dotnet",
+      "contentType": "analysis",
+      "level": "important",
+      "score": 77,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Por qué GetOrAdd de ConcurrentDictionary puede ejecutar tu fábrica varias veces",
+      "originalTitle": "GetOrAdd Ran My Factory 32 Times for One Key",
+      "whatHappened": "Muchos creen que el método GetOrAdd de un diccionario concurrente ejecuta la función de creación una sola vez por clave, pero no es así. Si varios hilos llegan al mismo tiempo con una clave que no existe, todos ejecutan la fábrica y se desperdician recursos. Para solucionarlo, en lugar de guardar el objeto pesado directamente, podés guardar un objeto Lazy que garantiza que la inicialización corra una sola vez.",
+      "plainAnalogy": "Es como cuando varios clientes piden el mismo café al mismo tiempo en un bar: si el mozo no se aviva, la cafetera se pone a hacer cinco cafés iguales aunque nadie los haya pedido.",
+      "glossary": [
+        {
+          "term": "ConcurrentDictionary",
+          "meaning": "Un diccionario en C# preparado para ser leído y escrito por múltiples hilos al mismo tiempo de forma segura."
+        },
+        {
+          "term": "Factory",
+          "meaning": "Una función o bloque de código encargado de construir un objeto cuando hace falta."
+        }
+      ],
+      "whyItMatters": "Evita que se abran conexiones de más o se creen recursos pesados por accidente cuando hay alta concurrencia en tus servicios.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Usá Lazy\u003CT\u003E dentro de tus diccionarios concurrentes si la creación de tus objetos tiene efectos secundarios caros."
+      },
+      "tags": [
+        "csharp",
+        "concurrency",
+        "performance"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/getoradd-ran-my-factory-32-times-for-one-key-3df4",
+      "related": [],
+      "publishedAt": "2026-12-26T07:17:57+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "ac15c2ef8154",
+      "section": "ai",
+      "contentType": "research",
+      "level": "important",
+      "score": 70,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 3
+      },
+      "title": "Estudio sugiere que los tipos estáticos no ayudan a los agentes de IA a resolver más código",
+      "originalTitle": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
+      "whatHappened": "Un estudio empírico reciente analizó si los tipos estáticos mejoran la efectividad de los agentes de programación al resolver problemas de código. Los resultados mostraron que agregar tipado o verificadores de tipos no aumentó el porcentaje de tareas resueltas con éxito en los benchmarks evaluados. Según los autores, los errores que frenan a los agentes suelen ser de lógica o diseño, los cuales escapan al control de un verificador de tipos.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "Tipos estáticos",
+          "meaning": "Un sistema donde las variables y funciones deben declarar explícitamente su tipo de datos antes de compilar."
+        }
+      ],
+      "whyItMatters": "Pone bajo la lupa suposiciones comunes sobre cómo programan los asistentes de IA, invitando a revisar prácticas al elegir tecnologías.",
+      "action": {
+        "type": "read",
+        "text": "Leé el estudio completo para contrastar las creencias habituales sobre el código tipado con los datos de rendimiento de los agentes."
+      },
+      "tags": [
+        "ai-agents",
+        "security",
+        "research"
+      ],
+      "source": {
+        "id": "infoq",
+        "name": "InfoQ"
+      },
+      "author": "Bruno Couriol",
+      "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/",
+      "related": [],
+      "publishedAt": "2026-12-27T00:40:00+00:00",
+      "readingMinutes": 4,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "282fe506282f",
+      "section": "architecture",
+      "contentType": "security",
+      "level": "important",
+      "score": 68,
+      "ratings": {
+        "relevance": 3,
+        "impact": 4,
+        "actionability": 3
+      },
+      "title": "Vulnerabilidad crítica en Proxmox VE permite ejecutar comandos como root",
+      "originalTitle": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "whatHappened": "Descubrieron un desbordamiento de enteros en spiceterm, el emulador de terminal que usa la consola SPICE de Proxmox VE. Un usuario con acceso limitado a la consola de un contenedor puede enviar un tamaño de pantalla gigante, corromper la memoria y terminar ejecutando comandos como root en el host. Proxmox lanzó versiones corregidas para solucionar el fallo.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "Integer overflow",
+          "meaning": "Falla donde un número supera el límite que soporta su tipo de dato y da una vuelta extra, volviéndose negativo o cero."
+        },
+        {
+          "term": "Root",
+          "meaning": "El usuario administrador supremo en sistemas Linux con acceso total e irrestricto."
+        }
+      ],
+      "whyItMatters": "Si usás Proxmox en tu infraestructura o entornos de prueba, es una advertencia clave para actualizar los paquetes afectados y revisar los permisos asignados a los usuarios de los contenedores.",
+      "action": {
+        "type": "try",
+        "text": "Actualizá spiceterm a la versión 3.4.3 o superior si usás Proxmox VE 9."
+      },
+      "tags": [
+        "security",
+        "linux",
+        "virtualization"
+      ],
+      "source": {
+        "id": "hn-front",
+        "name": "Hacker News: lo más votado"
+      },
+      "author": "acossta",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "related": [],
+      "publishedAt": "2026-12-26T17:35:31+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    }
+  ]
+}
