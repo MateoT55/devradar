@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "type": "daily",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T20:18:26.6577752+00:00",
+  "mode": "ai",
+  "model": "gemini-3.8-flash",
+  "notice": null,
+  "stats": {
+    "sourcesOk": 45,
+    "sourcesFailed": 0,
+    "collected": 131,
+    "candidates": 96,
+    "published": 5,
+    "aiCalls": 16,
+    "words": 889
+  },
+  "brief": {
+    "headline": "Hoy .NET nos enseña a no confiar ciegamente en mitos de rendimiento ni en lecturas perezosas.",
+    "conclusion": "El foco del día está en entender qué pasa realmente por debajo en C#. Arrancá mirando el benchmark de OrderBy().First() para desarmar mitos de entrevistas sobre LINQ, y fijate cómo Utf8JsonReader te salva la memoria frente a JSON gigantes. Si procesás colecciones de structs, AsSpan con referencias te evita copias mudas sin sentido. Para cerrar, repasá las preguntas tramposas de AWS para no tropezar en tu próxima entrevista técnica.",
+    "itemIds": [
+      "4e39d839cfbc",
+      "73e67689eef7",
+      "7496dc46c8ae",
+      "ace3e33e598c",
+      "02dd43ff2a57"
+    ]
+  },
+  "items": [
+    {
+      "id": "4e39d839cfbc",
+      "section": "dotnet",
+      "contentType": "analysis",
+      "level": "important",
+      "score": 74,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 4
+      },
+      "title": "El mito de OrderBy().First(): por qué no ordena toda la lista pero Skip(1) te cuesta 2 MB",
+      "originalTitle": "OrderBy().First() Never Sorted. Skip(1) Cost Me 2 MB.",
+      "whatHappened": "Un desarrollador creía que usar OrderBy().First() para buscar un mínimo era pésimo para el rendimiento y recomendaba MinBy. Al medirlo con un benchmark descubrió que .NET moderno no ordena toda la lista: tiene un camino rápido que busca el elemento en una sola pasada y gasta apenas 120 bytes fijos. El verdadero problema aparece al agregar Skip(1) o Take(3), donde el truco se rompe, se ordena todo y el consumo salta a unos 2 MB.",
+      "plainAnalogy": "Es como pedir el producto más barato del súper: el repositor te encuentra el primero a ojo sin drama, pero si le pedís el segundo más barato, tiene que acomodar toda la góndola de menor a mayor.",
+      "glossary": [
+        {
+          "term": "Hot path",
+          "meaning": "La parte del código que se ejecuta con mucha frecuencia y donde cualquier lentitud impacta en toda la app."
+        },
+        {
+          "term": "Allocation",
+          "meaning": "Memoria que tu programa le pide al sistema; si pedís de más, el recolector de basura tiene que trabajar el doble."
+        }
+      ],
+      "whyItMatters": "En entrevistas y revisiones de código de C# siempre se insiste en usar MinBy. Saber que First() está optimizado internamente pero que Skip() destruye esa ventaja te ayuda a optimizar consultas con fundamentos reales.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Usá MinBy por claridad, pero cuidate de encadenar OrderBy con Skip o Take en listas grandes porque ahí sí se ordena todo en memoria."
+      },
+      "tags": [
+        "linq",
+        "performance",
+        "dotnet-10"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/orderbyfirst-never-sorted-skip1-cost-me-2-mb-1hn9",
+      "related": [],
+      "publishedAt": "2026-12-27T08:16:41+00:00",
+      "readingMinutes": 4,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "7496dc46c8ae",
+      "section": "dotnet",
+      "contentType": "analysis",
+      "level": "important",
+      "score": 73,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 4
+      },
+      "title": "Modificar structs dentro de listas en .NET sin sufrir copias innecesarias",
+      "originalTitle": "My List of Structs Kept Handing Me Copies",
+      "whatHappened": "Cuando querés actualizar una lista de structs con un bucle foreach común, te llevás la sorpresa de que los datos no se mueven porque el compilador te arma una copia descartable. Para solucionarlo sin andar reescribiendo todo, podés usar CollectionsMarshal.AsSpan junto con ref var y mutear los elementos directamente en el array interno de la lista.",
+      "plainAnalogy": "Es como querer cambiarle el aceite a un auto usando una fotocopia del manual en vez de meter las manos en el motor.",
+      "glossary": [
+        {
+          "term": "Struct",
+          "meaning": "Tipo de valor en C# que se almacena en la pila en lugar del montón, ideal para estructuras livianas."
+        },
+        {
+          "term": "Span\u003CT\u003E",
+          "meaning": "Estructura segura en memoria contigua que permite acceder a porciones de arrays sin duplicar datos."
+        }
+      ],
+      "whyItMatters": "Te ahorra dolores de cabeza cuando armás simulaciones o procesás miles de elementos por frame en .NET.",
+      "action": {
+        "type": "try",
+        "text": "Probá usar CollectionsMarshal.AsSpan con ref var cuando necesites modificar objetos pesados en bucles ajustados."
+      },
+      "tags": [
+        "structs",
+        "memory",
+        "performance"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/my-list-of-structs-kept-handing-me-copies-32pj",
+      "related": [],
+      "publishedAt": "2026-12-28T08:14:13+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "73e67689eef7",
+      "section": "dotnet",
+      "contentType": "analysis",
+      "level": "important",
+      "score": 72,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 4
+      },
+      "title": "Procesar JSON gigantes en .NET: por qué leer a lo bruto te arruina el rendimiento",
+      "originalTitle": "I Parsed 218 KB of JSON to Read One Field",
+      "whatHappened": "Cuando leés un JSON kilométrico en .NET para buscar un solo dato al principio, usar JsonDocument.Parse te frena el código porque mapea todo el árbol antes de dejarte tocar una propiedad. La alternativa con Utf8JsonReader te lee los bytes de forma secuencial y te devuelve el resultado volando, siempre y cuando el campo que buscues esté cerca del comienzo.",
+      "plainAnalogy": "Es como leer un libro entero de mil páginas solo para ver si el título de la tapa dice lo que buscabas.",
+      "glossary": [
+        {
+          "term": "Utf8JsonReader",
+          "meaning": "Lector de JSON de bajo nivel basado en structs y altamente optimizado para no generar basura en memoria."
+        }
+      ],
+      "whyItMatters": "Te da una herramienta precisa para optimizar webhooks pesados o APIs donde cada microsegundo cuenta en la ruta crítica.",
+      "action": {
+        "type": "learn",
+        "text": "Averiguá cuándo vale la pena cambiar JsonDocument por el lector secuencial en tus endpoints de alta demanda."
+      },
+      "tags": [
+        "json",
+        "performance",
+        "aspnet-core"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/i-parsed-218-kb-of-json-to-read-one-field-5b1e",
+      "related": [],
+      "publishedAt": "2026-12-28T07:15:40+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "02dd43ff2a57",
+      "section": "ai",
+      "contentType": "analysis",
+      "level": "important",
+      "score": 66,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 2
+      },
+      "title": "Verificación formal de código con IA y el asistente de teoremas Lean",
+      "originalTitle": "Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification",
+      "whatHappened": "Levent Alpöge usó Claude para resolver la Hipótesis de Riemann y demostrar que la verificación formal con Lean puede validar código complejo y asistido por IA de forma automática. Este enfoque permite cazar errores lógicos y de bordes antes de compilar, y ya se está usando en seguridad de la nube por empresas como AWS.",
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": "Te muestra cómo la industria empieza a usar verificadores formales para confiar en código hecho por IA sin volverse loco revisando a mano.",
+      "action": {
+        "type": "read",
+        "text": "Leé sobre cómo las herramientas de verificación formal complementan los tests tradicionales en sistemas complejos."
+      },
+      "tags": [
+        "ai",
+        "security",
+        "testing"
+      ],
+      "source": {
+        "id": "infoq",
+        "name": "InfoQ"
+      },
+      "author": "Olimpiu Pop",
+      "url": "https://www.infoq.com/news/2026/12/lean-code-verification/",
+      "related": [],
+      "publishedAt": "2026-12-28T06:06:00+00:00",
+      "readingMinutes": 3,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "ace3e33e598c",
+      "section": "architecture",
+      "contentType": "tutorial",
+      "level": "important",
+      "score": 64,
+      "ratings": {
+        "relevance": 4,
+        "impact": 2,
+        "actionability": 4
+      },
+      "title": "Siete preguntas engañosas de AWS para entrevistas técnicas explicadas sin vueltas",
+      "originalTitle": "7 Tricky AWS Interview Questions (and the Answer Most People Miss)",
+      "whatHappened": "Sedat Salman recopiló siete preguntas técnicas de AWS con respuestas contraintuitivas que suelen aparecer en entrevistas. Explica casos reales donde las opciones obvias fallan, como por qué una función Lambda en una subred pública no navega a internet si no tiene IP pública, por qué el peering entre VPCs no es transitivo o la diferencia de costos entre Secrets Manager y Parameter Store.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "VPC Peering",
+          "meaning": "Conexión de red directa entre dos redes virtuales de AWS para que se comuniquen usando IPs privadas sin salir a internet."
+        },
+        {
+          "term": "NACL",
+          "meaning": "Regla de firewall a nivel de subred en AWS que no guarda estado y exige configurar puertos tanto de entrada como de salida."
+        }
+      ],
+      "whyItMatters": "Te prepara para preguntas técnicas filosas de arquitectura cloud y networking, fundamentales para defender tus proyectos y destacar en entrevistas.",
+      "action": {
+        "type": "learn",
+        "text": "Repasá el desglose de subredes, tablas de ruteo y permisos IAM para dominar el despliegue de microservicios en la nube."
+      },
+      "tags": [
+        "aws",
+        "interview",
+        "cloud"
+      ],
+      "source": {
+        "id": "devto-jobs",
+        "name": "DEV: búsqueda laboral"
+      },
+      "author": "Sedat SALMAN",
+      "url": "https://dev.to/aws-builders/7-tricky-aws-interview-questions-and-the-answer-most-people-miss-2d95",
+      "related": [],
+      "publishedAt": "2026-12-27T13:00:00+00:00",
+      "readingMinutes": 7,
+      "basis": "full",
+      "isUpdate": false
+    }
+  ]
+}
