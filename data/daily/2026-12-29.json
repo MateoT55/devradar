@@ -2,18 +2,18 @@
   "schemaVersion": 1,
   "type": "daily",
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T17:34:54.8209283+00:00",
+  "generatedAt": "2026-12-29T18:22:19.705669+00:00",
   "mode": "fallback",
   "model": null,
   "notice": "La IA no estuvo disponible, así que ves los títulos originales ordenados por reglas. La próxima ejecución de hoy intenta completarla.",
   "stats": {
     "sourcesOk": 45,
     "sourcesFailed": 0,
-    "collected": 163,
-    "candidates": 113,
+    "collected": 162,
+    "candidates": 114,
     "published": 10,
-    "aiCalls": 18,
-    "words": 91
+    "aiCalls": 8,
+    "words": 93
   },
   "brief": {
     "headline": null,
@@ -150,6 +150,66 @@
       "isUpdate": false
     },
     {
+      "id": "376c6c9453f3",
+      "section": "ai",
+      "contentType": "news",
+      "level": "important",
+      "score": 66,
+      "ratings": null,
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "originalTitle": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "security",
+        "ai"
+      ],
+      "source": {
+        "id": "github-blog-ai",
+        "name": "GitHub Blog: IA y ML"
+      },
+      "author": "Pamela Fox",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "related": [],
+      "publishedAt": "2026-12-29T16:00:00+00:00",
+      "readingMinutes": 6,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "c84e675bae6b",
+      "section": "ai",
+      "contentType": "news",
+      "level": "important",
+      "score": 66,
+      "ratings": null,
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "originalTitle": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "engineering",
+        "architecture--optimization"
+      ],
+      "source": {
+        "id": "github-blog-ai",
+        "name": "GitHub Blog: IA y ML"
+      },
+      "author": "Fabian Aguilar Gomez",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "related": [],
+      "publishedAt": "2026-12-28T16:00:00+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
       "id": "9189bb8f29ec",
       "section": "freelance",
       "contentType": "discussion",
@@ -277,68 +337,6 @@
       "related": [],
       "publishedAt": "2026-12-28T11:06:33+00:00",
       "readingMinutes": 2,
-      "basis": "full",
-      "isUpdate": false
-    },
-    {
-      "id": "04ec17ca6848",
-      "section": "architecture",
-      "contentType": "news",
-      "level": "important",
-      "score": 63,
-      "ratings": null,
-      "title": "What happens when you stop testing your CLI with well-behaved projects?",
-      "originalTitle": "What happens when you stop testing your CLI with well-behaved projects?",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "opensource",
-        "rust",
-        "testing",
-        "beginners"
-      ],
-      "source": {
-        "id": "devto-architecture",
-        "name": "DEV: arquitectura y testing"
-      },
-      "author": "Sreevatsa Rajesh",
-      "url": "https://dev.to/startupcafe/what-happens-when-you-stop-testing-your-cli-with-well-behaved-projects-196m",
-      "related": [],
-      "publishedAt": "2026-12-29T11:47:31+00:00",
-      "readingMinutes": 1,
-      "basis": "excerpt",
-      "isUpdate": false
-    },
-    {
-      "id": "cf4704b7d54b",
-      "section": "ai-world",
-      "contentType": "news",
-      "level": "important",
-      "score": 62,
-      "ratings": null,
-      "title": "I’m ready to hand my inbox over to AI",
-      "originalTitle": "I’m ready to hand my inbox over to AI",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "ai",
-        "tech"
-      ],
-      "source": {
-        "id": "verge-ai",
-        "name": "The Verge: IA"
-      },
-      "author": "Allison Johnson",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "related": [],
-      "publishedAt": "2026-12-28T13:00:00+00:00",
-      "readingMinutes": 1,
       "basis": "full",
       "isUpdate": false
     }
