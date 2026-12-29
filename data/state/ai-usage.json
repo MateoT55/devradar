@@ -2,10 +2,10 @@
   "days": [
     {
       "quotaDay": "2026-12-29",
-      "calls": 26,
+      "calls": 38,
       "byModel": {
-        "gemini-3.5-flash-lite": 16,
-        "gemini-3.8-flash": 10
+        "gemini-3.5-flash-lite": 23,
+        "gemini-3.8-flash": 15
       },
       "rateLimited": 0
     },

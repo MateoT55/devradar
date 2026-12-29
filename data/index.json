@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T18:22:19.7428784+00:00",
+  "updatedAt": "2026-12-29T20:57:54.6346414+00:00",
   "daily": [
     {
       "date": "2026-12-29",
-      "mode": "fallback",
-      "published": 10,
-      "headline": null,
-      "generatedAt": "2026-12-29T18:22:19.705669+00:00"
+      "mode": "ai",
+      "published": 5,
+      "headline": "La privacidad y la seguridad golpean la puerta del ecosistema de IA: telemetría oculta en Claude y secretos filtrados en prompts.",
+      "generatedAt": "2026-12-29T20:57:54.5836061+00:00"
     },
     {
       "date": "2026-12-28",

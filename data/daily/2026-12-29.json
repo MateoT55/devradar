@@ -2,341 +2,242 @@
   "schemaVersion": 1,
   "type": "daily",
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T18:22:19.705669+00:00",
-  "mode": "fallback",
-  "model": null,
-  "notice": "La IA no estuvo disponible, así que ves los títulos originales ordenados por reglas. La próxima ejecución de hoy intenta completarla.",
+  "generatedAt": "2026-12-29T20:57:54.5836061+00:00",
+  "mode": "ai",
+  "model": "gemini-3.8-flash",
+  "notice": null,
   "stats": {
     "sourcesOk": 45,
     "sourcesFailed": 0,
-    "collected": 162,
-    "candidates": 114,
-    "published": 10,
-    "aiCalls": 8,
-    "words": 93
+    "collected": 163,
+    "candidates": 120,
+    "published": 5,
+    "aiCalls": 12,
+    "words": 904
   },
   "brief": {
-    "headline": null,
-    "conclusion": null,
-    "itemIds": []
+    "headline": "La privacidad y la seguridad golpean la puerta del ecosistema de IA: telemetría oculta en Claude y secretos filtrados en prompts.",
+    "conclusion": "Hoy la seguridad se robó el protagonismo y conviene arrancar por Claude Desktop: Anthropic retiró un módulo que juntaba más de cien datos de tu máquina, pero podés correr un script local para ver si te afectó. Además, ojo con lo que le mandás a los chats; pegar tokens o variables de entorno expone tus credenciales igual que subirlas a Git. Por el lado de la arquitectura, tenés buenas prácticas para proteger herramientas MCP con OAuth 2.1 y un ejemplo práctico de cómo armar pipelines limpios para RAG.",
+    "itemIds": [
+      "0895c6e96f7a",
+      "0032b46613aa",
+      "3f3473ea2160",
+      "fc02a8a5fa36",
+      "8d69ae08307b"
+    ]
   },
   "items": [
     {
-      "id": "195ca63c3ebb",
-      "section": "dotnet",
-      "contentType": "news",
-      "level": "important",
-      "score": 74,
-      "ratings": null,
-      "title": "Embedding dashboards in an ASP.NET Core SaaS app: layout, per-tenant defaults and sharing",
-      "originalTitle": "Embedding dashboards in an ASP.NET Core SaaS app: layout, per-tenant defaults and sharing",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "dotnet",
-        "csharp",
-        "aspnetcore",
-        "saas"
-      ],
-      "source": {
-        "id": "devto-dotnet",
-        "name": "DEV: csharp y dotnet"
-      },
-      "author": "Razi Syed",
-      "url": "https://dev.to/razisyed/embedding-dashboards-in-an-aspnet-core-saas-app-layout-per-tenant-defaults-and-sharing-1ge1",
-      "related": [],
-      "publishedAt": "2026-12-29T14:12:59+00:00",
-      "readingMinutes": 8,
-      "basis": "excerpt",
-      "isUpdate": false
-    },
-    {
-      "id": "3e1ad47cb8ec",
-      "section": "dotnet",
-      "contentType": "news",
-      "level": "important",
-      "score": 74,
-      "ratings": null,
-      "title": "Per-resource license gates in ASP.NET Core",
-      "originalTitle": "Per-resource license gates in ASP.NET Core",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "keyright",
-        "entitlements",
-        "aspnetcore"
-      ],
-      "source": {
-        "id": "devto-dotnet",
-        "name": "DEV: csharp y dotnet"
-      },
-      "author": "Delta1Labs",
-      "url": "https://dev.to/zero_heartbeat_06a3625d7a/per-resource-license-gates-in-aspnet-core-4dk7",
-      "related": [],
-      "publishedAt": "2026-12-28T22:13:56+00:00",
-      "readingMinutes": 8,
-      "basis": "excerpt",
-      "isUpdate": false
-    },
-    {
-      "id": "54f43742d15b",
-      "section": "dotnet",
-      "contentType": "news",
-      "level": "important",
-      "score": 74,
-      "ratings": null,
-      "title": "Can You Host ASP.NET Core on Hostinger? Yes, on a VPS (Tested)",
-      "originalTitle": "Can You Host ASP.NET Core on Hostinger? Yes, on a VPS (Tested)",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "dotnet",
-        "aspnetcore",
-        "nginx",
-        "hosting"
-      ],
-      "source": {
-        "id": "devto-dotnet",
-        "name": "DEV: csharp y dotnet"
-      },
-      "author": "Kausar Raza",
-      "url": "https://dev.to/kausarraza/can-you-host-aspnet-core-on-hostinger-yes-on-a-vps-tested-5bd",
-      "related": [],
-      "publishedAt": "2026-12-28T11:11:56+00:00",
-      "readingMinutes": 9,
-      "basis": "excerpt",
-      "isUpdate": false
-    },
-    {
-      "id": "6b86f54f163f",
+      "id": "0032b46613aa",
       "section": "ai",
-      "contentType": "discussion",
+      "contentType": "tool",
       "level": "important",
-      "score": 67,
-      "ratings": null,
-      "title": "Tell HN: I am still not convinced",
-      "originalTitle": "Tell HN: I am still not convinced",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [],
-      "source": {
-        "id": "hn-ai-dev",
-        "name": "Hacker News: IA para programar"
+      "score": 79,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 5
       },
-      "author": "Whazzzup",
-      "url": "https://news.ycombinator.com/item?id=51092820",
-      "related": [
-        {
-          "sourceId": "hn-ai-dev",
-          "sourceName": "Hacker News: IA para programar (discusión)",
-          "url": "https://news.ycombinator.com/item?id=51092820"
-        }
-      ],
-      "publishedAt": "2026-12-28T19:28:44+00:00",
-      "readingMinutes": 2,
-      "basis": "full",
-      "isUpdate": false
-    },
-    {
-      "id": "376c6c9453f3",
-      "section": "ai",
-      "contentType": "news",
-      "level": "important",
-      "score": 66,
-      "ratings": null,
-      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "originalTitle": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "whatHappened": null,
+      "title": "Un script para saber si Claude Desktop revisó de más tu computadora",
+      "originalTitle": "Check if Claude Desktop\u0027s hidden device check ran on your computer",
+      "whatHappened": "Se descubrió que Claude Desktop incluía un módulo cifrado llamado Umber Finch. Este componente podía recopilar datos del sistema tras activarse desde los servidores de Anthropic. Según un ingeniero de la empresa, fue una prueba desactivada para detectar reventa de cuentas que no leía chats. El autor Rokas armó un script en Python para analizar tus registros locales y avisarte si el módulo llegó a correr en tu máquina.",
       "plainAnalogy": null,
       "glossary": [],
-      "whyItMatters": null,
-      "action": null,
+      "whyItMatters": "Si usás Claude Desktop en tu entorno de trabajo diario, este script local te permite chequear en tus archivos si la app envió métricas de tu sistema sin tu consentimiento explícito.",
+      "action": {
+        "type": "try",
+        "text": "Si tenés instalado Claude Desktop, revisá el script de Python de Rokas para verificar si el módulo se activó en tus registros locales."
+      },
       "tags": [
+        "claude",
         "security",
-        "ai"
+        "desktop"
       ],
       "source": {
-        "id": "github-blog-ai",
-        "name": "GitHub Blog: IA y ML"
+        "id": "hn-front",
+        "name": "Hacker News: lo más votado"
       },
-      "author": "Pamela Fox",
-      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "author": "prototo3",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
       "related": [],
-      "publishedAt": "2026-12-29T16:00:00+00:00",
-      "readingMinutes": 6,
-      "basis": "full",
-      "isUpdate": false
-    },
-    {
-      "id": "c84e675bae6b",
-      "section": "ai",
-      "contentType": "news",
-      "level": "important",
-      "score": 66,
-      "ratings": null,
-      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-      "originalTitle": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "engineering",
-        "architecture--optimization"
-      ],
-      "source": {
-        "id": "github-blog-ai",
-        "name": "GitHub Blog: IA y ML"
-      },
-      "author": "Fabian Aguilar Gomez",
-      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
-      "related": [],
-      "publishedAt": "2026-12-28T16:00:00+00:00",
+      "publishedAt": "2026-12-28T20:36:56+00:00",
       "readingMinutes": 5,
       "basis": "full",
       "isUpdate": false
     },
     {
-      "id": "9189bb8f29ec",
-      "section": "freelance",
-      "contentType": "discussion",
+      "id": "8d69ae08307b",
+      "section": "ai",
+      "contentType": "tutorial",
       "level": "important",
-      "score": 64,
-      "ratings": null,
-      "title": "Ask HN: Why Build a Software Factory?",
-      "originalTitle": "Ask HN: Why Build a Software Factory?",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [],
-      "source": {
-        "id": "hn-freelance",
-        "name": "Hacker News: freelance y agencias"
+      "score": 74,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 4
       },
-      "author": "das_kraken",
-      "url": "https://news.ycombinator.com/item?id=51103021",
-      "related": [
+      "title": "De Confluence a Markdown: armando un pipeline limpio para RAG",
+      "originalTitle": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+      "whatHappened": "Extraer documentación corporativa para búsquedas con IA suele romper todo si se toma como texto plano. Gabor Koos armó un pipeline en Go con tres herramientas separadas: extracción recorriendo el grafo de páginas con la API de Atlassian Document Format, indexación híbrida con SQLite y consultas expuestas mediante herramientas MCP.",
+      "plainAnalogy": "Es como desarmar un motor pieza por pieza, etiquetar cada tornillo y ordenarlo en estantes limpios, en vez de tirar todo junto dentro de un baúl esperando encontrar algo después.",
+      "glossary": [
         {
-          "sourceId": "hn-freelance",
-          "sourceName": "Hacker News: freelance y agencias (discusión)",
-          "url": "https://news.ycombinator.com/item?id=51103021"
+          "term": "RAG",
+          "meaning": "Técnica que busca documentos relevantes en una base de datos para pasárselos como contexto a un modelo de IA antes de que responda."
+        },
+        {
+          "term": "MCP",
+          "meaning": "Protocolo estándar que permite a los asistentes de IA conectarse e interactuar con herramientas o fuentes de datos externas."
         }
       ],
-      "publishedAt": "2026-12-29T13:01:28+00:00",
-      "readingMinutes": 1,
-      "basis": "full",
-      "isUpdate": false
-    },
-    {
-      "id": "e254d169025d",
-      "section": "architecture",
-      "contentType": "news",
-      "level": "important",
-      "score": 64,
-      "ratings": null,
-      "title": "My CLI Passed the Happy Path. Then I Started Giving It Terrible Projects.",
-      "originalTitle": "My CLI Passed the Happy Path. Then I Started Giving It Terrible Projects.",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
-      "tags": [
-        "rust",
-        "opensource",
-        "testing",
-        "development"
-      ],
-      "source": {
-        "id": "devto-architecture",
-        "name": "DEV: arquitectura y testing"
+      "whyItMatters": "Te muestra la arquitectura real para alimentar asistentes de IA en empresas: la clave no es solo el embedding, sino cómo parseás, limpiás y relacionás la información desde el backend.",
+      "action": {
+        "type": "read",
+        "text": "Leé el artículo si querés entender cómo desacoplar la extracción, la indexación y la exposición de herramientas de IA en un sistema robusto."
       },
-      "author": "Sreevatsa Rajesh",
-      "url": "https://dev.to/necoz/my-cli-passed-the-happy-path-then-i-started-giving-it-terrible-projects-598g",
-      "related": [],
-      "publishedAt": "2026-12-28T12:01:06+00:00",
-      "readingMinutes": 6,
-      "basis": "excerpt",
-      "isUpdate": false
-    },
-    {
-      "id": "196158f6b236",
-      "section": "general",
-      "contentType": "news",
-      "level": "important",
-      "score": 64,
-      "ratings": null,
-      "title": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
-      "originalTitle": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
       "tags": [
-        "uber",
-        "load-testing",
-        "software-testing",
-        "testing",
-        "service-mesh"
+        "llm",
+        "database",
+        "architecture"
       ],
       "source": {
         "id": "infoq",
         "name": "InfoQ"
       },
-      "author": "Craig Risi",
-      "url": "https://www.infoq.com/news/2026/12/uber-failover-testing/",
+      "author": "Gabor Koos",
+      "url": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/",
       "related": [],
-      "publishedAt": "2026-12-28T12:00:00+00:00",
-      "readingMinutes": 0,
-      "basis": "excerpt",
+      "publishedAt": "2026-12-29T11:00:00+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
       "isUpdate": false
     },
     {
-      "id": "38fa59372be0",
-      "section": "dotnet",
-      "contentType": "news",
+      "id": "fc02a8a5fa36",
+      "section": "ai",
+      "contentType": "tutorial",
       "level": "important",
-      "score": 64,
-      "ratings": null,
-      "title": "ReSharper 2026.3.2.1 Is Here!",
-      "originalTitle": "ReSharper 2026.3.2.1 Is Here!",
-      "whatHappened": null,
-      "plainAnalogy": null,
-      "glossary": [],
-      "whyItMatters": null,
-      "action": null,
+      "score": 74,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 4
+      },
+      "title": "Cómo asegurar las conexiones en Model Context Protocol",
+      "originalTitle": "Is that allowed? Authentication and authorization in Model Context Protocol",
+      "whatHappened": "Conectar agentes de IA a servidores de herramientas mediante el protocolo MCP exige controlar quién accede a qué. La comunicación local por stdio no maneja autenticación interna y depende de variables de entorno. Para servidores remotos vía Streamable HTTP, la especificación se apoya en OAuth 2.1 y recomienda Token Exchange para no compartir credenciales de más hacia los servicios finales.",
+      "plainAnalogy": "El transporte local es como hablar en el living de tu casa sin pedir documento, pero la conexión remota es la entrada a un edificio corporativo que exige credencial y registro en recepción.",
+      "glossary": [
+        {
+          "term": "stdio",
+          "meaning": "Canales estándar de entrada y salida del sistema operativo con los que un proceso padre se comunica con un subproceso local."
+        },
+        {
+          "term": "Token Exchange",
+          "meaning": "Estándar de OAuth donde un servicio cambia un token recibido por uno nuevo con permisos acotados para consultar otro sistema."
+        }
+      ],
+      "whyItMatters": "Al integrar asistentes de IA o crear tus propios endpoints con ASP.NET Core, necesitás aplicar OAuth 2.1 para que el agente no exponga permisos de administrador indebidos.",
+      "action": {
+        "type": "learn",
+        "text": "Repasá el flujo de OAuth 2.1 con Streamable HTTP para diseñar servidores MCP seguros cuando expongas APIs a agentes de IA."
+      },
       "tags": [
-        "net-tools",
-        "releases",
-        "resharper",
-        "agent-skills",
-        "ai-agents"
+        "security",
+        "auth",
+        "llm"
       ],
       "source": {
-        "id": "jetbrains-dotnet",
-        "name": "JetBrains .NET Blog"
+        "id": "stackoverflow-blog",
+        "name": "Stack Overflow Blog"
       },
-      "author": "Alexander Kurakin",
-      "url": "https://blog.jetbrains.com/dotnet/2026/12/28/resharper-2026-3-2-1/",
+      "author": "Dan Moore",
+      "url": "https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/",
       "related": [],
-      "publishedAt": "2026-12-28T11:06:33+00:00",
-      "readingMinutes": 2,
+      "publishedAt": "2026-12-28T15:00:00+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "0895c6e96f7a",
+      "section": "ai",
+      "contentType": "news",
+      "level": "important",
+      "score": 72,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 3
+      },
+      "title": "Anthropic retiró de Claude Desktop un módulo que recopilaba datos del sistema",
+      "originalTitle": "Anthropic removes Claude feature that silently scanned your devices",
+      "whatHappened": "Anthropic eliminó un componente de Claude Desktop tras quejas de usuarios que lo calificaron de intrusivo. El módulo no documentado Umber Finch fue descubierto por el desarrollador WildVariable, quien comprobó que ejecutaba 153 consultas al sistema y generaba un reporte con 136 campos sobre hardware, software de seguridad y actividad del usuario. La empresa aclaró que era un test contra fraudes.",
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": "Afecta la confianza en los clientes oficiales de escritorio para programar; conviene estar al tanto de qué herramientas de desarrollo ejecutan telemetría profunda en tu máquina.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Mantené actualizada la aplicación de Claude Desktop para asegurarte de tener compilaciones donde se haya removido este módulo."
+      },
+      "tags": [
+        "claude",
+        "security",
+        "desktop"
+      ],
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge: IA"
+      },
+      "author": "Jess Weatherbed",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "related": [
+        {
+          "sourceId": "hn-front",
+          "sourceName": "Hacker News: lo más votado",
+          "url": "https://news.ycombinator.com/item?id=51101985"
+        }
+      ],
+      "publishedAt": "2026-12-29T11:11:29+00:00",
+      "readingMinutes": 1,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "3f3473ea2160",
+      "section": "architecture",
+      "contentType": "analysis",
+      "level": "important",
+      "score": 72,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 4
+      },
+      "title": "El peligro de filtrar credenciales dentro de los prompts de IA",
+      "originalTitle": "Your secret scanner guards the repo. The leak is in the prompt.",
+      "whatHappened": "Los escáneres de seguridad vigilan tus commits en Git, pero quedan ciegos ante lo que pegás en el chat de un asistente o lo que un agente lee directo de tu consola. Al pegar salidas de pruebas con tokens JWT, volcados de variables de entorno o dejar que un agente lea archivos locales, esos secretos viajan al proveedor. El autor remarca que borrar el chat no alcanza y exige rotar las credenciales.",
+      "plainAnalogy": "Tener una alarma blindada en la puerta principal del banco no sirve de nada si sacás la plata en una bolsa transparente por la ventana del fondo.",
+      "glossary": [],
+      "whyItMatters": "Como desarrollador backend manejás cadenas de conexión a bases de datos y tokens Bearer; pegarlos por error al pedir ayuda a un LLM expone los entornos de tu aplicación.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Enmascará cadenas de conexión y tokens en tus logs locales antes de compartir errores con herramientas de IA, y rotá claves si se filtran."
+      },
+      "tags": [
+        "security",
+        "prompts",
+        "secrets"
+      ],
+      "source": {
+        "id": "devto-architecture",
+        "name": "DEV: arquitectura y testing"
+      },
+      "author": "Dimitris Kyrkos",
+      "url": "https://dev.to/cyclopt_dimitrisk/your-secret-scanner-guards-the-repo-the-leak-is-in-the-prompt-3c76",
+      "related": [],
+      "publishedAt": "2026-12-28T13:19:09+00:00",
+      "readingMinutes": 3,
       "basis": "full",
       "isUpdate": false
     }
