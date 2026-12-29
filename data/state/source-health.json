@@ -1,43 +1,43 @@
 {
-  "updatedAt": "2026-12-28T20:09:01.0068246+00:00",
+  "updatedAt": "2026-12-29T17:23:39.2440302+00:00",
   "sources": {
     "andrew-lock": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:52.3804807+00:00",
+      "lastSuccess": "2026-12-29T17:23:29.7117637+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 0,
-      "eTag": "W/\u002290c5356a600866363a192f31348eff4e\u0022",
+      "eTag": "W/\u00220c6f1b25ca3349a4da5298ebf026b773\u0022",
       "lastModified": null,
-      "validatorsDate": "2026-12-28"
+      "validatorsDate": "2026-12-29"
     },
     "ars-ai": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:52.8863376+00:00",
+      "lastSuccess": "2026-12-29T17:23:30.2723893+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 1,
-      "eTag": "\u00222a3b786293952e4047f9bc31a1b45794\u0022",
-      "lastModified": "Mon, 28 Dec 2026 19:35:02 GMT",
-      "validatorsDate": "2026-12-28"
+      "eTag": "\u0022cccbe3ef5e16fa3a48853a89c51d7b8a\u0022",
+      "lastModified": "Tue, 29 Dec 2026 13:00:18 GMT",
+      "validatorsDate": "2026-12-29"
     },
     "bytebytego": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:53.938617+00:00",
+      "lastSuccess": "2026-12-29T17:23:31.3441823+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 1,
-      "eTag": "W/\u002211834f-3zfG8wMSbJSY2wlnP/IKcNmTUCM\u0022",
+      "eTag": "W/\u002211834f-9PT16HVH2YnRMuBbFsK5VY6WlHY\u0022",
       "lastModified": null,
-      "validatorsDate": "2026-12-28"
+      "validatorsDate": "2026-12-29"
     },
     "cloudflare-blog": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:54.0243373+00:00",
+      "lastSuccess": "2026-12-29T17:23:31.3985766+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 0,
@@ -48,21 +48,21 @@
     "deepmind-blog": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:52.6576505+00:00",
+      "lastSuccess": "2026-12-29T17:23:30.0557007+00:00",
       "lastFailure": "2026-12-08T20:05:45.7483314+00:00",
       "lastError": null,
-      "lastItemCount": 1,
-      "eTag": "\u0022guAfBg\u0022",
+      "lastItemCount": 0,
+      "eTag": "\u00223_OCpw\u0022",
       "lastModified": "Wed, 16 Dec 2026 20:03:38 GMT",
-      "validatorsDate": "2026-12-28"
+      "validatorsDate": "2026-12-29"
     },
     "devto-architecture": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:55.2859389+00:00",
+      "lastSuccess": "2026-12-29T17:23:33.7570264+00:00",
       "lastFailure": null,
       "lastError": null,
-      "lastItemCount": 9,
+      "lastItemCount": 10,
       "eTag": null,
       "lastModified": null,
       "validatorsDate": null
@@ -70,10 +70,10 @@
     "devto-career": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:09:00.9476366+00:00",
+      "lastSuccess": "2026-12-29T17:23:39.0462898+00:00",
       "lastFailure": null,
       "lastError": null,
-      "lastItemCount": 4,
+      "lastItemCount": 10,
       "eTag": null,
       "lastModified": null,
       "validatorsDate": null
@@ -81,10 +81,10 @@
     "devto-dotnet": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:52.4299428+00:00",
+      "lastSuccess": "2026-12-29T17:23:29.8504563+00:00",
       "lastFailure": null,
       "lastError": null,
-      "lastItemCount": 8,
+      "lastItemCount": 13,
       "eTag": null,
       "lastModified": null,
       "validatorsDate": null
@@ -92,10 +92,10 @@
     "devto-freelance": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:09:00.9984509+00:00",
+      "lastSuccess": "2026-12-29T17:23:39.1158968+00:00",
       "lastFailure": null,
       "lastError": null,
-      "lastItemCount": 2,
+      "lastItemCount": 0,
       "eTag": null,
       "lastModified": null,
       "validatorsDate": null
@@ -103,7 +103,7 @@
     "devto-jobs": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:56.4378403+00:00",
+      "lastSuccess": "2026-12-29T17:23:36.2642335+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 1,
@@ -114,7 +114,7 @@
     "devto-spanish": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:09:01.004144+00:00",
+      "lastSuccess": "2026-12-29T17:23:39.2410338+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 9,
@@ -125,18 +125,18 @@
     "dotnet-blog": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:52.1453714+00:00",
+      "lastSuccess": "2026-12-29T17:23:29.6225681+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 0,
       "eTag": "W/\u00220fd707850c431dce51a3ca3bc3937db8\u0022",
       "lastModified": "Tue, 22 Dec 2026 22:31:05 GMT",
-      "validatorsDate": "2026-12-28"
+      "validatorsDate": "2026-12-29"
     },
     "dotnet-releases": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:53.375691+00:00",
+      "lastSuccess": "2026-12-29T17:23:31.2776081+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 0,
@@ -147,10 +147,10 @@
     "genbeta": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:53.7361978+00:00",
+      "lastSuccess": "2026-12-29T17:23:31.2424066+00:00",
       "lastFailure": null,
       "lastError": null,
-      "lastItemCount": 11,
+      "lastItemCount": 9,
       "eTag": null,
       "lastModified": null,
       "validatorsDate": null
@@ -158,10 +158,10 @@
     "getonbrd-jobs": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:54.7307152+00:00",
+      "lastSuccess": "2026-12-29T17:23:32.1094537+00:00",
       "lastFailure": "2026-12-27T16:20:33.9888182+00:00",
       "lastError": null,
-      "lastItemCount": 5,
+      "lastItemCount": 6,
       "eTag": null,
       "lastModified": null,
       "validatorsDate": null
@@ -169,10 +169,10 @@
     "github-blog": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:53.3799417+00:00",
+      "lastSuccess": "2026-12-29T17:23:30.7172098+00:00",
       "lastFailure": null,
       "lastError": null,
-      "lastItemCount": 1,
+      "lastItemCount": 2,
       "eTag": null,
       "lastModified": null,
       "validatorsDate": null
@@ -180,10 +180,10 @@
     "github-blog-ai": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:52.5433273+00:00",
+      "lastSuccess": "2026-12-29T17:23:29.9887901+00:00",
       "lastFailure": null,
       "lastError": null,
-      "lastItemCount": 1,
+      "lastItemCount": 2,
       "eTag": null,
       "lastModified": null,
       "validatorsDate": null
@@ -191,7 +191,7 @@
     "google-ai-blog": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:52.7497126+00:00",
+      "lastSuccess": "2026-12-29T17:23:30.1657931+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 1,
@@ -202,21 +202,21 @@
     "hipertextual": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:52.985147+00:00",
+      "lastSuccess": "2026-12-29T17:23:30.3907048+00:00",
       "lastFailure": null,
       "lastError": null,
-      "lastItemCount": 4,
-      "eTag": "W/\u0022daf757fc31766d187fa7372cadc00d4f\u0022",
-      "lastModified": "Mon, 28 Dec 2026 17:03:21 GMT",
-      "validatorsDate": "2026-12-28"
+      "lastItemCount": 10,
+      "eTag": "W/\u0022c35cc39eef47d7f3df9586df30432323\u0022",
+      "lastModified": "Tue, 29 Dec 2026 17:14:27 GMT",
+      "validatorsDate": "2026-12-29"
     },
     "hn-ai-dev": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:56.9161163+00:00",
+      "lastSuccess": "2026-12-29T17:23:31.9151695+00:00",
       "lastFailure": null,
       "lastError": null,
-      "lastItemCount": 1,
+      "lastItemCount": 2,
       "eTag": null,
       "lastModified": null,
       "validatorsDate": null
@@ -224,10 +224,10 @@
     "hn-ai-world": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:57.5159251+00:00",
+      "lastSuccess": "2026-12-29T17:23:32.9883736+00:00",
       "lastFailure": null,
       "lastError": null,
-      "lastItemCount": 2,
+      "lastItemCount": 5,
       "eTag": null,
       "lastModified": null,
       "validatorsDate": null
@@ -235,10 +235,10 @@
     "hn-ask-career": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:09:00.8164266+00:00",
+      "lastSuccess": "2026-12-29T17:23:38.0510905+00:00",
       "lastFailure": null,
       "lastError": null,
-      "lastItemCount": 2,
+      "lastItemCount": 3,
       "eTag": null,
       "lastModified": null,
       "validatorsDate": null
@@ -246,10 +246,10 @@
     "hn-freelance": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:59.7052522+00:00",
+      "lastSuccess": "2026-12-29T17:23:37.2234842+00:00",
       "lastFailure": null,
       "lastError": null,
-      "lastItemCount": 2,
+      "lastItemCount": 1,
       "eTag": null,
       "lastModified": null,
       "validatorsDate": null
@@ -257,7 +257,7 @@
     "hn-front": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:53.9077876+00:00",
+      "lastSuccess": "2026-12-29T17:23:31.0706862+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 25,
@@ -268,7 +268,7 @@
     "hn-jobs-news": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:58.7028986+00:00",
+      "lastSuccess": "2026-12-29T17:23:36.1450452+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 3,
@@ -279,7 +279,7 @@
     "hn-whoishiring": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:57.22842+00:00",
+      "lastSuccess": "2026-12-29T17:23:33.868878+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 0,
@@ -290,106 +290,106 @@
     "huggingface-blog": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:52.4551421+00:00",
+      "lastSuccess": "2026-12-29T17:23:29.8231378+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 0,
       "eTag": "W/\u00227ab6-uNwIQk9yXLaP4w7f\u002Bq0san3cZSQ\u0022",
       "lastModified": null,
-      "validatorsDate": "2026-12-28"
+      "validatorsDate": "2026-12-29"
     },
     "infoq": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:53.9626973+00:00",
+      "lastSuccess": "2026-12-29T17:23:31.240375+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 9,
-      "eTag": "\u00221798484796752\u0022",
-      "lastModified": "Mon, 28 Dec 2026 19:06:36 GMT",
-      "validatorsDate": "2026-12-28"
+      "eTag": "\u00221798562876934\u0022",
+      "lastModified": "Tue, 29 Dec 2026 16:47:56 GMT",
+      "validatorsDate": "2026-12-29"
     },
     "jetbrains-dotnet": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:52.2888832+00:00",
+      "lastSuccess": "2026-12-29T17:23:29.7128407+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 1,
-      "eTag": "\u0022d202e832025f9c17491468de3d3af854\u0022",
-      "lastModified": "Mon, 28 Dec 2026 16:14:29 GMT",
-      "validatorsDate": "2026-12-28"
+      "eTag": "\u0022f18f9645157a33b2049173bbbe2d6ec1\u0022",
+      "lastModified": "Tue, 29 Dec 2026 16:37:37 GMT",
+      "validatorsDate": "2026-12-29"
     },
     "kalzumeus": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:57.6663577+00:00",
+      "lastSuccess": "2026-12-29T17:23:34.316589+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 0,
       "eTag": "\u0022dn63o8yakeqm1lh\u0022",
       "lastModified": "Fri, 27 Nov 2026 15:31:57 GMT",
-      "validatorsDate": "2026-12-28"
+      "validatorsDate": "2026-12-29"
     },
     "lobsters": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:53.3668315+00:00",
+      "lastSuccess": "2026-12-29T17:23:30.7046985+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 20,
-      "eTag": "\u0022dnwmy073jdk8-bw3-gzip\u0022",
-      "lastModified": "Mon, 28 Dec 2026 20:07:21 GMT",
-      "validatorsDate": "2026-12-28"
+      "eTag": "\u0022dnxe1wnlrrwt-c5f-gzip\u0022",
+      "lastModified": "Tue, 29 Dec 2026 17:21:57 GMT",
+      "validatorsDate": "2026-12-29"
     },
     "martin-fowler": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:53.8069297+00:00",
+      "lastSuccess": "2026-12-29T17:23:31.3331802+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 0,
       "eTag": "\u00222fa73-663654395c740\u0022",
       "lastModified": "Thu, 24 Dec 2026 18:20:37 GMT",
-      "validatorsDate": "2026-12-28"
+      "validatorsDate": "2026-12-29"
     },
     "milan-jovanovic": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:52.5175971+00:00",
+      "lastSuccess": "2026-12-29T17:23:29.776158+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 0,
       "eTag": "W/\u00221ba910ba7facae5d23ca26fde5061cda\u0022",
       "lastModified": null,
-      "validatorsDate": "2026-12-28"
+      "validatorsDate": "2026-12-29"
     },
     "mit-tr-ai": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:52.7053339+00:00",
+      "lastSuccess": "2026-12-29T17:23:30.0776383+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 0,
-      "eTag": "W/\u0022283c5acf477a20f9daba0486d163169a\u0022",
-      "lastModified": "Mon, 28 Dec 2026 10:00:07 GMT",
-      "validatorsDate": "2026-12-28"
+      "eTag": "W/\u002223e2fb7f36121a0450ae6622f96d3fcb\u0022",
+      "lastModified": "Tue, 29 Dec 2026 10:00:12 GMT",
+      "validatorsDate": "2026-12-29"
     },
     "ms-foundry": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:52.4722013+00:00",
+      "lastSuccess": "2026-12-29T17:23:29.8579966+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 0,
       "eTag": "W/\u00220fd707850c431dce51a3ca3bc3937db8\u0022",
       "lastModified": "Tue, 22 Dec 2026 22:31:05 GMT",
-      "validatorsDate": "2026-12-28"
+      "validatorsDate": "2026-12-29"
     },
     "netflix-tech": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:54.1199585+00:00",
+      "lastSuccess": "2026-12-29T17:23:31.5152102+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 1,
@@ -400,7 +400,7 @@
     "nuget-advisories": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:52.9229416+00:00",
+      "lastSuccess": "2026-12-29T17:23:30.3271813+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 0,
@@ -411,7 +411,7 @@
     "openai-news": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:52.603758+00:00",
+      "lastSuccess": "2026-12-29T17:23:29.9667503+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 0,
@@ -422,18 +422,18 @@
     "pragmatic-engineer": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:54.0311234+00:00",
+      "lastSuccess": "2026-12-29T17:23:31.3825213+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 0,
-      "eTag": "W/\u0022ad1f8-dglj65gMDmqOs9hHC1cEMkivL9k\u0022",
+      "eTag": "W/\u0022b0bc4-MeXFUwxhzlMgbv3oKw0s6hHTgJA\u0022",
       "lastModified": null,
-      "validatorsDate": "2026-12-28"
+      "validatorsDate": "2026-12-29"
     },
     "remotive-jobs": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:54.4941956+00:00",
+      "lastSuccess": "2026-12-29T17:23:31.8630224+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 0,
@@ -444,54 +444,54 @@
     "simon-willison": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:52.4197778+00:00",
+      "lastSuccess": "2026-12-29T17:23:29.8440027+00:00",
       "lastFailure": null,
       "lastError": null,
       "lastItemCount": 0,
       "eTag": null,
       "lastModified": "Sun, 27 Dec 2026 12:25:25 GMT",
-      "validatorsDate": "2026-12-28"
+      "validatorsDate": "2026-12-29"
     },
     "stackoverflow-blog": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:53.4320235+00:00",
+      "lastSuccess": "2026-12-29T17:23:30.7860779+00:00",
       "lastFailure": null,
       "lastError": null,
-      "lastItemCount": 1,
-      "eTag": "W/\u00227477010415bee917baa36b1e33e28b66-ssl\u0022",
+      "lastItemCount": 3,
+      "eTag": "W/\u002274998b98223c70cde132c4ce9433222a-ssl\u0022",
       "lastModified": null,
-      "validatorsDate": "2026-12-28"
+      "validatorsDate": "2026-12-29"
     },
     "techcrunch-ai": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:52.8920169+00:00",
+      "lastSuccess": "2026-12-29T17:23:30.3631062+00:00",
       "lastFailure": null,
       "lastError": null,
-      "lastItemCount": 3,
-      "eTag": "W/\u0022de2390fb1cd579a1d8798881690b63f9\u0022",
-      "lastModified": "Mon, 28 Dec 2026 20:06:42 GMT",
-      "validatorsDate": "2026-12-28"
+      "lastItemCount": 5,
+      "eTag": "W/\u0022b9ba70c22c8694135f175ac49af4a343\u0022",
+      "lastModified": "Tue, 29 Dec 2026 16:17:12 GMT",
+      "validatorsDate": "2026-12-29"
     },
     "verge-ai": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:52.8210331+00:00",
+      "lastSuccess": "2026-12-29T17:23:30.2316009+00:00",
       "lastFailure": null,
       "lastError": null,
-      "lastItemCount": 4,
-      "eTag": "W/\u0022e3c540c69fa439eb0fcbb426ee122213\u0022",
+      "lastItemCount": 8,
+      "eTag": "W/\u00228d86fbe2e38cc69fc11b2726b8e55f95\u0022",
       "lastModified": null,
-      "validatorsDate": "2026-12-28"
+      "validatorsDate": "2026-12-29"
     },
     "xataka-ia": {
       "status": "ok",
       "consecutiveFailures": 0,
-      "lastSuccess": "2026-12-28T20:08:53.1061102+00:00",
+      "lastSuccess": "2026-12-29T17:23:30.5157776+00:00",
       "lastFailure": null,
       "lastError": null,
-      "lastItemCount": 3,
+      "lastItemCount": 8,
       "eTag": null,
       "lastModified": null,
       "validatorsDate": null

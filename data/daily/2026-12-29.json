@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "type": "daily",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T17:34:54.8209283+00:00",
+  "mode": "fallback",
+  "model": null,
+  "notice": "La IA no estuvo disponible, así que ves los títulos originales ordenados por reglas. La próxima ejecución de hoy intenta completarla.",
+  "stats": {
+    "sourcesOk": 45,
+    "sourcesFailed": 0,
+    "collected": 163,
+    "candidates": 113,
+    "published": 10,
+    "aiCalls": 18,
+    "words": 91
+  },
+  "brief": {
+    "headline": null,
+    "conclusion": null,
+    "itemIds": []
+  },
+  "items": [
+    {
+      "id": "195ca63c3ebb",
+      "section": "dotnet",
+      "contentType": "news",
+      "level": "important",
+      "score": 74,
+      "ratings": null,
+      "title": "Embedding dashboards in an ASP.NET Core SaaS app: layout, per-tenant defaults and sharing",
+      "originalTitle": "Embedding dashboards in an ASP.NET Core SaaS app: layout, per-tenant defaults and sharing",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "dotnet",
+        "csharp",
+        "aspnetcore",
+        "saas"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Razi Syed",
+      "url": "https://dev.to/razisyed/embedding-dashboards-in-an-aspnet-core-saas-app-layout-per-tenant-defaults-and-sharing-1ge1",
+      "related": [],
+      "publishedAt": "2026-12-29T14:12:59+00:00",
+      "readingMinutes": 8,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "3e1ad47cb8ec",
+      "section": "dotnet",
+      "contentType": "news",
+      "level": "important",
+      "score": 74,
+      "ratings": null,
+      "title": "Per-resource license gates in ASP.NET Core",
+      "originalTitle": "Per-resource license gates in ASP.NET Core",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "keyright",
+        "entitlements",
+        "aspnetcore"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Delta1Labs",
+      "url": "https://dev.to/zero_heartbeat_06a3625d7a/per-resource-license-gates-in-aspnet-core-4dk7",
+      "related": [],
+      "publishedAt": "2026-12-28T22:13:56+00:00",
+      "readingMinutes": 8,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "54f43742d15b",
+      "section": "dotnet",
+      "contentType": "news",
+      "level": "important",
+      "score": 74,
+      "ratings": null,
+      "title": "Can You Host ASP.NET Core on Hostinger? Yes, on a VPS (Tested)",
+      "originalTitle": "Can You Host ASP.NET Core on Hostinger? Yes, on a VPS (Tested)",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "dotnet",
+        "aspnetcore",
+        "nginx",
+        "hosting"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Kausar Raza",
+      "url": "https://dev.to/kausarraza/can-you-host-aspnet-core-on-hostinger-yes-on-a-vps-tested-5bd",
+      "related": [],
+      "publishedAt": "2026-12-28T11:11:56+00:00",
+      "readingMinutes": 9,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "6b86f54f163f",
+      "section": "ai",
+      "contentType": "discussion",
+      "level": "important",
+      "score": 67,
+      "ratings": null,
+      "title": "Tell HN: I am still not convinced",
+      "originalTitle": "Tell HN: I am still not convinced",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [],
+      "source": {
+        "id": "hn-ai-dev",
+        "name": "Hacker News: IA para programar"
+      },
+      "author": "Whazzzup",
+      "url": "https://news.ycombinator.com/item?id=51092820",
+      "related": [
+        {
+          "sourceId": "hn-ai-dev",
+          "sourceName": "Hacker News: IA para programar (discusión)",
+          "url": "https://news.ycombinator.com/item?id=51092820"
+        }
+      ],
+      "publishedAt": "2026-12-28T19:28:44+00:00",
+      "readingMinutes": 2,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "9189bb8f29ec",
+      "section": "freelance",
+      "contentType": "discussion",
+      "level": "important",
+      "score": 64,
+      "ratings": null,
+      "title": "Ask HN: Why Build a Software Factory?",
+      "originalTitle": "Ask HN: Why Build a Software Factory?",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [],
+      "source": {
+        "id": "hn-freelance",
+        "name": "Hacker News: freelance y agencias"
+      },
+      "author": "das_kraken",
+      "url": "https://news.ycombinator.com/item?id=51103021",
+      "related": [
+        {
+          "sourceId": "hn-freelance",
+          "sourceName": "Hacker News: freelance y agencias (discusión)",
+          "url": "https://news.ycombinator.com/item?id=51103021"
+        }
+      ],
+      "publishedAt": "2026-12-29T13:01:28+00:00",
+      "readingMinutes": 1,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "e254d169025d",
+      "section": "architecture",
+      "contentType": "news",
+      "level": "important",
+      "score": 64,
+      "ratings": null,
+      "title": "My CLI Passed the Happy Path. Then I Started Giving It Terrible Projects.",
+      "originalTitle": "My CLI Passed the Happy Path. Then I Started Giving It Terrible Projects.",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "rust",
+        "opensource",
+        "testing",
+        "development"
+      ],
+      "source": {
+        "id": "devto-architecture",
+        "name": "DEV: arquitectura y testing"
+      },
+      "author": "Sreevatsa Rajesh",
+      "url": "https://dev.to/necoz/my-cli-passed-the-happy-path-then-i-started-giving-it-terrible-projects-598g",
+      "related": [],
+      "publishedAt": "2026-12-28T12:01:06+00:00",
+      "readingMinutes": 6,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "196158f6b236",
+      "section": "general",
+      "contentType": "news",
+      "level": "important",
+      "score": 64,
+      "ratings": null,
+      "title": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
+      "originalTitle": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "uber",
+        "load-testing",
+        "software-testing",
+        "testing",
+        "service-mesh"
+      ],
+      "source": {
+        "id": "infoq",
+        "name": "InfoQ"
+      },
+      "author": "Craig Risi",
+      "url": "https://www.infoq.com/news/2026/12/uber-failover-testing/",
+      "related": [],
+      "publishedAt": "2026-12-28T12:00:00+00:00",
+      "readingMinutes": 0,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "38fa59372be0",
+      "section": "dotnet",
+      "contentType": "news",
+      "level": "important",
+      "score": 64,
+      "ratings": null,
+      "title": "ReSharper 2026.3.2.1 Is Here!",
+      "originalTitle": "ReSharper 2026.3.2.1 Is Here!",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "net-tools",
+        "releases",
+        "resharper",
+        "agent-skills",
+        "ai-agents"
+      ],
+      "source": {
+        "id": "jetbrains-dotnet",
+        "name": "JetBrains .NET Blog"
+      },
+      "author": "Alexander Kurakin",
+      "url": "https://blog.jetbrains.com/dotnet/2026/12/28/resharper-2026-3-2-1/",
+      "related": [],
+      "publishedAt": "2026-12-28T11:06:33+00:00",
+      "readingMinutes": 2,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "04ec17ca6848",
+      "section": "architecture",
+      "contentType": "news",
+      "level": "important",
+      "score": 63,
+      "ratings": null,
+      "title": "What happens when you stop testing your CLI with well-behaved projects?",
+      "originalTitle": "What happens when you stop testing your CLI with well-behaved projects?",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "opensource",
+        "rust",
+        "testing",
+        "beginners"
+      ],
+      "source": {
+        "id": "devto-architecture",
+        "name": "DEV: arquitectura y testing"
+      },
+      "author": "Sreevatsa Rajesh",
+      "url": "https://dev.to/startupcafe/what-happens-when-you-stop-testing-your-cli-with-well-behaved-projects-196m",
+      "related": [],
+      "publishedAt": "2026-12-29T11:47:31+00:00",
+      "readingMinutes": 1,
+      "basis": "excerpt",
+      "isUpdate": false
+    },
+    {
+      "id": "cf4704b7d54b",
+      "section": "ai-world",
+      "contentType": "news",
+      "level": "important",
+      "score": 62,
+      "ratings": null,
+      "title": "I’m ready to hand my inbox over to AI",
+      "originalTitle": "I’m ready to hand my inbox over to AI",
+      "whatHappened": null,
+      "plainAnalogy": null,
+      "glossary": [],
+      "whyItMatters": null,
+      "action": null,
+      "tags": [
+        "ai",
+        "tech"
+      ],
+      "source": {
+        "id": "verge-ai",
+        "name": "The Verge: IA"
+      },
+      "author": "Allison Johnson",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "related": [],
+      "publishedAt": "2026-12-28T13:00:00+00:00",
+      "readingMinutes": 1,
+      "basis": "full",
+      "isUpdate": false
+    }
+  ]
+}
