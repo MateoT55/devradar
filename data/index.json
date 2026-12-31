@@ -1,7 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T19:57:55.3687361+00:00",
+  "updatedAt": "2026-12-31T17:23:18.1341425+00:00",
   "daily": [
+    {
+      "date": "2026-12-31",
+      "mode": "ai",
+      "published": 4,
+      "headline": "Ajustar tus consultas de EF Core y blindar tus servidores de IA te ahorra dolores de cabeza en producción.",
+      "generatedAt": "2026-12-31T17:23:18.0978465+00:00"
+    },
     {
       "date": "2026-12-30",
       "mode": "ai",

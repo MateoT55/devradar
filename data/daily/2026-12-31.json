@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "type": "daily",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T17:23:18.0978465+00:00",
+  "mode": "ai",
+  "model": "gemini-3.8-flash",
+  "notice": null,
+  "stats": {
+    "sourcesOk": 45,
+    "sourcesFailed": 0,
+    "collected": 135,
+    "candidates": 97,
+    "published": 4,
+    "aiCalls": 10,
+    "words": 808
+  },
+  "brief": {
+    "headline": "Ajustar tus consultas de EF Core y blindar tus servidores de IA te ahorra dolores de cabeza en producción.",
+    "conclusion": "Tu API puede andar bárbaro en local, pero con miles de filas en la base o tráfico real el panorama cambia. Primero dale prioridad a revisar tus consultas en EF Core: filtrar en la base y usar proyecciones te salva de fundir el servidor. Si estás pensando en escalar en serio, mirá cómo automatizar pruebas de carga para no depender de testeos manuales. Y si integrás servicios de IA o servidores MCP, cuidá tus tokens y variables de entorno porque ya hay escaneos buscando endpoints flojos.",
+    "itemIds": [
+      "1202edc7d034",
+      "2503db6dc954",
+      "3defb99e5820"
+    ]
+  },
+  "items": [
+    {
+      "id": "1202edc7d034",
+      "section": "dotnet",
+      "contentType": "tutorial",
+      "level": "important",
+      "score": 76,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Siete errores comunes en EF Core que hacen que tu API en ASP.NET Core sea lenta",
+      "originalTitle": "7 EF Core Mistakes That Make Your ASP.NET Core API Slow",
+      "whatHappened": "Tu endpoint vuela en desarrollo con 100 registros, pero pasa a producción con 100.000 filas y se arrastra. La culpa casi nunca es del framework, sino de pedir datos de más. Rastrear entidades innecesarias, hacer consultas N\u002B1 en bucles, cargar tablas completas a memoria antes de filtrar o no revisar el SQL generado arruinan el rendimiento.",
+      "plainAnalogy": "Cargar una entidad completa con 50 columnas para mostrar solo el nombre y precio es como comprar una heladera entera en el supermercado solo para sacarle el imán de la puerta.",
+      "glossary": [
+        {
+          "term": "N\u002B1 queries",
+          "meaning": "Problema donde se hace una consulta inicial y luego otra consulta extra por cada fila obtenida dentro de un bucle."
+        },
+        {
+          "term": "AsNoTracking",
+          "meaning": "Método de EF Core que desactiva el seguimiento en memoria de cambios en entidades que solo se van a leer."
+        }
+      ],
+      "whyItMatters": "Como dev backend .NET, estos errores son clásicos en código real y preguntas fijas en entrevistas técnicas. Proyectar con Select a DTOs y paginar en la base te ahorra dolores de cabeza inmediatos.",
+      "action": {
+        "type": "try",
+        "text": "Activá el logging de SQL en desarrollo en tu API y revisá cuántas consultas ejecuta tu endpoint más pesado."
+      },
+      "tags": [
+        "efcore",
+        "aspnet-core",
+        "sql-server",
+        "performance"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Code With Amit",
+      "url": "https://dev.to/codewithamit/7-ef-core-mistakes-that-make-your-aspnet-core-api-slow-1d8",
+      "related": [],
+      "publishedAt": "2026-12-30T10:50:01+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "2503db6dc954",
+      "section": "architecture",
+      "contentType": "case-study",
+      "level": "important",
+      "score": 70,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 3
+      },
+      "title": "De correr pruebas de carga a mano a una plataforma automatizada",
+      "originalTitle": "Article: Building a Self-Service Performance Testing Platform",
+      "whatHappened": "Una ingeniera de rendimiento cuenta cómo transformaron su sistema de pruebas en una app de mensajería con dos millones de usuarios diarios. Pasaron de cinco ejecuciones manuales por trimestre a más de doscientas automatizadas. Para lograrlo, estabilizaron entornos caóticos, depuraron datos rotos, limpiaron métricas confusas y guardaron históricos en una base de datos centralizada.",
+      "plainAnalogy": "Tirar pruebas a mano era como verificar frenos empujando el auto vos mismo; al automatizar, armaron una pista de pruebas donde apretás un botón y sale el diagnóstico completo.",
+      "glossary": [
+        {
+          "term": "Gatling",
+          "meaning": "Herramienta para ejecutar pruebas de carga y estrés sobre aplicaciones web o APIs."
+        },
+        {
+          "term": "VictoriaMetrics",
+          "meaning": "Base de datos optimizada para guardar y consultar métricas a lo largo del tiempo."
+        }
+      ],
+      "whyItMatters": "Al diseñar APIs en ASP.NET Core, tarde o temprano vas a enfrentar cuellos de botella. Entender cómo se automatizan las pruebas de rendimiento te prepara para diseñar arquitecturas confiables.",
+      "action": {
+        "type": "read",
+        "text": "Leé el caso completo para ver cómo ordenar el caos de datos y métricas al hacer pruebas de carga."
+      },
+      "tags": [
+        "testing",
+        "performance",
+        "automation",
+        "ai"
+      ],
+      "source": {
+        "id": "infoq",
+        "name": "InfoQ"
+      },
+      "author": "Raisa Lipatova",
+      "url": "https://www.infoq.com/articles/performance-testing-platform-self-service/",
+      "related": [],
+      "publishedAt": "2026-12-31T09:00:00+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "3defb99e5820",
+      "section": "architecture",
+      "contentType": "security",
+      "level": "important",
+      "score": 70,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 3
+      },
+      "title": "Mooncrack: detectan ataques a pasarelas LiteLLM y servidores MCP para robar credenciales",
+      "originalTitle": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign against LiteLLM Gateways and MCP Servers",
+      "whatHappened": "Symantec detectó en un honeypot una campaña llamada Mooncrack dirigida a proxies de LiteLLM y servidores MCP. Un atacante desde una única IP usó escaneos y pruebas manuales buscando extraer variables de entorno y tokens de cuentas cloud mediante SSRF, inyecciones SQL y llamadas a herramientas MCP. El ataque fue contenido y no comprometió sistemas en producción.",
+      "plainAnalogy": null,
+      "glossary": [
+        {
+          "term": "SSRF",
+          "meaning": "Vulnerabilidad web donde un atacante engaña al servidor para que haga peticiones internas en su nombre."
+        },
+        {
+          "term": "MCP",
+          "meaning": "Protocolo de contexto que conecta modelos de lenguaje con herramientas externas y ejecución de funciones."
+        }
+      ],
+      "whyItMatters": "Si integrás agentes de IA o pasarelas de modelos en tus aplicaciones, aprendés que jamás hay que exponer endpoints administrativos a internet ni dejar tokens en variables de entorno sin aislar.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Protegé cualquier servidor MCP o pasarela con autenticación estricta y corré las herramientas en entornos aislados con privilegios mínimos."
+      },
+      "tags": [
+        "security",
+        "ai",
+        "vulnerability"
+      ],
+      "source": {
+        "id": "infoq",
+        "name": "InfoQ"
+      },
+      "author": "Olimpiu Pop",
+      "url": "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/",
+      "related": [],
+      "publishedAt": "2026-12-31T07:07:00+00:00",
+      "readingMinutes": 3,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "8479509107b0",
+      "section": "ai",
+      "contentType": "tutorial",
+      "level": "important",
+      "score": 67,
+      "ratings": {
+        "relevance": 4,
+        "impact": 3,
+        "actionability": 2
+      },
+      "title": "Cómo funcionan los LLM: una explicación visual desde modelos bigrama hasta transformers",
+      "originalTitle": "How LLMs work, an intuitive and visual guide",
+      "whatHappened": "Un tutorial interactivo explica el funcionamiento interno de los modelos de lenguaje arrancando desde lo elemental: un modelo de bigramas que predice la siguiente palabra según una tabla de frecuencias. Luego detalla cómo los transformers superan ese límite recalculando probabilidades dinámicamente según el contexto, transformando palabras en embeddings vectoriales dentro de un espacio numérico.",
+      "plainAnalogy": "Predecir tokens con bigramas es como adivinar el clima mirando únicamente si hoy llovió o no, sin importar la estación del año ni el viento.",
+      "glossary": [
+        {
+          "term": "Autoregresivo",
+          "meaning": "Proceso donde el modelo genera un elemento a la vez y vuelve a usar esa salida como entrada para la predicción que sigue."
+        },
+        {
+          "term": "Embedding",
+          "meaning": "Representación de una palabra o token como una lista de números en un espacio donde palabras afines quedan cerca."
+        }
+      ],
+      "whyItMatters": "Para entender IA sin caer en humo comercial, ver la matemática básica de matrices y probabilidades detrás de los modelos ayuda a programar mejores prompts y soluciones.",
+      "action": {
+        "type": "read",
+        "text": "Revisá la guía para entender el paso a paso numérico de cómo viaja un token a través de un transformer."
+      },
+      "tags": [
+        "llm",
+        "ai-fundamentals",
+        "guide"
+      ],
+      "source": {
+        "id": "hn-front",
+        "name": "Hacker News: lo más votado"
+      },
+      "author": "jonathanhuang",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "related": [],
+      "publishedAt": "2026-12-30T16:38:29+00:00",
+      "readingMinutes": 6,
+      "basis": "full",
+      "isUpdate": false
+    }
+  ]
+}
