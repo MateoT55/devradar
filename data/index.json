@@ -1,7 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T17:23:18.1341425+00:00",
+  "updatedAt": "2027-01-01T17:44:17.0330286+00:00",
   "daily": [
+    {
+      "date": "2027-01-01",
+      "mode": "ai",
+      "published": 5,
+      "headline": "Ojo con lo que instalan tus agentes de IA y cuidá los recursos de tu backend en .NET.",
+      "generatedAt": "2027-01-01T17:44:16.9723936+00:00"
+    },
     {
       "date": "2026-12-31",
       "mode": "ai",

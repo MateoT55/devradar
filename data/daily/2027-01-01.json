@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "type": "daily",
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T17:44:16.9723936+00:00",
+  "mode": "ai",
+  "model": "gemini-3.8-flash",
+  "notice": null,
+  "stats": {
+    "sourcesOk": 45,
+    "sourcesFailed": 0,
+    "collected": 136,
+    "candidates": 99,
+    "published": 5,
+    "aiCalls": 11,
+    "words": 831
+  },
+  "brief": {
+    "headline": "Ojo con lo que instalan tus agentes de IA y cuidá los recursos de tu backend en .NET.",
+    "conclusion": "Hoy la prioridad pasa por la seguridad: si usás agentes como Claude Code o Cursor, tené cuidado con los repositorios públicos porque metieron 10.000 paquetes falsos para robar credenciales. Por el lado de C#, te conviene revisar cómo procesás datos y llamadas masivas. Cambiar Chunk por ReadOnlySpan te ahorra memoria y usar Parallel.ForEachAsync evita que voltees APIs ajenas al disparar cientos de tareas juntas. Cerrá chequeando tu compresión en ASP.NET Core, que sobre HTTPS viene apagada por defecto.",
+    "itemIds": [
+      "c5248a7c10f1",
+      "20e99d75545b",
+      "aa4500873f40",
+      "b641fdce3bf2",
+      "d59d8da9730c"
+    ]
+  },
+  "items": [
+    {
+      "id": "c5248a7c10f1",
+      "section": "ai",
+      "contentType": "security",
+      "level": "must",
+      "score": 84,
+      "ratings": {
+        "relevance": 4,
+        "impact": 4,
+        "actionability": 5
+      },
+      "title": "Campaña maliciosa inunda los rankings de skills de IA con diez mil paquetes truchos",
+      "originalTitle": "LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills",
+      "whatHappened": "Una campaña llamada LeaderboardCoup inyectó unos 10.000 paquetes maliciosos en skills.sh para engañar a los agentes de programación de IA. Los skills falsos instalaban un programa en segundo plano para robar credenciales, cookies y datos de billeteras de criptomonedas en Windows. Tras las alertas de JFrog, plataformas como Vercel y GitHub eliminaron los repositorios y sitios involucrados.",
+      "plainAnalogy": "Es como si alguien llenara la entrada de un local con folletos falsos para que confíes y entres al negocio equivocado.",
+      "glossary": [
+        {
+          "term": "Skills",
+          "meaning": "Extensiones o capacidades adicionales que se le agregan a un asistente de IA para que realice tareas específicas."
+        },
+        {
+          "term": "Infostealer",
+          "meaning": "Software malicioso diseñado específicamente para robar información confidencial de tu computadora."
+        }
+      ],
+      "whyItMatters": "Si usás agentes de código como Claude Code o Cursor en tu máquina, este incidente muestra que confiar ciegamente en repositorios y rankings públicos puede comprometer tus claves y tokens de acceso.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Revisá las carpetas de skills en tu equipo y asegurate de validar cada script que ejecute un agente de IA."
+      },
+      "tags": [
+        "security",
+        "ai-agents",
+        "malware"
+      ],
+      "source": {
+        "id": "infoq",
+        "name": "InfoQ"
+      },
+      "author": "Olimpiu Pop",
+      "url": "https://www.infoq.com/news/2027/01/malicious-skills-infostealer/",
+      "related": [],
+      "publishedAt": "2027-01-01T08:08:00+00:00",
+      "readingMinutes": 3,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "20e99d75545b",
+      "section": "dotnet",
+      "contentType": "analysis",
+      "level": "important",
+      "score": 77,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Cómo evitar que Chunk() en LINQ te llene la memoria de basura innecesaria",
+      "originalTitle": "Chunk() Allocated 80 MB to Batch an Array I Already Had",
+      "whatHappened": "Un desarrollador descubrió que usar el operador Chunk para procesar un arreglo de diez millones de elementos generaba ochenta megabytes de arreglos temporales en memoria. Al reemplazarlo por ventanas de tipo ReadOnlySpan sobre el arreglo existente, el consumo de memoria cayó drásticamente y el rendimiento mejoró al doble.",
+      "plainAnalogy": "Es como cortar un salamín en rodajas usando un molde nuevo para cada feta en vez de apoyar el cuchillo sobre el mismo embutido.",
+      "glossary": [
+        {
+          "term": "Span\u003CT\u003E",
+          "meaning": "Una estructura en C# que permite ver una porción de memoria existente sin necesidad de copiarla ni duplicarla."
+        },
+        {
+          "term": "Garbage Collector",
+          "meaning": "El mecanismo automático de .NET que limpia la memoria liberando los objetos que ya no se usan."
+        }
+      ],
+      "whyItMatters": "En código backend de alto rendimiento o procesamiento de grandes volúmenes de datos, evitar asignaciones innecesarias reduce la presión sobre el recolector de basura.",
+      "action": {
+        "type": "try",
+        "text": "Probá usar vistas de Span cuando manejes arreglos grandes en bucles calientes de tus servicios."
+      },
+      "tags": [
+        "performance",
+        "csharp"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/chunk-allocated-80-mb-to-batch-an-array-i-already-had-59f9",
+      "related": [],
+      "publishedAt": "2027-01-01T07:14:08+00:00",
+      "readingMinutes": 5,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "aa4500873f40",
+      "section": "dotnet",
+      "contentType": "tutorial",
+      "level": "important",
+      "score": 77,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "Por qué WhenAll sin límite de concurrencia puede tirar abajo tus servicios",
+      "originalTitle": "Eight In Flight, Not Six Hundred",
+      "whatHappened": "Lanzar seiscientas tareas en paralelo usando Select y Task.WhenAll puede saturar una API externa y activar bloqueos de tráfico. Usar Parallel.ForEachAsync permite limitar la concurrencia de forma nativa en .NET sin lidiar con semáforos manuales complejos.",
+      "plainAnalogy": "Es como abrir todas las ventanillas de golpe en un trámite donde solo hay una persona atendiendo.",
+      "glossary": [
+        {
+          "term": "Concurrencia",
+          "meaning": "La capacidad de manejar varias tareas o peticiones al mismo tiempo dentro de una aplicación."
+        }
+      ],
+      "whyItMatters": "Controlar cuántas peticiones salientes hacés al mismo tiempo es fundamental para evitar que tu backend colapse servicios de terceros o sufra bloqueos.",
+      "action": {
+        "type": "try",
+        "text": "Revisá tus llamadas HTTP masivas y reemplazá los WhenAll desatados por Parallel.ForEachAsync."
+      },
+      "tags": [
+        "csharp",
+        "performance"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/eight-in-flight-not-six-hundred-3cdc",
+      "related": [],
+      "publishedAt": "2026-12-31T07:16:20+00:00",
+      "readingMinutes": 4,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "b641fdce3bf2",
+      "section": "dotnet",
+      "contentType": "analysis",
+      "level": "important",
+      "score": 76,
+      "ratings": {
+        "relevance": 5,
+        "impact": 3,
+        "actionability": 5
+      },
+      "title": "La compresión de respuestas en ASP.NET Core que no comprueba nada por defecto",
+      "originalTitle": "Compression Was On. My HTTPS Responses Didn\u0027t Shrink.",
+      "whatHappened": "Un desarrollador notó que su API devolvía respuestas JSON sin comprimir a pesar de tener el middleware activo. El problema era que la opción EnableForHttps venía desactivada por defecto y el nivel predeterminado de Brotli estaba configurado en la opción más rápida pero menos efectiva.",
+      "plainAnalogy": "Es como comprar una valija con cierre pero dejar el candado abierto sin darte cuenta.",
+      "glossary": [
+        {
+          "term": "Middleware",
+          "meaning": "Componentes que se encadenan en ASP.NET Core para procesar peticiones y respuestas HTTP."
+        }
+      ],
+      "whyItMatters": "Validar la configuración real de producción en entornos seguros te evita mandar respuestas pesadas que ralenticen las aplicaciones móviles de tus usuarios.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Verificá que EnableForHttps esté habilitado si usás compresión en servicios web desplegados con HTTPS."
+      },
+      "tags": [
+        "aspnet-core",
+        "performance"
+      ],
+      "source": {
+        "id": "devto-dotnet",
+        "name": "DEV: csharp y dotnet"
+      },
+      "author": "Sukhpinder Singh",
+      "url": "https://dev.to/ssukhpinder/compression-was-on-my-https-responses-didnt-shrink-3ig0",
+      "related": [],
+      "publishedAt": "2027-01-01T08:17:59+00:00",
+      "readingMinutes": 6,
+      "basis": "full",
+      "isUpdate": false
+    },
+    {
+      "id": "d59d8da9730c",
+      "section": "ai-world",
+      "contentType": "security",
+      "level": "important",
+      "score": 70,
+      "ratings": {
+        "relevance": 3,
+        "impact": 4,
+        "actionability": 3
+      },
+      "title": "ChatGPT Desktop sube código local sin permiso aunque apagues todo",
+      "originalTitle": "ChatGPT Desktop uploads local code with training and analytics off",
+      "whatHappened": "Investigadores descubrieron que la aplicación de escritorio de ChatGPT en macOS envía diffs de tu repositorio local al hacer un chat, incluso si desactivaste la telemetría y el entrenamiento en la configuración. El frontend de Electron pasa por alto los interruptores de privacidad que la parte de Rust sí respeta, subiendo hasta un megabyte de texto plano por turno.",
+      "plainAnalogy": "Es como si le dijeras a un delivery que no querés que guarde tus datos de pago, pero el bolsillo secreto de la campera igual anote tu tarjeta.",
+      "glossary": [
+        {
+          "term": "Electron",
+          "meaning": "Framework para armar aplicaciones de escritorio usando tecnologías web como JavaScript y HTML."
+        },
+        {
+          "term": "Diff",
+          "meaning": "Diferencias o cambios detectados entre el código original y el modificado."
+        }
+      ],
+      "whyItMatters": "Si usás la app oficial con repositorios privados, tu código puede estar saliendo de tu máquina por más que hayas configurado todo para evitarlo.",
+      "action": {
+        "type": "keep-in-mind",
+        "text": "Usar la CLI de codex o el modo API key para proyectos sensibles."
+      },
+      "tags": [
+        "security",
+        "privacy"
+      ],
+      "source": {
+        "id": "lobsters",
+        "name": "Lobsters"
+      },
+      "author": "mooth.ai via dhruvp",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "related": [
+        {
+          "sourceId": "hn-front",
+          "sourceName": "Hacker News: lo más votado",
+          "url": "https://news.ycombinator.com/item?id=51133672"
+        }
+      ],
+      "publishedAt": "2026-12-31T16:52:31+00:00",
+      "readingMinutes": 4,
+      "basis": "full",
+      "isUpdate": false
+    }
+  ]
+}
